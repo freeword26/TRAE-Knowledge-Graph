@@ -21,6 +21,8 @@
         "ms-vscode.cpptools-extension-pack",
         "openai.chatgpt",
         "mhutchie.git-graph",
-        "ms-vscode.powershell"
+        "ms-vscode.powershell",
+        "detachhead.basedpyright",
+        "ms-vscode-remote.vscode-remote-extensionpack"
     ]
 }
