@@ -1,0 +1,28 @@
+{
+  "file": "docs\\feature_engineering_dictionaries\\vocabularies\\geography_history_climate\\climate_data.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "**热带气候 (Tropical Climate)** - 年均温 >18°C，季节性变化小",
+    "**干旱气候 (Arid Climate)** - 年降水量 <250mm",
+    "**温带气候 (Temperate Climate)** - 年均温 5-18°C，四季分明",
+    "**寒带气候 (Polar Climate)** - 年均温 <5°C，冬季严寒",
+    "**高山气候 (Mountain Climate)** - 海拔影响显著，垂直变化明显",
+    "**季风气候 (Monsoon Climate)** - 明显的雨季和旱季交替",
+    "**地中海气候 (Mediterranean Climate)** - 夏季干燥，冬季温和湿润",
+    "**海洋性气候 (Maritime Climate)** - 全年温和，降水均匀",
+    "**大陆性气候 (Continental Climate)** - 冬冷夏热，年较差大",
+    "#Legacy_Draft: 🗺️ 各大洲气候数据",
+    "#Legacy_Draft: 📊 全球气候统计",
+    "**热带气候**: 约30%的陆地面积，主要分布在赤道附近",
+    "**干旱气候**: 约26%的陆地面积，主要分布在副热带高压带",
+    "**温带气候**: 约35%的陆地面积，主要分布在中纬度地区",
+    "**寒带气候**: 约9%的陆地面积，主要分布在高纬度地区",
+    "**温度变化**: +1.8°C/百年 (工业革命以来)",
+    "**海平面上升**: +20cm/百年",
+    "**降水变化**: 热带地区增加，温带地区减少",
+    "**极端事件频率**: 热浪+2.5倍，暴雨+1.7倍，干旱+1.6倍",
+    "海平面上升，飓风频发"
+  ],
+  "extracted_at": "2026-01-14T10:57:14.584696"
+}

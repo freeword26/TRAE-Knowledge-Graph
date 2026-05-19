@@ -1,0 +1,14 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\微积分\\积分\\反双曲余弦.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "tags:",
+    "数学",
+    "\"[[-高等数学-]]\"",
+    "\"[[双曲余弦]]\"",
+    "\"[[双曲函数]]\"",
+    "$$y=arch(x)=\\ln(x+\\sqrt{ x^{2}-1 })$$"
+  ],
+  "extracted_at": "2026-01-14T05:24:29.981603"
+}

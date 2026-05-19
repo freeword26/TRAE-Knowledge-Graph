@@ -1,0 +1,18 @@
+{
+  "file": "obsidian_toolkit\\scripts\\requirements_enhanced_connections.txt",
+  "type": "document",
+  "headings": [
+    "增强Smart Connections依赖包",
+    "=========================================",
+    "核心机器学习和数据处理",
+    "语义向量模型 (可选，但推荐)",
+    "中文文本处理",
+    "知识图谱和可视化",
+    "GUI和交互功能依赖",
+    "拖拽功能支持",
+    "高级功能依赖 (可选)",
+    "pip install umap-learn  # 用于降维可视化"
+  ],
+  "key_points": [],
+  "extracted_at": "2026-01-14T05:24:32.468935"
+}

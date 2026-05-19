@@ -1,0 +1,32 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\微积分\\微分\\洛必达法则.md",
+  "type": "document",
+  "headings": [
+    "简介",
+    "定义",
+    "关于极限存在条件的解释",
+    "应用",
+    "1\\. $\\mathbf{0 \\cdot \\infty}$ 形式",
+    "2\\. $\\mathbf{\\infty - \\infty}$ 形式",
+    "3\\. 指数不定式"
+  ],
+  "key_points": [
+    "tags:",
+    "数学",
+    "公式",
+    "\"[[---微分---]]\"",
+    "\"[[---极限与连续---]]\"",
+    "L'Hôpital's Rule",
+    "L'Hopital's Rule",
+    "Règle de L'Hôpital",
+    "ロピタルの定理",
+    "Cyletix",
+    "Gemini",
+    "## 简介",
+    "## 应用",
+    "\\infty}$ 形式",
+    "g(x))$ 这样的极限，如果 $\\displaystyle \\lim\\_{x \\to c} f(x) = \\infty$ 且 $\\displaystyle \\lim\\_{x \\to c} g(x) = \\infty$，可以通过通分将其转换为 $\\frac{0}{0}$ 形式：",
+    "1/f(x)}{1/(f(x)g(x))}$$"
+  ],
+  "extracted_at": "2026-01-14T05:24:29.523596"
+}

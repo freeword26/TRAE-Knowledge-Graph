@@ -1,0 +1,4 @@
+report_type,report_time,metric_name,metric_value,unit
+system_performance,2026-01-10T00:00:30.836715,cpu_usage,16.833333333333332,%
+system_performance,2026-01-10T00:00:30.836715,memory_usage,57.96666666666667,%
+io_performance,2026-01-10T00:00:30.836715,cache_hit_rate,0,%

@@ -1,0 +1,14 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\微积分\\微分方程\\朗斯基行列式.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "tags:",
+    "数学",
+    "\"[[---微分方程---]]\"",
+    "朗斯基行列式（Wronskian determinant）用来判断一组函数是否线性相关，在微分方程中非常有用。",
+    "验证解的独立性",
+    "证明解的存在性和唯一性。"
+  ],
+  "extracted_at": "2026-01-14T10:57:23.113867"
+}

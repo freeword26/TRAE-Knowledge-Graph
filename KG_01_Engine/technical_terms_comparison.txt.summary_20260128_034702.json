@@ -1,0 +1,18 @@
+{
+  "file": "docs\\feature_engineering_dictionaries\\vocabularies\\chinese\\technical_terms_comparison.txt",
+  "type": "document",
+  "headings": [
+    "中文技術術語地域對照表",
+    "Chinese Technical Terms Regional Comparison",
+    "資訊科技 (Information Technology)",
+    "金融商業 (Finance & Business)",
+    "醫療健康 (Healthcare & Medicine)",
+    "教育學術 (Education & Academia)",
+    "環境能源 (Environment & Energy)",
+    "交通運輸 (Transportation)",
+    "常用縮寫對照 (Common Abbreviations)",
+    "行業特定術語 (Industry-Specific Terms)"
+  ],
+  "key_points": [],
+  "extracted_at": "2026-01-14T05:24:17.078369"
+}

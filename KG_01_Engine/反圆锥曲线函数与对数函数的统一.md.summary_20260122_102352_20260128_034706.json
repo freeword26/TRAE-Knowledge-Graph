@@ -1,0 +1,25 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\Other\\复分析\\反圆锥曲线函数与对数函数的统一.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "tags:",
+    "数学",
+    "\"[[--复分析--]]\"",
+    "反三角函数也可以通过对数函数在复数域的形式统一表达。这种统一依赖于反三角函数的对数化表达，以及它们与双曲函数之间的紧密联系。",
+    "$\\sqrt{1-x^2}$ 表示实数部分。",
+    "$-i \\ln(\\cdot)$ 表示将对数转为角度（弧度）。",
+    "注意 $\\arccos(x) = \\frac{\\pi}{2} - \\arcsin(x)$，其对数形式也可以通过这一关系得到。",
+    "#Legacy_Draft: 2. $\\arctan(x)$ 和 $\\text{arccot}(x)$",
+    "通过对称性和定义关系得到。",
+    "#Legacy_Draft: 3. $\\text{arcsec}(x)$ 和 $\\text{arccsc}(x)$",
+    "| --------------------------------------- | -------------------------------------------------------------------------- | -------------------------------- | ----------------------------------------------- |",
+    "x^2}} dx$   | $\\arcsin \\frac{x}{a} + C$               | $-i \\ln\\left(ix + \\sqrt{a^2 - x^2}\\right) + C$                             | $x\\leq a$                        | $[-\\frac{\\pi}{2}, \\frac{\\pi}{2}]$               |",
+    "x^2}} dx$  | $\\arccos \\frac{x}{a} + C$               | $-i \\ln\\left(x + i\\sqrt{a^2 - x^2}\\right) + C$                             | $x\\leq a$                        | $[0, \\pi]$                                      |",
+    "a^2}} dx$  | $\\operatorname{arcsec} \\frac{x}{a} + C$ | $i \\ln\\left(\\frac{x}{a} + \\sqrt{\\frac{x^2}{a^2} - 1}\\right) + C$           | $x\\geq a$                        | $[0, \\pi] \\setminus {\\frac{\\pi}{2}}$            |",
+    "a^2}} dx$ | $\\operatorname{arccsc} \\frac{x}{a} + C$ | $i \\ln\\left(\\frac{1}{x} + \\sqrt{\\frac{1}{x^2} - \\frac{1}{a^2}}\\right) + C$ | $x\\geq a$                        | $[-\\frac{\\pi}{2}, \\frac{\\pi}{2}] \\setminus {0}$ |",
+    "a^2}} dx$   | $\\operatorname{arcosh} \\frac{x}{a} + C$ | $\\ln\\left(x + \\sqrt{x^2 - a^2}\\right) + C$                                 | $x \\geq a$                       | $[0, \\infty)$                                   |",
+    "1}\\right) + C$                                  | $0 < x \\leq 1$                   | $(0, \\frac{\\pi}{2}]$                            |"
+  ],
+  "extracted_at": "2026-01-14T10:57:20.415064"
+}

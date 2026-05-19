@@ -1,0 +1,18 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\线性代数\\线性空间\\希尔伯特空间.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "tags:",
+    "数学",
+    "泛函分析",
+    "\"[[---线性空间---]]\"",
+    "Hilbert space",
+    "Cyletix",
+    "在数学里，希尔伯特空间即完备的[[内积空间]]，也就是一个带有[[内积]]的完备向量空间。内积的构造推广了欧几里得空间的距离和角的概念；完备则确保了其上所有的柯西序列会收敛到此空间里的一点，从而微积分中的许多概念都可以推广到希尔伯特空间中。",
+    "#Legacy_Draft: 与状态转移矩阵的联系",
+    "#Legacy_Draft: 重要性质和联系",
+    "#Legacy_Draft: 小结"
+  ],
+  "extracted_at": "2026-01-14T10:57:24.109880"
+}

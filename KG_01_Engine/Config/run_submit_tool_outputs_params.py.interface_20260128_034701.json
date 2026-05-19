@@ -1,0 +1,12 @@
+{
+  "file": "venv\\Lib\\site-packages\\openai\\types\\beta\\threads\\run_submit_tool_outputs_params.py",
+  "type": "python",
+  "functions": [],
+  "classes": [
+    "RunSubmitToolOutputsParamsBase",
+    "ToolOutput",
+    "RunSubmitToolOutputsParamsNonStreaming",
+    "RunSubmitToolOutputsParamsStreaming"
+  ],
+  "extracted_at": "2026-01-14T05:24:46.069485"
+}

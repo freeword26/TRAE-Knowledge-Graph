@@ -1,0 +1,14 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\微积分\\曲线曲面积分\\保守场.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "tags:",
+    "数学",
+    "\"[[---曲线曲面积分---]]\"",
+    "conservative vector field",
+    "保守向量场",
+    "保守场是一个特殊的向量场. 如果向量场 $\\mathbf{F}$ 是某个标量函数 $\\phi$ 的梯度，即："
+  ],
+  "extracted_at": "2026-01-14T10:57:23.130975"
+}

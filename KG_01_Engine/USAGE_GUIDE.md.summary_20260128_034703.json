@@ -1,0 +1,39 @@
+{
+  "file": "expert-knowledge-system\\USAGE_GUIDE.md",
+  "type": "document",
+  "headings": [
+    "知识山脉系统使用指南",
+    "📋 系统概述",
+    "🚀 快速开始",
+    "1. 启动洗涤 - Agent 2剪藏处理",
+    "运行T39脚本",
+    "处理指定剪藏文件夹",
+    "2. 查看山脉 - 知识海拔可视化",
+    "生成旭日图（默认）",
+    "生成雷达图",
+    "指定输出目录"
+  ],
+  "key_points": [
+    "**低海拔（海量剪藏）**：由Agent 2自动化处理，存在HugeGraph里，不占用大脑带宽",
+    "**高海拔（核心论点）**：由NLP洗涤后，变成Obsidian的原子卡片，需要精读和内化",
+    "**山顶（原创系统）**：45个任务产出的精华，属于个人原创体系",
+    "Agent 2剪藏处理",
+    "知识海拔可视化",
+    "`./visualization/sunburst_chart_*.html` - 知识海拔分布旭日图",
+    "`./visualization/radar_chart_*.html` - 知识海拔维度雷达图",
+    "交互式操作",
+    "`logic_inference` - 逻辑推理相关词汇（15个）",
+    "`aesthetic_anchor` - 美学相关词汇（15个）",
+    "`business_strategy` - 商业策略相关词汇（10个）",
+    "`neuro_science` - 神经科学相关词汇（10个）",
+    "`Database.HUGEGRAPH_HOST` - HugeGraph主机地址",
+    "`Database.HUGEGRAPH_PORT` - HugeGraph端口",
+    "`Database.SQL_DATABASE_TYPE` - SQL数据库类型（mysql/sqlite）",
+    "`Database.SQLITE_DB_PATH` - SQLite数据库路径",
+    "Agent 2剪藏洗涤",
+    "认知负荷 (general, concept)",
+    "认知负荷 application (general, application)",
+    "认知负荷 theory (general, theory)"
+  ],
+  "extracted_at": "2026-01-14T05:24:17.843405"
+}

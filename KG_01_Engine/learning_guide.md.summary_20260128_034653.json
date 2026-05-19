@@ -1,0 +1,39 @@
+{
+  "file": "knowledge_graph_project\\knowledge_cards\\knowledge_cards_system\\reports\\learning_guide.md",
+  "type": "document",
+  "headings": [
+    "知识卡片学习路径指南",
+    "概述",
+    "特征工程学习路径",
+    "第1阶段: 基础概念",
+    "第2阶段: 核心技术",
+    "第3阶段: 高级应用",
+    "自然语言处理学习路径",
+    "第1阶段: 基础概念",
+    "第2阶段: 核心技术",
+    "第3阶段: 高级应用"
+  ],
+  "key_points": [
+    "## 特征工程学习路径",
+    "a/b testing",
+    "acceleration",
+    "anomaly detection",
+    "average sentence length",
+    "average word length",
+    "backward fill",
+    "bag of words",
+    "bigram extraction",
+    "box-cox transformation",
+    "canary deployment",
+    "### 第2阶段: 核心技术",
+    "adversarial autoencoder",
+    "area features",
+    "audio features",
+    "autoencoder",
+    "binary encoding",
+    "binary features",
+    "boundary features",
+    "calendar features"
+  ],
+  "extracted_at": "2026-01-14T05:24:24.779781"
+}

@@ -1,0 +1,18 @@
+{
+  "file": "docs\\feature_engineering_dictionaries\\vocabularies\\chinese\\traditional\\taiwan\\traditional_vocabulary_taiwan.txt",
+  "type": "document",
+  "headings": [
+    "台灣繁體中文詞彙庫",
+    "Taiwan Traditional Chinese Vocabulary",
+    "科技術語 (Technology Terms)",
+    "商業術語 (Business Terms)",
+    "學術教育 (Academic & Education)",
+    "日常生活 (Daily Life)",
+    "社會文化 (Society & Culture)",
+    "政府政策 (Government & Policy)",
+    "醫療健康 (Healthcare & Health)",
+    "環境能源 (Environment & Energy)"
+  ],
+  "key_points": [],
+  "extracted_at": "2026-01-14T05:24:17.139697"
+}

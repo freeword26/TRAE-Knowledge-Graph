@@ -1,0 +1,39 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\Other\\例题\\高数1真题\\数一2010.md",
+  "type": "document",
+  "headings": [
+    "一、选择题 ",
+    "(1)  ",
+    "(1)  ",
+    "(2)  ",
+    "(2)  ",
+    "(3)  ",
+    "(3)  ",
+    "(4)  ",
+    "(4)  ",
+    "(5)   "
+  ],
+  "key_points": [
+    "tags:",
+    "数学",
+    "例题",
+    "真题",
+    "# 一、选择题 ",
+    "$\\displaystyle \\begin{aligned}\\lim _{x \\rightarrow \\infty}\\left[\\frac{x^{2}}{(x-a)(x+b)}\\right]^{x}= e^{\\lim_{x \\to \\infty} x \\ln \\left[ \\frac{x^2}{x^2 + (b-a)x - ab} \\right] }= e^{a-b} \\end{aligned}$",
+    "$\\displaystyle \\begin{aligned} \\xlongequal[]{\\ln(1+a)\\to a}\\lim_{x \\to \\infty} x \\ln \\left[ \\frac{x^2}{x^2 + (b-a)x - ab} - 1 + 1 \\right] \\end{aligned}$",
+    "$\\displaystyle \\begin{aligned} \\xlongequal[]{\\text{等价无穷小后通分}}\\lim_{x \\to \\infty} x \\frac{x^2 - x^2 - (b-a)x + ab}{x^2 + (b-a)x - ab} \\end{aligned}$",
+    "$\\displaystyle \\begin{aligned} \\xlongequal[x^2 - x^2 =0]{\\text{只取平方项}}\\lim_{x \\to \\infty} \\frac{-(b-a)x^2 + abx}{x^2 + (b-a)x - ab}=\\lim_{x \\to \\infty} \\frac{-(b-a) x^2}{x^2} \\end{aligned}$",
+    "$\\displaystyle \\begin{aligned} = -(b-a)=a - b \\end{aligned}$",
+    "表达式转换：使用 $\\displaystyle e^{\\lim_{x \\rightarrow \\infty} x(\\text{表达式} - 1)}$ 形式。  ",
+    "处理 $\\displaystyle \\lim_{x \\rightarrow \\infty} x\\left[\\frac{x^2}{(x-a)(x+b)} - 1\\right]$。  ",
+    "1 = \\frac{x^2 - (x-a)(x+b)}{(x-a)(x+b)}$。  ",
+    "(x^2 + bx - ax - ab)}{(x-a)(x+b)}\\xlongequal[]{\\text{消去}x^2}:\\frac{ab - (b - a)x}{(x-a)(x+b)}$。  ",
+    "b$。  ",
+    "最终极限：$\\displaystyle \\lim_{x \\rightarrow \\infty}\\left[\\frac{x^2}{(x-a)(x+b)}\\right]^{x} = e^{a-b}$。  ",
+    "求表达式 $x \\frac{\\partial z}{\\partial x} + y \\frac{\\partial z}{\\partial y}$。  ",
+    "方程 $F\\left(\\frac{y}{x}, \\frac{z}{x}\\right)=0$ 分别对 $x\\text{，}y$求偏导",
+    "对 $x$ 求偏导得：$-\\frac{y}{x^2} F_1^{\\prime} + \\left(\\frac{\\partial z}{\\partial x} \\cdot \\frac{1}{x} - z \\frac{1}{x^2}\\right) F_2^{\\prime} = 0\\xrightarrow[]{\\text{移项}}\\frac{\\partial z}{\\partial x}=\\frac{\\frac{y}{x} F_1^{\\prime}+\\frac{z}{x} F_2^{\\prime}}{F_2^{\\prime}},$  ",
+    "对 $y$ 求偏导得：$\\frac{1}{x} F_1^{\\prime} + \\frac{1}{x} \\cdot \\frac{\\partial z}{\\partial y} F_2^{\\prime} = 0\\xrightarrow[]{\\text{移项}}\\frac{\\partial z}{\\partial y}=-\\frac{F_1^{\\prime}}{F_2^{\\prime}}$  "
+  ],
+  "extracted_at": "2026-01-14T05:24:28.427694"
+}

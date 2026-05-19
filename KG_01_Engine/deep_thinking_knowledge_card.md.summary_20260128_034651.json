@@ -1,0 +1,22 @@
+{
+  "file": "storage\\obsidian\\arguments\\neuro\\deep_thinking_knowledge_card.md",
+  "type": "document",
+  "headings": [
+    "核心论点 (Key Arguments)",
+    "跨域连接 (Cross-Domain Links)"
+  ],
+  "key_points": [
+    "title: deep_thinking_methodology.py",
+    "## 核心论点 (Key Arguments)",
+    "[ ] 第一问：问题本质是什么？黑箱不是'内部结构'，而是'输入输出关系的数学描述' (置信度: 0.95)",
+    "[ ] 第二问：已知条件与所求的关系？输入数据 → 数学模型 → 输出预测（非直接猜测内部） (置信度: 0.92)",
+    "[ ] 第三问：隐藏条件与易错点？非线性关系误判为线性、忽略时序依赖、混淆相关性与因果性 (置信度: 0.9)",
+    "[[深度思考]]",
+    "[[黑箱破解]]",
+    "[[审题三问]]",
+    "[[思维方法]]",
+    "[[问题本质]]",
+    "*本卡片由 Agent 3 自动生成。当前知识海拔：55m*"
+  ],
+  "extracted_at": "2026-01-14T05:24:35.302677"
+}

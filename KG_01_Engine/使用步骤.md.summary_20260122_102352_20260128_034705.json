@@ -1,0 +1,17 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\Other\\说明\\使用步骤.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "tags:",
+    "规则",
+    "本仓库的使用分两种: ",
+    "[[-高等数学-]]: 仅学习高等数学, 不进行开发, 不系统学习进阶知识",
+    "[[Home]]: 兼顾高等数学学习和轻度开发",
+    "[[新版目录.base]]: 查看和管理所有文件及YAML元数据",
+    "除此之外, 还可以使用和查看自定义dataview",
+    "#Legacy_Draft: GitHub Page网页版在线预览",
+    "无法查看dataview"
+  ],
+  "extracted_at": "2026-01-14T10:57:22.716422"
+}

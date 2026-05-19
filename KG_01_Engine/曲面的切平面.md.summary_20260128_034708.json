@@ -1,0 +1,36 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\微积分\\多元函数微分\\曲面的切平面.md",
+  "type": "document",
+  "headings": [
+    "定义",
+    "性质",
+    "推导",
+    "法向量n",
+    "增量向量r",
+    "切平面方程",
+    "与二阶泰勒公式的关系",
+    "示例",
+    "总结"
+  ],
+  "key_points": [
+    "tags:",
+    "数学",
+    "\"[[---解析几何---]]\"",
+    "\"[[---多元函数微分---]]\"",
+    "Cyletix",
+    "GPT-4",
+    "Gemini",
+    "## 定义",
+    "x_0) + f_y(x_0, y_0)(y - y_0)",
+    "x_0, y - y_0, z - z_0)$ 是切平面上的任意一个向量。",
+    "z$，法向量退化为：",
+    "x_0, y - y_0, z - z_0)$ 表示从点 $(x_0, y_0, z_0)$ 出发的无穷小位移，位于曲面上。由于增量是无穷小, 因此也可以视为在切平面上. ",
+    "x_0) + \\frac{\\partial F}{\\partial y}(y - y_0) + \\frac{\\partial F}{\\partial z}(z - z_0) = 0",
+    "x_0) + \\frac{\\partial f}{\\partial y}(x_0, y_0)(y - y_0)",
+    "$f_x(x, y) = 2x \\Rightarrow f_x(1, 2) = 2 \\cdot 1 = 2$",
+    "$f_y(x, y) = 2y \\Rightarrow f_y(1, 2) = 2 \\cdot 2 = 4$",
+    "1) + 4(y - 2)",
+    "5"
+  ],
+  "extracted_at": "2026-01-14T05:24:29.376007"
+}

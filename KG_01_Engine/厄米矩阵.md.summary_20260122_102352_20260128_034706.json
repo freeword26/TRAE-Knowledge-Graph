@@ -1,0 +1,28 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\Other\\李群李代数\\厄米矩阵.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "tags:",
+    "数学",
+    "\"[[--线性代数--]]\"",
+    "\"[[---相似变换---]]\"",
+    "厄米矩阵",
+    "共轭转置",
+    "共轭对称",
+    "共轭对称矩阵",
+    "自伴随矩阵",
+    "Hermitian伴随",
+    "Hermitian matrix",
+    "Cyletix",
+    "GPT-5",
+    "#Legacy_Draft: 简介",
+    "#Legacy_Draft: 定义",
+    "#Legacy_Draft: 性质",
+    "#Legacy_Draft: 几何意义",
+    "Hermitian 矩阵对应一种**复内积空间**下的自伴随线性算子.   ",
+    "它们的本征向量构成复空间的**正交基**, 对应可观测物理量 (如量子力学中的哈密顿算符) .   ",
+    "Hermitian 性保证算子对应的\"测量结果\" 为实数. "
+  ],
+  "extracted_at": "2026-01-14T10:57:22.266412"
+}

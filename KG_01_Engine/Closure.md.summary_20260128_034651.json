@@ -1,0 +1,15 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\Other\\抽象代数\\Closure.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "tags:",
+    "数学",
+    "\"[[群|group]]\"",
+    "闭合性",
+    "封闭性",
+    "Cyletix",
+    "for all $g,h \\in G$ , $g\\cdot h \\in G$"
+  ],
+  "extracted_at": "2026-01-14T05:24:28.745398"
+}

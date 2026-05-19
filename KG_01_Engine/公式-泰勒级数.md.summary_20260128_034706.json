@@ -1,0 +1,13 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\微积分\\级数\\公式-泰勒级数.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "tags:",
+    "数学",
+    "公式",
+    "\"[[泰勒级数]]\"",
+    "如果 $f(x)$ 在 $x_0$ 处无穷可导且余项 $\\displaystyle\\lim_{n \\to \\infty} R_n(x) = 0$，则函数可展开为泰勒级数："
+  ],
+  "extracted_at": "2026-01-14T05:24:30.058249"
+}

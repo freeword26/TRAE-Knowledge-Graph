@@ -1,0 +1,10 @@
+// 永久保留 [KEEP]
+{
+  "file": "venv\\Lib\\site-packages\\openai\\types\\realtime\\log_prob_properties.py",
+  "type": "python",
+  "functions": [],
+  "classes": [
+    "LogProbProperties"
+  ],
+  "extracted_at": "2026-01-14T05:24:47.382856"
+}

@@ -1,0 +1,10 @@
+{
+  "file": "venv\\Lib\\site-packages\\openai\\types\\responses\\response_reasoning_summary_part_added_event.py",
+  "type": "python",
+  "functions": [],
+  "classes": [
+    "Part",
+    "ResponseReasoningSummaryPartAddedEvent"
+  ],
+  "extracted_at": "2026-01-14T05:24:49.909025"
+}

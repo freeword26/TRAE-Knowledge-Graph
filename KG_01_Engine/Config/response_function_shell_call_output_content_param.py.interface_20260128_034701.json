@@ -1,0 +1,11 @@
+{
+  "file": "venv\\Lib\\site-packages\\openai\\types\\responses\\response_function_shell_call_output_content_param.py",
+  "type": "python",
+  "functions": [],
+  "classes": [
+    "OutcomeTimeout",
+    "OutcomeExit",
+    "ResponseFunctionShellCallOutputContentParam"
+  ],
+  "extracted_at": "2026-01-14T05:24:49.733032"
+}

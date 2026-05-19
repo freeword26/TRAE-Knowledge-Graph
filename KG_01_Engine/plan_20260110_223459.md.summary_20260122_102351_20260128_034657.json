@@ -1,0 +1,31 @@
+{
+  "file": ".trae\\documents\\plan_20260110_223459.md",
+  "type": "document",
+  "headings": [
+    "综合评分算法",
+    "执行推荐工具"
+  ],
+  "key_points": [
+    "**功能注册表**：`shared_resources/tools_manifest.json` - 存储所有插件的元数据",
+    "**钩子系统**：在 `MainDispatcher` 中实现事件钩子，允许插件在特定阶段执行",
+    "**标准化格式**：定义统一的输入/输出格式，确保插件兼容性",
+    "在 `MainDispatcher` 中添加 `register_hook` 和 `execute_hooks` 方法",
+    "定义生命周期钩子：`pre_ingest`, `post_process`, `pre_store`, `post_analyze`",
+    "输入：统一接收 Agent 2/3 生成的 JSON 格式数据",
+    "输出：统一返回 `{ \"type\": \"insight|action\", \"content\": {...} }` 格式",
+    "**知识海拔 (Altitude)**：基于现有海拔计算，用于判断知识深度",
+    "**学科熵值 (Entropy)**：分析内容确定性，区分公式型知识和感悟型知识",
+    "**跨域强度 (Cross-Link)**：计算跨域锚点数量和强度",
+    "高海拔 (>80)：触发 T44 理论生成",
+    "低海拔 (<20)：仅触发 T12 基础清洗",
+    "高熵值：触发 T30 原创管理",
+    "低熵值：触发 T15 图谱构建",
+    "多跨域锚点 (>3)：触发 T42 深度推理",
+    "添加插件管理器初始化",
+    "集成场景评估器",
+    "修改 run_pipeline 方法，添加智能任务分发",
+    "添加场景评估接口",
+    "实现基于 Context_Score 的功能触发逻辑"
+  ],
+  "extracted_at": "2026-01-14T10:57:09.673514"
+}

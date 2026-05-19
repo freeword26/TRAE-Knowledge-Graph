@@ -1,0 +1,39 @@
+{
+  "file": "open-notebook\\DATA\\ai\\ai_enhancement.md",
+  "type": "document",
+  "headings": [
+    "Open Notebook AI功能增强方案",
+    "1. 模型集成",
+    "1.1 核心AI模型",
+    "1.2 模型管理",
+    "2. 智能分析能力",
+    "2.1 文档分析",
+    "2.2 智能搜索",
+    "2.3 智能辅助",
+    "3. 架构设计",
+    "3.1 前端架构"
+  ],
+  "key_points": [
+    "**文本生成模型**",
+    "OpenAI GPT系列",
+    "Anthropic Claude",
+    "Google Gemini",
+    "开源模型（Llama 3、Mistral等）",
+    "**嵌入模型**",
+    "OpenAI text-embedding系列",
+    "Cohere Embed",
+    "Hugging Face Sentence Transformers",
+    "开源嵌入模型",
+    "**图像模型**",
+    "OpenAI DALL-E",
+    "Stability Diffusion",
+    "Midjourney API",
+    "开源图像生成模型",
+    "模型版本控制",
+    "模型性能监控",
+    "自动模型选择",
+    "模型权重管理",
+    "**内容摘要**：自动生成文档摘要"
+  ],
+  "extracted_at": "2026-01-14T05:24:33.854990"
+}

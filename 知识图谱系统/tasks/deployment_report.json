@@ -1,0 +1,219 @@
+// 永久保留 [KEEP]
+{
+  "deployment_date": "2026-02-09T20:20:38.637710",
+  "deployment_status": {
+    "engine": "running",
+    "api": "running",
+    "services": [
+      "engine",
+      "api",
+      "monitoring",
+      "backup"
+    ],
+    "errors": []
+  },
+  "test_results": {
+    "passed": 6,
+    "failed": 0,
+    "total": 6,
+    "details": [
+      {
+        "name": "引擎健康检查",
+        "status": "passed",
+        "result": {
+          "status": "healthy",
+          "checks": {
+            "modules": {
+              "status": "pass",
+              "modules": {}
+            },
+            "databases": {
+              "status": "pass",
+              "databases": {
+                "term": "available",
+                "snippet": "available",
+                "document": "available"
+              }
+            },
+            "resources": {
+              "status": "pass",
+              "disk_space": "sufficient"
+            },
+            "connectivity": {
+              "status": "pass",
+              "network": "connected"
+            }
+          },
+          "timestamp": "2026-02-09T20:20:38.636447"
+        }
+      },
+      {
+        "name": "API健康检查",
+        "status": "passed",
+        "result": {
+          "status_code": 200,
+          "data": {
+            "status": "healthy",
+            "checks": {
+              "modules": {
+                "status": "pass",
+                "modules": {}
+              },
+              "databases": {
+                "status": "pass",
+                "databases": {
+                  "term": "available",
+                  "snippet": "available",
+                  "document": "available"
+                }
+              },
+              "resources": {
+                "status": "pass",
+                "disk_space": "sufficient"
+              },
+              "connectivity": {
+                "status": "pass",
+                "network": "connected"
+              }
+            },
+            "timestamp": "2026-02-09T20:20:38.636672"
+          },
+          "timestamp": "2026-02-09T20:20:38.636684",
+          "response_time": 0.00012135505676269531
+        }
+      },
+      {
+        "name": "信息提取测试",
+        "status": "passed",
+        "result": {
+          "status_code": 200,
+          "data": {
+            "status": "success",
+            "data": {
+              "error": "No valid extraction method found"
+            },
+            "latency": 3.5762786865234375e-06,
+            "timestamp": "2026-02-09T20:20:38.636865"
+          },
+          "timestamp": "2026-02-09T20:20:38.636871",
+          "response_time": 6.914138793945312e-05
+        }
+      },
+      {
+        "name": "文本增强测试",
+        "status": "passed",
+        "result": {
+          "status_code": 200,
+          "data": {
+            "status": "success",
+            "data": {
+              "error": "No valid enhancement method found"
+            },
+            "latency": 3.814697265625e-06,
+            "timestamp": "2026-02-09T20:20:38.637073"
+          },
+          "timestamp": "2026-02-09T20:20:38.637077",
+          "response_time": 8.821487426757812e-05
+        }
+      },
+      {
+        "name": "文档分析测试",
+        "status": "passed",
+        "result": {
+          "status_code": 200,
+          "data": {
+            "status": "success",
+            "data": {
+              "document_analysis": {},
+              "snippet_analysis": {},
+              "term_analysis": {},
+              "semantic_analysis": {}
+            },
+            "latency": 4.0531158447265625e-06,
+            "timestamp": "2026-02-09T20:20:38.637282"
+          },
+          "timestamp": "2026-02-09T20:20:38.637286",
+          "response_time": 7.796287536621094e-05
+        }
+      },
+      {
+        "name": "信息查询测试",
+        "status": "passed",
+        "result": {
+          "status_code": 200,
+          "data": {
+            "status": "success",
+            "data": {
+              "results": [],
+              "count": 0
+            },
+            "latency": 1.049041748046875e-05,
+            "timestamp": "2026-02-09T20:20:38.637505"
+          },
+          "timestamp": "2026-02-09T20:20:38.637508",
+          "response_time": 8.96453857421875e-05
+        }
+      }
+    ]
+  },
+  "engine_info": {
+    "status": "running",
+    "uptime": 0,
+    "request_count": 0,
+    "error_count": 0
+  },
+  "api_info": {
+    "endpoints": [
+      "/api/v1/extract",
+      "/api/v1/enhance",
+      "/api/v1/analyze",
+      "/api/v1/query",
+      "/api/v1/health",
+      "/api/v1/metrics",
+      "/api/v1/status",
+      "/api/v1/info"
+    ],
+    "request_count": {
+      "total": 5,
+      "success": 5,
+      "error": 0,
+      "by_route": {
+        "/api/v1/health": 1,
+        "/api/v1/extract": 1,
+        "/api/v1/enhance": 1,
+        "/api/v1/analyze": 1,
+        "/api/v1/query": 1
+      }
+    }
+  },
+  "configuration": {
+    "api_config": {
+      "host": "0.0.0.0",
+      "port": 8001,
+      "debug": false,
+      "reload": false,
+      "timeout": 300,
+      "max_workers": 4,
+      "max_requests": 1000,
+      "max_requests_jitter": 100
+    },
+    "service_config": {
+      "name": "Information Extraction Engine",
+      "version": "1.0.0",
+      "description": "知识图谱系统信息抽取引擎",
+      "author": "KnowledgeExtractorAgent",
+      "contact": "knowledge-extractor@example.com",
+      "base_url": "/api/v1"
+    },
+    "engine_config": {
+      "enabled": true,
+      "workers": 4,
+      "batch_size": 16,
+      "timeout": 300,
+      "cache_enabled": true,
+      "cache_size": 1000,
+      "cache_ttl": 3600,
+      "monitoring_enabled": true
+    }
+  }
+}

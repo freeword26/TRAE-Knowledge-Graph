@@ -1,0 +1,24 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\微积分\\积分\\分部积分法.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "tags:",
+    "数学",
+    "\"[[---积分---]]\"",
+    "Integration by Parts",
+    "分部求和",
+    "https://zh.wikipedia.org/wiki/分部积分法",
+    "Cyletix",
+    "Wikipedia",
+    "Gemini",
+    "#Legacy_Draft: 简介",
+    "\\int v \\,du",
+    "\\int v du \\\\",
+    "\\int \\sin(x) dx \\\\",
+    "(-\\cos(x)) + C \\\\",
+    "**沃利斯积分 (点火公式) **: 用于计算定积分 $\\int_{0}^{\\frac{\\pi}{2}} \\sin^n x \\, dx$ 和 $\\int_{0}^{\\frac{\\pi}{2}} \\cos^n x \\, dx$. ",
+    "\\int \\left(f' \\int g\\,dx\\right)\\,dx"
+  ],
+  "extracted_at": "2026-01-14T10:57:23.239600"
+}

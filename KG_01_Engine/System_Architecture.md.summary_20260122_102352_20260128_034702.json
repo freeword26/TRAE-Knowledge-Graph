@@ -1,0 +1,28 @@
+{
+  "file": "Open-Notebook-Archive\\expert_learning_system_archive\\docs\\architecture\\System_Architecture.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "**功能**：从多种来源（文档、网页、课程等）采集数据",
+    "**组件**：数据爬虫、文件解析器、API集成器",
+    "**功能**：进行实体识别、关系抽取、文本分类、摘要生成等",
+    "**组件**：",
+    "NLP处理器 (`knowledge_layer/nlp_processor.py`)",
+    "实体识别模块",
+    "关系抽取模块",
+    "文本分类模块",
+    "摘要生成模块",
+    "**功能**：管理数据存储和检索",
+    "**组件**：",
+    "SQL数据库管理器 (`data_layer/sql_manager.py`)",
+    "图数据库管理器 (`data_layer/hugegraph_manager.py`)",
+    "自适应存储系统 (`adaptive_knowledge/`)",
+    "**功能**：进行知识图谱构建、图神经网络训练、推荐算法等",
+    "**组件**：",
+    "知识图谱构建器 (`knowledge_layer/knowledge_graph_builder.py`)",
+    "GNN模型 (`optimization_layer/gnn_model.py`)",
+    "推荐算法模块",
+    "**功能**：提供用户界面和API接口"
+  ],
+  "extracted_at": "2026-01-14T10:57:25.799862"
+}

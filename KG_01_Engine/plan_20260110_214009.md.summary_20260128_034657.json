@@ -1,0 +1,36 @@
+{
+  "file": ".trae\\documents\\plan_20260110_214009.md",
+  "type": "document",
+  "headings": [
+    "实现 Agent 1 新配置方案",
+    "1. 目录结构调整",
+    "2. 核心功能实现",
+    "3. 配置文件创建",
+    "4. 流水线协调更新",
+    "5. 测试验证",
+    "关键技术要点"
+  ],
+  "key_points": [
+    "创建 `storage/original/` 文件夹用于存放原始数据",
+    "创建 `storage/obsidian/insights/` 文件夹用于存放生成的洞察内容",
+    "在 `insights/` 下创建必要的子文件夹结构",
+    "**创建 Agent 1 核心脚本**：",
+    "实现自然语言查询处理功能，将用户查询转化为 Gremlin 语言",
+    "实现知识海拔计算功能，在仪表盘显示结果",
+    "实现知识缺口分析功能，对比用户技能树与现有图谱",
+    "实现原创理论草稿生成功能，基于高海拔层的 Insights",
+    "创建 `.traerules.agent1` 配置文件，包含：",
+    "Role: Query Agent (Agent 1)",
+    "Territory: /storage/original/ & /storage/obsidian/insights/",
+    "核心任务栈定义",
+    "行为准则",
+    "更新 `main.py` 中的流水线配置，确保 Agent 1 正确集成到系统中",
+    "实现 Agent 1 与 Agent 3 之间的通信机制，通过 Gremlin 查询获取数据",
+    "测试 Agent 1 的自然语言查询处理功能",
+    "验证知识海拔计算结果的准确性",
+    "测试知识缺口分析功能",
+    "验证原创理论草稿生成质量",
+    "确保所有功能符合行为准则要求"
+  ],
+  "extracted_at": "2026-01-14T05:24:09.951712"
+}

@@ -1,0 +1,17 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\Other\\说明\\本地排除文件.md",
+  "type": "document",
+  "headings": [
+    "1.  **进入仓库根目录**",
+    "2. **启用 Sparse Checkout**",
+    "3. 使用 non-cone 模式",
+    "4. **设置排除规则**",
+    "5. 后续工作流"
+  ],
+  "key_points": [
+    "tags:",
+    "规则",
+    "本指南用于在本地工作区中排除远程仓库的特定目录，而不影响远程仓库本身。"
+  ],
+  "extracted_at": "2026-01-14T05:24:29.081227"
+}

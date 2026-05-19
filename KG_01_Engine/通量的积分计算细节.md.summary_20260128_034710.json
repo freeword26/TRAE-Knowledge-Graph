@@ -1,0 +1,28 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\Other\\例题\\東工過去問\\通量的积分计算细节.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "tags:",
+    "数学",
+    "\"[[82-sc-r5]]\"",
+    "对于您提出的问题，涉及到的不等式是：",
+    "x - y)$，这是一个由平面 $z = h(1 - x - y)$ 和 $z = 0$ 平面界定的区域。",
+    "$x = r \\cos \\theta$",
+    "$y = r \\sin \\theta$",
+    "$0 \\leq z \\leq h(1 - r \\cos \\theta - r \\sin \\theta)$",
+    "r \\cos \\theta - r \\sin \\theta)} r \\, dz \\, dr \\, d\\theta",
+    "r \\cos \\theta - r \\sin \\theta)} dz = h(1 - r \\cos \\theta - r \\sin \\theta)",
+    "r \\cos \\theta - r \\sin \\theta) \\, dr \\, d\\theta",
+    "\\int_0^1 r^2 \\cos \\theta \\, dr - \\int_0^1 r^2 \\sin \\theta \\, dr \\right) d\\theta",
+    "$x = r \\cos \\theta$",
+    "$y = r \\sin \\theta$",
+    "$\\frac{\\partial x}{\\partial r} = \\cos \\theta$",
+    "$\\frac{\\partial x}{\\partial \\theta} = -r \\sin \\theta$",
+    "$\\frac{\\partial y}{\\partial r} = \\sin \\theta$",
+    "$\\frac{\\partial y}{\\partial \\theta} = r \\cos \\theta$",
+    "(-r \\sin \\theta)(\\sin \\theta) = r \\cos^2 \\theta + r \\sin^2 \\theta = r(\\cos^2 \\theta + \\sin^2 \\theta) = r",
+    "r \\cos \\theta - r \\sin \\theta)} r \\, dz \\, r \\, dr \\, d\\theta"
+  ],
+  "extracted_at": "2026-01-14T05:24:28.418907"
+}

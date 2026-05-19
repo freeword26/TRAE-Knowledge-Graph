@@ -1,0 +1,19 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\概率论\\概率论基础\\贝特朗悖论.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "tags:",
+    "数学",
+    "\"[[--概率论--]]\"",
+    "> [!Question] ",
+    "#Legacy_Draft: 第一部分：问题求解",
+    "y| \\leq 1/2$。",
+    "x$ (从 $P_2$ 到 $P_3$)",
+    "y$ (从 $P_3$ 回到 $P_1$)",
+    "x \\leq 1/2 \\implies y \\leq x + 1/2$",
+    "y \\leq 1/2 \\implies y \\> 1/2$",
+    "#Legacy_Draft: 第二部分：“随机”的真正含义"
+  ],
+  "extracted_at": "2026-01-14T10:57:23.669049"
+}

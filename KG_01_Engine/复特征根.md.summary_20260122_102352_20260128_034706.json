@@ -1,0 +1,15 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\线性代数\\相似变换\\复特征根.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "tags:",
+    "数学",
+    "\"[[--线性代数--]]\"",
+    "nex3z",
+    "$n \\times n$ 矩阵的特征方程是一个 $n$ 次多项式，若考虑复数根，该方程恰好有 $n$ 个根（重根按重复次数计算）。研究复特征值可以揭示矩阵中隐藏的信息，通常与周期、振动、旋转等问题相关。",
+    "\\lambda I) = 0$ 当且仅当在 $\\mathbb{C}^n$ 中存在非零向量 $\\boldsymbol{x}$，使得 $A \\boldsymbol{x} = \\lambda \\boldsymbol{x}$。我们称这样的 $\\lambda$ 为（复）特征值，$\\boldsymbol{x}$ 为对应于 $\\lambda$ 的（复）特征向量。",
+    "b\\mathrm{i}$（$b \\neq 0$）及对应的 $\\mathbb{C}^2$ 中的复特征向量 $\\boldsymbol{v}$，那么："
+  ],
+  "extracted_at": "2026-01-14T10:57:23.832290"
+}

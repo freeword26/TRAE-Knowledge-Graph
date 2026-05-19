@@ -1,0 +1,17 @@
+// 永久保留 [KEEP]
+{
+  "file": "venv\\Lib\\site-packages\\tqdm\\contrib\\logging.py",
+  "type": "python",
+  "functions": [
+    "__init__",
+    "emit",
+    "_is_console_logging_handler",
+    "_get_first_found_console_logging_handler",
+    "logging_redirect_tqdm",
+    "tqdm_logging_redirect"
+  ],
+  "classes": [
+    "_TqdmLoggingHandler"
+  ],
+  "extracted_at": "2026-01-14T05:25:26.367484"
+}

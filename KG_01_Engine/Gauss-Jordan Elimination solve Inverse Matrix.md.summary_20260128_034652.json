@@ -1,0 +1,19 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\Other\\例题\\Gauss-Jordan Elimination solve Inverse Matrix.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "tags:",
+    "数学",
+    "\"[[--线性代数--]]\"",
+    "\"[[逆矩阵]]\"",
+    "Cyletix",
+    "To find the inverse of the matrix $A = \\begin{pmatrix} 1 & 1 \\\\ 1 & -1 \\end{pmatrix}$ using Gauss-Jordan elimination, we can follow these steps:",
+    "**Step 1:** Subtract the first row from the second row:",
+    "R_1",
+    "**Step 2:** Divide the second row by $-2$:",
+    "**Step 3:** Subtract the second row from the first row:",
+    "R_2"
+  ],
+  "extracted_at": "2026-01-14T05:24:26.644822"
+}

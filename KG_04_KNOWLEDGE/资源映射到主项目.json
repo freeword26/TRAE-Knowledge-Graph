@@ -1,0 +1,90 @@
+// 永久保留 [KEEP]
+{
+  "version": "1.0",
+  "last_updated": "2026-02-04",
+  "project": "知识图谱",
+  "description": "知识图谱子项目到主项目RJK_Knowledge的资源映射关系",
+  "base_paths": {
+    "sub_project": "f:\\软件开发\\知识图谱",
+    "main_project": "f:\\软件开发\\[02_Storage]\\RJK_Knowledge"
+  },
+  "resource_mappings": [
+    {
+      "sub_directory": "KG_04_KNOWLEDGE",
+      "main_directory": "03_知识图谱\\核心文档",
+      "description": "知识图谱核心目录",
+      "resource_type": "knowledge_graph",
+      "sync_strategy": "bidirectional",
+      "sync_frequency": "daily",
+      "priority": "high",
+      "includes": ["*.md", "*.json", "*.yaml", "*.txt"],
+      "excludes": ["*.tmp", "*.log"]
+    },
+    {
+      "sub_directory": "KG_04_KNOWLEDGE\\02_Documentation",
+      "main_directory": "03_知识图谱\\文档管理",
+      "description": "文档管理",
+      "resource_type": "documentation",
+      "sync_strategy": "sub_to_main",
+      "sync_frequency": "weekly",
+      "priority": "medium",
+      "includes": ["*.md"],
+      "excludes": []
+    },
+    {
+      "sub_directory": "KG_04_KNOWLEDGE\\03_Data",
+      "main_directory": "06_共享资源\\知识图谱数据",
+      "description": "数据管理",
+      "resource_type": "data",
+      "sync_strategy": "main_to_sub",
+      "sync_frequency": "weekly",
+      "priority": "medium",
+      "includes": ["*.json", "*.yaml", "*.txt", "requirements.txt"],
+      "excludes": ["*.tmp"]
+    },
+    {
+      "sub_directory": "KG_04_KNOWLEDGE\\01_Environment_Config",
+      "main_directory": "09_部署配置\\知识图谱环境",
+      "description": "环境配置",
+      "resource_type": "configuration",
+      "sync_strategy": "sub_to_main",
+      "sync_frequency": "manual",
+      "priority": "low",
+      "includes": ["*.yaml", "*.json", "*.config"],
+      "excludes": []
+    }
+  ],
+  "sync_config": {
+    "enabled": true,
+    "auto_sync": true,
+    "sync_history": 30,
+    "conflict_resolution": {
+      "config_files": "main_priority",
+      "documentation": "timestamp_priority",
+      "metadata": "main_priority",
+      "environment": "sub_priority"
+    }
+  },
+  "index_files": [
+    {
+      "path": "子项目资源索引.md",
+      "type": "markdown",
+      "description": "知识图谱子项目资源索引文件"
+    },
+    {
+      "path": "资源映射到主项目.json",
+      "type": "json",
+      "description": "知识图谱子项目到主项目的资源映射配置"
+    }
+  ],
+  "integration": {
+    "main_project_index": "00_系统索引\\子项目资源索引.md",
+    "sync_manager": "06_共享资源\\sub_project_resource_sync.py",
+    "monitoring_dashboard": null
+  },
+  "validation": {
+    "last_validated": "2026-02-04",
+    "validation_status": "valid",
+    "issues": []
+  }
+}

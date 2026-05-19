@@ -1,0 +1,13 @@
+{
+  "file": "venv\\Lib\\site-packages\\pygments\\lexers\\prolog.py",
+  "type": "python",
+  "functions": [
+    "analyse_text",
+    "analyse_text"
+  ],
+  "classes": [
+    "PrologLexer",
+    "LogtalkLexer"
+  ],
+  "extracted_at": "2026-01-14T05:25:18.449296"
+}

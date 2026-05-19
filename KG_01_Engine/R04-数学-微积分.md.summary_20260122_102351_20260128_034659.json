@@ -1,0 +1,28 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\Other\\例题\\九州過去問\\R04-数学-微积分.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "tags:",
+    "数学",
+    "例题",
+    "過去問",
+    "\"[[R04ist]]\"",
+    "Cyletix",
+    "#Legacy_Draft: 解析学・微積分",
+    "(a) $\\frac{df}{dt}$ を $\\frac{\\partial f}{\\partial x_i}$ と $\\frac{dv_i}{dt} \\ (i = 1, 2, \\dots, m)$ で表せ. ",
+    "(b) $m = 2, f(x) = x_1^2 + x_1 x_2 + 2x_2^2, v_1(t) = \\sin t, v_2(t) = e^t$ のとき, $\\frac{df}{dt}$ を求めよ. ",
+    "2xy = e^{x^2}$$",
+    "\\pi)^3} \\, dz$$",
+    "#Legacy_Draft: o1",
+    "#Legacy_Draft: 1. 多元函数的全微分与链式法则",
+    "#Legacy_Draft: (b) 具体函数与具体参数函数的例子",
+    "#Legacy_Draft: 2. 一阶线性常微分方程",
+    "#Legacy_Draft: 3. 复积分 $\\displaystyle \\oint_C \\frac{\\cos z}{(2z - \\pi)^3}\\,dz$，其中 $C: |z|=2$",
+    "\\pi)^3 = 0$ 给出奇点 $z = \\frac{\\pi}{2}$。  ",
+    "z_0)^3 \\,f(z)\\Bigr].",
+    "\\tfrac{\\pi}{2})^3 \\,\\frac{\\cos z}{(2z-\\pi)^3}.",
+    "\\pi "
+  ],
+  "extracted_at": "2026-01-14T10:57:17.298150"
+}

@@ -1,0 +1,14 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\微积分\\曲线曲面积分\\拉普拉斯算子.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "tags:",
+    "数学",
+    "\"[[---多元函数微分---]]\"",
+    "\"[[---曲线曲面积分---]]\"",
+    "Laplace operator",
+    "拉普拉斯算子$\\nabla^2$使用[[向量微分算子]] $\\nabla$ 定义, 是其特定组合(两次应用 $\\nabla$ 并取[[散度]])，表示为 $\\nabla^2$ 或 $\\Delta$。"
+  ],
+  "extracted_at": "2026-01-14T05:24:29.691292"
+}

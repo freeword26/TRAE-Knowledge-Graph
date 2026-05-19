@@ -1,0 +1,13 @@
+// 永久保留 [KEEP]
+{
+  "file": "venv\\Lib\\site-packages\\openai\\types\\responses\\response_function_shell_tool_call_output.py",
+  "type": "python",
+  "functions": [],
+  "classes": [
+    "OutputOutcomeTimeout",
+    "OutputOutcomeExit",
+    "Output",
+    "ResponseFunctionShellToolCallOutput"
+  ],
+  "extracted_at": "2026-01-14T05:24:49.737759"
+}

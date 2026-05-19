@@ -1,0 +1,16 @@
+{
+  "file": "venv\\Lib\\site-packages\\openai\\types\\evals\\runs\\output_item_retrieve_response.py",
+  "type": "python",
+  "functions": [
+    "__getattr__"
+  ],
+  "classes": [
+    "Result",
+    "SampleInput",
+    "SampleOutput",
+    "SampleUsage",
+    "Sample",
+    "OutputItemRetrieveResponse"
+  ],
+  "extracted_at": "2026-01-14T05:24:46.476613"
+}

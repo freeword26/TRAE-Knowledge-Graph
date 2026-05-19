@@ -1,0 +1,35 @@
+{
+  "file": "docs\\feature_engineering_dictionaries\\vocabularies\\color_terms\\obsidian_integration\\color_relationships.md",
+  "type": "document",
+  "headings": [
+    "色彩关系图谱",
+    "网络拓扑结构",
+    "图谱统计",
+    "核心色彩集群",
+    "红色系集群",
+    "蓝色系集群",
+    "黄色系集群",
+    "跨文化色彩对比",
+    "中日韩传统色彩",
+    "色彩心理学关联"
+  ],
+  "key_points": [
+    "**节点总数**: 99个",
+    "**关系总数**: 1,451条",
+    "**聚类系数**: 0.929（高度关联）",
+    "**图谱密度**: 0.299（适中密度）",
+    "**品牌色彩**: [[brand_color_psychology]]",
+    "**UI配色**: [[ui_color_schemes]]",
+    "**包装设计**: [[packaging_colors]]",
+    "**节庆色彩**: [[festival_colors]]",
+    "**服饰色彩**: [[traditional_costumes]]",
+    "**建筑色彩**: [[architectural_colors]]",
+    "**RAL标准**: [[ral_color_applications]]",
+    "**Pantone应用**: [[pantone_industry_usage]]",
+    "**安全色彩**: [[safety_color_codes]]",
+    "[[color_theory_basics|色彩理论基础]]",
+    "[[digital_color_spaces|数字色彩空间]]",
+    "[[color_accessibility|无障碍色彩设计]]"
+  ],
+  "extracted_at": "2026-01-14T05:24:17.565327"
+}

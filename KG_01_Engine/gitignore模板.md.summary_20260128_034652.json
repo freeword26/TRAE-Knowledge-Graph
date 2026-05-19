@@ -1,0 +1,18 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\Other\\说明\\gitignore模板.md",
+  "type": "document",
+  "headings": [
+    "排除自己, 必须添加此项!  ",
+    "同步.obsidian文件夹下指定的子文件夹,名称前加\"!\", 这些插件都暂时没有用到, 将来找机会剔除",
+    "不同步obsidian所有配置项",
+    "在不同步所有配置的前提下,需要同步的反例加上!",
+    "!.obsidian/plugins/obsidian-git/",
+    "!.obsidian/plugins/obsidian-linter/",
+    "!.obsidian/plugins/obsidian-outliner/",
+    "!.obsidian/plugins/table-editor-obsidian/",
+    "!.obsidian/plugins/obsidian-latex-suite/",
+    "assert文件夹"
+  ],
+  "key_points": [],
+  "extracted_at": "2026-01-14T05:24:28.963954"
+}

@@ -1,0 +1,21 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\微积分\\级数\\收敛半径计算.md",
+  "type": "document",
+  "headings": [
+    "1. 比例判别法（Ratio Test）",
+    "2. 根值判别法（Root Test）",
+    "3. 收敛半径确定后",
+    "示例",
+    "例子：找到 $\\sum_{n=1}^{\\infty} \\frac{n x^n}{2^n}$ 的收敛范围",
+    "在边界点的分析"
+  ],
+  "key_points": [
+    "tags:",
+    "数学",
+    "\"[[---级数---]]\"",
+    "计算使级数收敛的 $x$ 的范围通常涉及找出该级数的收敛半径和收敛区间。对于幂级数 $\\sum_{n=0}^{\\infty} a_n x^n$，我们可以使用以下方法来确定其收敛性：",
+    "对于 $x = 2$，级数变为 $\\sum_{n=1}^{\\infty} \\frac{n \\cdot 2^n}{2^n} = \\sum_{n=1}^{\\infty} n$，显然发散。",
+    "对于 $x = -2$，级数变为 $\\sum_{n=1}^{\\infty} \\frac{n \\cdot (-2)^n}{2^n} = \\sum_{n=1}^{\\infty} n (-1)^n$，这也是发散的。"
+  ],
+  "extracted_at": "2026-01-14T05:24:30.130960"
+}

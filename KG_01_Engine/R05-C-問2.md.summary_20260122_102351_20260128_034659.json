@@ -1,0 +1,28 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\Other\\例题\\九州過去問\\R05-C-問2.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "tags:",
+    "数学",
+    "例题",
+    "過去問",
+    "\"[[R05ist]]\"",
+    "Cyletix",
+    "#Legacy_Draft: 問2",
+    "$L_2 \\cup \\{a^i b^j | 0 \\leq i < j\\} \\cup \\{a^i b^j | i > j \\geq 0\\} = \\Sigma^* \\setminus \\{a^i b^i | i \\geq 0\\}$",
+    "$L_2 \\cap \\{a^i b^j | 0 \\leq i < j\\} = L_2 \\cap \\{a^i b^j | i > j \\geq 0\\} = \\emptyset$",
+    "$L_2 \\cup \\{a^i b^j | 0 \\leq i < j\\} \\cup \\{a^i b^j | i > j \\geq 0\\} = \\Sigma^* \\setminus \\{a^i b^i | i \\geq 0\\}$",
+    "$L_2 \\cap \\{a^i b^j | 0 \\leq i < j\\} = L_2 \\cap \\{a^i b^j | i > j \\geq 0\\} = \\emptyset$",
+    "#Legacy_Draft: DeepSeekV3",
+    "**Non-terminals:** $N_1 = \\{S\\}$",
+    "**Terminals:** $\\Sigma = \\{a, b\\}$",
+    "**Start symbol:** $S$",
+    "**Production rules:**",
+    "**Non-terminals:** $N_2 = \\{S, A\\}$",
+    "**Terminals:** $\\Sigma = \\{a, b\\}$",
+    "**Start symbol:** $S$",
+    "**Production rules:**"
+  ],
+  "extracted_at": "2026-01-14T10:57:17.448267"
+}

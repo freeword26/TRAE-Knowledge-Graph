@@ -1,0 +1,39 @@
+{
+  "file": "docs\\integration\\Wolai集成方案.md",
+  "type": "document",
+  "headings": [
+    "Wolai平台集成方案",
+    "概述",
+    "功能特点",
+    "模块组成",
+    "1. Wolai连接器 (`src/integrations/wolai_connector.py`)",
+    "2. Wolai管理器 (`src/integrations/wolai_manager.py`)",
+    "3. 批处理集成 (`src/processing/batch_processor.py`)",
+    "使用指南",
+    "基本使用",
+    "初始化Wolai管理器"
+  ],
+  "key_points": [
+    "**认证功能**: ",
+    "`authenticate(email, password)`: 邮箱+密码认证",
+    "`authenticate_with_token(access_token, refresh_token)`: 令牌认证",
+    "**数据获取**:",
+    "`get_user_info()`: 获取用户信息",
+    "`get_pages()`: 获取页面列表",
+    "`get_page_content(page_id)`: 获取页面内容",
+    "`search(query, limit)`: 搜索页面",
+    "**数据导出**:",
+    "`export_to_markdown(page_id, output_path)`: 导出为Markdown",
+    "`save_page_content(page_id, content, file_name)`: 保存页面内容",
+    "**与RSS集成**:",
+    "`sync_page_with_rss(page_id, rss_manager, category)`: 同步页面到RSS",
+    "**配置管理**:",
+    "`configure(setting, value)`: 配置Wolai设置",
+    "`load_credentials()` / `save_credentials()`: 保存/加载认证凭据",
+    "**内容操作**:",
+    "`sync_pages()`: 同步页面",
+    "`export_page()`: 导出页面",
+    "`search_pages()`: 搜索页面"
+  ],
+  "extracted_at": "2026-01-14T05:24:17.742120"
+}

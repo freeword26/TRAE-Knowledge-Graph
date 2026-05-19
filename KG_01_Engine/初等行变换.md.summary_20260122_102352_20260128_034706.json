@@ -1,0 +1,17 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\线性代数\\线性方程组\\初等行变换.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "tags:",
+    "数学",
+    "\"[[---线性方程组---]]\"",
+    "Cyletix",
+    "矩阵初等变换",
+    "#Legacy_Draft: 简介",
+    "[[#行交换]](Row Swap): 交换矩阵的两行. ",
+    "[[#行缩放]](Row Multiplication): 将某一行乘以非零常数",
+    "[[#行相加]](Row Addition): 将某一行加上另一行的倍数"
+  ],
+  "extracted_at": "2026-01-14T10:57:23.998480"
+}

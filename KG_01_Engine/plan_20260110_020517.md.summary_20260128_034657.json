@@ -1,0 +1,39 @@
+{
+  "file": ".trae\\documents\\plan_20260110_020517.md",
+  "type": "document",
+  "headings": [
+    "跨域锚点（Cross-Domain Anchors）实现计划",
+    "核心概念",
+    "实现方案",
+    "1. 扩展HugeGraph Schema",
+    "2. 实现CrossDomainAnchorManager类",
+    "3. 集成到知识山脉系统",
+    "4. 增强T39脚本",
+    "5. 开发跨域锚点可视化工具",
+    "6. 测试与验证",
+    "预期成果"
+  ],
+  "key_points": [
+    "**顶点类型**：",
+    "`Anchor`：跨域锚点顶点",
+    "`LogicAnchor`：逻辑锚点（继承自Anchor）",
+    "`AestheticAnchor`：美学锚点（继承自Anchor）",
+    "`MotivationAnchor`：需求动机锚点（继承自Anchor）",
+    "**边类型**：",
+    "`anchored_by`：知识点连接到锚点",
+    "`cross_link`：不同领域概念间的跨域桥接",
+    "`is_isomorphic_to`：标记不同学科中逻辑一致的概念",
+    "**核心功能**：",
+    "锚点识别与创建",
+    "跨域连接建立",
+    "同构逻辑检测",
+    "锚点强度评估",
+    "**关键方法**：",
+    "`create_anchor()`：创建新的跨域锚点",
+    "`detect_cross_domain_links()`：检测跨域连接",
+    "`find_isomorphic_concepts()`：发现同构概念",
+    "`get_anchor_strength()`：评估锚点强度",
+    "**修改KnowledgeMountain类**："
+  ],
+  "extracted_at": "2026-01-14T05:24:09.859640"
+}

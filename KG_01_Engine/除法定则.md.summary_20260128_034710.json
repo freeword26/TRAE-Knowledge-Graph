@@ -1,0 +1,15 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\微积分\\导数\\除法定则.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "tags:",
+    "数学",
+    "\"[[---导数---]]\"",
+    "商定则",
+    "Quotient rule",
+    "Cyletix",
+    "$$\\frac{d}{dx}\\left(\\frac{f(x)}{g(x)}\\right) = \\frac{f'(x)g(x) - f(x)g'(x)}{[g(x)]^2}$$"
+  ],
+  "extracted_at": "2026-01-14T05:24:29.462681"
+}

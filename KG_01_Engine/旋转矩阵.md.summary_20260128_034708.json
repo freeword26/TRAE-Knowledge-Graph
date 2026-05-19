@@ -1,0 +1,33 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\线性代数\\线性空间\\旋转矩阵.md",
+  "type": "document",
+  "headings": [
+    "二维空间",
+    "特征值",
+    "证明",
+    "三维空间",
+    "旋转",
+    "绕 x-轴的主动旋转",
+    "绕 y-轴的主动旋转",
+    "绕 z-轴的主动旋转",
+    "性质",
+    "应用"
+  ],
+  "key_points": [
+    "tags:",
+    "数学",
+    "\"[[---线性空间---]]\"",
+    "Rotation matrix",
+    "Cyletix",
+    "GPT-4",
+    "旋转矩阵是[[正交矩阵]]的一种特殊形式，用于描述二维平面上的旋转变换。",
+    "\\lambda I) = 0",
+    "\\lambda & -\\sin\\theta \\\\",
+    "\\lambda",
+    "\\lambda)^2 + \\sin^2\\theta = 0",
+    "2\\lambda\\cos\\theta + \\lambda^2 + \\sin^2\\theta = 0",
+    "2\\lambda\\cos\\theta + 1 = 0",
+    "和 z-轴的旋转分别叫做 roll, pitch 和 yaw 旋转。因为这些旋转被表达为关于一个轴的旋转，它们的生成元很容易表达。"
+  ],
+  "extracted_at": "2026-01-14T05:24:31.577144"
+}

@@ -1,0 +1,38 @@
+{
+  "file": ".trae\\documents\\plan_20260110_211802.md",
+  "type": "document",
+  "headings": [
+    "TRAE系统优化与增强计划",
+    "1. 冲突裁决机制实现",
+    "2. 存储索引优化",
+    "3. 基于文件的握手机制",
+    "4. 知识风化审计系统",
+    "5. 视觉化增强",
+    "6. 系统规则更新",
+    "7. 性能优化",
+    "8. 监控与反馈"
+  ],
+  "key_points": [
+    "**功能**：在Agent 3中增加\"逻辑一致性冲突检测\"模块",
+    "**实现**：",
+    "在`03_Storage_Agent/obsidian_sync/t38_hugegraph_bridge.py`中添加冲突检测函数",
+    "创建`storage/obsidian/insights/cross/contradictions/`目录存储矛盾点",
+    "当发现新论点与现有高海拔知识冲突时，生成矛盾分析报告",
+    "**功能**：为主要目录添加索引文件，提升Agent搜索速度",
+    "**实现**：",
+    "在`storage/curation/`和`storage/obsidian/`目录下创建`.index.json`文件",
+    "索引文件包含目录结构、文件数量、最近更新时间等元数据",
+    "修改Agent查询逻辑，优先读取索引文件",
+    "**功能**：实现轻量级的Agent间通信机制",
+    "**实现**：",
+    "在`storage/graph/backups/`目录下创建信号文件",
+    "Agent 2完成洗涤后生成`A2_COMPLETE.signal`文件",
+    "Agent 3监控信号文件并触发同步任务",
+    "添加信号文件清理和错误处理机制",
+    "**功能**：定期清理过期未处理的知识",
+    "**实现**：",
+    "创建`03_Storage_Agent/scripts/knowledge_weathering_audit.py`脚本",
+    "扫描`storage/curation/raw/`目录，识别超过3个月未处理的剪藏"
+  ],
+  "extracted_at": "2026-01-14T05:24:09.927826"
+}

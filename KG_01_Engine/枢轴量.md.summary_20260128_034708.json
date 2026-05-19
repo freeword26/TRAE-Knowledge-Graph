@@ -1,0 +1,32 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\概率论\\参数估计\\枢轴量.md",
+  "type": "document",
+  "headings": [
+    "定义",
+    "特性",
+    "构造",
+    "1. 正态总体均值的枢轴量",
+    "2. 正态总体均值的未知方差枢轴量",
+    "3. 二项分布的枢轴量",
+    "应用",
+    "构造置信区间",
+    "假设检验"
+  ],
+  "key_points": [
+    "tags:",
+    "数学",
+    "\"[[---参数估计---]]\"",
+    "Pivot Quantity",
+    "Cyletix",
+    "GPT-4",
+    "## 定义",
+    "\\mu}{\\sigma / \\sqrt{n}}",
+    "\\mu}{S / \\sqrt{n}}",
+    "p}{\\sqrt{\\frac{p(1 - p)}{n}}}",
+    "\\mu}{\\sigma / \\sqrt{n}}$。",
+    "\\mu}{\\sigma / \\sqrt{n}} \\leq 1.96$，得到置信区间：",
+    "1.96 \\cdot \\frac{\\sigma}{\\sqrt{n}} \\leq \\mu \\leq \\bar{X} + 1.96 \\cdot \\frac{\\sigma}{\\sqrt{n}}",
+    "\\mu_0}{\\sigma / \\sqrt{n}}$。"
+  ],
+  "extracted_at": "2026-01-14T05:24:30.676570"
+}

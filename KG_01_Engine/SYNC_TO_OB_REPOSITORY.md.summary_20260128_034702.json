@@ -1,0 +1,39 @@
+{
+  "file": "SYNC_TO_OB_REPOSITORY.md",
+  "type": "document",
+  "headings": [
+    "同步应用到Obsidian OB批处理仓库使用说明",
+    "📋 概述",
+    "🗂️ 文件清单",
+    "同步版本工具文件",
+    "Emoji数据文件",
+    "🚀 同步步骤",
+    "第一步：验证同步文件",
+    "检查同步工具文件",
+    "检查emoji数据文件",
+    "第二步：手动复制到OB批处理目录"
+  ],
+  "key_points": [
+    "`download_emoji_icons_sync.py` - emoji图标批量下载工具（OB批处理版）",
+    "`icon_manager_sync.py` - 图标管理和分类工具（OB批处理版）",
+    "`quick_start_sync.py` - 快速启动交互式工具（OB批处理版）",
+    "`basic_emojis_sync.txt` - 基础表情emoji数据",
+    "`work_emojis_sync.txt` - 工作相关emoji数据",
+    "`lifestyle_emojis_sync.txt` - 生活方式emoji数据",
+    "`fun_emojis_sync.txt` - 趣味图标emoji数据",
+    "`download_emoji_icons_sync.py`",
+    "`icon_manager_sync.py`",
+    "`quick_start_sync.py`",
+    "`basic_emojis_sync.txt`",
+    "`work_emojis_sync.txt`",
+    "`lifestyle_emojis_sync.txt`",
+    "`fun_emojis_sync.txt`",
+    "支持批量下载多种emoji图标",
+    "支持Twemoji、EmojiOne等多个CDN源",
+    "多线程并发下载，提高效率",
+    "自动进度显示和错误处理",
+    "支持自定义emoji列表",
+    "自动按分类组织图标文件"
+  ],
+  "extracted_at": "2026-01-14T05:24:09.247291"
+}

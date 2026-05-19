@@ -1,0 +1,23 @@
+{
+  "file": "storage\\obsidian\\arguments\\business\\retail_simulator_knowledge_card.md",
+  "type": "document",
+  "headings": [
+    "核心论点 (Key Arguments)",
+    "跨域连接 (Cross-Domain Links)"
+  ],
+  "key_points": [
+    "title: retail_simulator.py",
+    "## 核心论点 (Key Arguments)",
+    "[ ] 全球时区连续性销售公式 (The Global Pulse): V_min = Σ(P(z,t) * M(z,season) * D(z,holiday)) (置信度: 0.95)",
+    "[ ] 真实折扣点计算 (The Real Discount Point): real_discount_rate = 1 - (final_price / list_price) (置信度: 0.9)",
+    "[ ] 倒计时复利成本损耗: compound_loss = (1 + daily_rate) ** inventory_days (置信度: 0.85)",
+    "[ ] 真实毛利率计算: RealMargin = (P_promo - Cost * (1 + r)^n) / P_promo (置信度: 0.92)",
+    "[[零售]]",
+    "[[全球销售]]",
+    "[[时区管理]]",
+    "[[数学模型]]",
+    "[[毛利率计算]]",
+    "*本卡片由 Agent 3 自动生成。当前知识海拔：65m*"
+  ],
+  "extracted_at": "2026-01-14T05:24:35.274517"
+}

@@ -1,0 +1,26 @@
+{
+  "file": "Dashboard.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "生成时间: 2026-01-10 12:00:00",
+    "数据源: Wolai导出CSV",
+    "生成时间: 2026-01-10 12:00:00",
+    "数据源: Wolai导出CSV",
+    "[销售数据仪表盘](dashboard_output/sales_dashboard.html)",
+    "[财务数据仪表盘](dashboard_output/financial_dashboard.html)",
+    "总销售额: ¥10,000.00",
+    "销售笔数: 50",
+    "平均销售额: ¥200.00",
+    "销售天数: 30",
+    "总收入: ¥15,000.00",
+    "总支出: ¥8,000.00",
+    "净利润: ¥7,000.00",
+    "利润率: 46.67%",
+    "**静态图表**: 使用pandas和matplotlib生成",
+    "**交互式仪表盘**: 使用plotly生成",
+    "**数据处理**: 使用pandas进行数据清洗和分析",
+    "**自动更新**: Agent 3会定期检查新数据并更新仪表盘"
+  ],
+  "extracted_at": "2026-01-14T10:57:09.078542"
+}

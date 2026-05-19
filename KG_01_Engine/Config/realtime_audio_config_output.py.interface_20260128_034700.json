@@ -1,0 +1,10 @@
+// 永久保留 [KEEP]
+{
+  "file": "venv\\Lib\\site-packages\\openai\\types\\realtime\\realtime_audio_config_output.py",
+  "type": "python",
+  "functions": [],
+  "classes": [
+    "RealtimeAudioConfigOutput"
+  ],
+  "extracted_at": "2026-01-14T05:24:47.598386"
+}

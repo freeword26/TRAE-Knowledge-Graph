@@ -1,0 +1,39 @@
+{
+  "file": ".trae\\documents\\plan_20260112_235902.md",
+  "type": "document",
+  "headings": [
+    "知识山脉沉淀协议执行计划",
+    "执行目标",
+    "执行步骤",
+    "1. 数据扫描与收集",
+    "2. 贝叶斯应力审计",
+    "3. 知识压缩与迁移",
+    "4. Obsidian关系图谱更新",
+    "5. 数据库索引Bug修复",
+    "系统集成与监控",
+    "预期结果"
+  ],
+  "key_points": [
+    "**扫描范围**：`f:\\软件开发\\storage`目录下最近一周（2026年1月7日至今）的调研数据",
+    "**目标文件**：",
+    "`storage/analysis/` 下的分析报告",
+    "`storage/field_analysis/` 下的场域分析",
+    "`storage/social_data/` 下的社交数据",
+    "`storage/reports/` 下的研究报告",
+    "**执行工具**：使用 `knowledge_mountain.py` 的 `ingest_knowledge` 方法",
+    "**审计流程**：",
+    "对收集的数据进行数学审计（使用贝叶斯修正）",
+    "对收集的数据进行社会学审计（分析场域、资本与刚需）",
+    "计算应力指标和确定性评分",
+    "**执行工具**：",
+    "`knowledge_stress_optimizer.py` 进行应力优化",
+    "`core/analysis/bayesian_updater.py` 进行贝叶斯修正",
+    "`knowledge_mountain.py` 的 `audit_knowledge` 方法",
+    "**压缩过程**：",
+    "对高确定性（>0.7）的结论进行拓扑压缩",
+    "提取核心参数和演化公式",
+    "生成压缩后的知识模型",
+    "**迁移目标**："
+  ],
+  "extracted_at": "2026-01-14T05:24:10.412614"
+}

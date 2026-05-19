@@ -1,0 +1,24 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\Other\\例题\\東工過去問\\82-sc-r3 追試験 問題1 問2.md",
+  "type": "document",
+  "headings": [
+    "(1)",
+    "(2)"
+  ],
+  "key_points": [
+    "tags:",
+    "数学",
+    "例题",
+    "\"[[82-sc-r3]]\"",
+    "\"[[--复分析--]]\"",
+    "Cyletix",
+    "## (1)",
+    "i)^2} $$",
+    "i)^2} $$",
+    "i)^2}, z = i\\right) = \\lim_{z \\to i} \\frac{d}{dz}\\left[e^{-z}\\right] $$",
+    "i)^2}, z = i\\right) = -e^{-i} $$",
+    "i)^2} \\, dz = 2\\pi i (-e^{-i}) $$",
+    "i)^2} \\, dz = -2\\pi i e^{-i} $$"
+  ],
+  "extracted_at": "2026-01-14T05:24:28.332702"
+}

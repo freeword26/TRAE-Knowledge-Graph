@@ -1,0 +1,23 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\微积分\\曲线曲面积分\\曲线外积积分.md",
+  "type": "document",
+  "headings": [
+    "示例",
+    "解答步骤"
+  ],
+  "key_points": [
+    "tags:",
+    "数学",
+    "\"[[---曲线曲面积分---]]\"",
+    "## 示例",
+    "t\\mathbf{j} + t\\mathbf{k}, \\quad t \\in [0, 6].",
+    "\\mathbf{j} + \\mathbf{k}.",
+    "\\frac{t^2}{8}\\right)\\mathbf{j} + \\left(\\frac{t^2}{8} - t\\right)\\mathbf{k}.",
+    "\\frac{t^2}{8} & \\frac{t^2}{8} - t \\\\ ",
+    "\\frac{t^2}{4}\\mathbf{k}.",
+    "$\\mathbf{j}$ 分量：",
+    "$\\mathbf{k}$ 分量：",
+    "18\\mathbf{k}."
+  ],
+  "extracted_at": "2026-01-14T05:24:29.745172"
+}

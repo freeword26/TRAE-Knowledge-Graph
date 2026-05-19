@@ -1,0 +1,38 @@
+{
+  "file": "obsidian_toolkit\\dataview\\Dataview使用指南.md",
+  "type": "document",
+  "headings": [
+    "Dataview使用指南",
+    "1. 插件安装和基本设置",
+    "1.1 安装Dataview插件",
+    "1.2 基本概念",
+    "主要概念：",
+    "2. 快速上手",
+    "2.1 最简单的查询",
+    "2.2 查看文件信息",
+    "3. 实用查询示例",
+    "3.1 查找最近更新的笔记"
+  ],
+  "key_points": [
+    "**文件属性**：如 `file.name`、`file.path`、`file.mtime` 等",
+    "**自定义属性**：您在笔记Front Matter中定义的自定义字段",
+    "**任务**：Markdown复选框格式的任务",
+    "**标签**：以`#`开头的标签",
+    "title: 项目报告",
+    "```",
+    "Math.round(percent / 5));",
+    "检查Dataview插件是否正确启用",
+    "确认查询语法是否正确",
+    "检查文件路径是否正确",
+    "确保Front Matter格式正确（使用`---`包围）",
+    "属性名不能包含特殊字符",
+    "重启Obsidian后重试",
+    "限制查询结果数量（使用`LIMIT`）",
+    "避免在大型知识库中使用复杂的JS查询",
+    "考虑使用`WHERE`子句缩小查询范围",
+    "date(file.cday)).format(\"dd\") as \"创建天数\"",
+    "date(file.cday)) DESC",
+    "通过掌握这些Dataview查询技巧，您可以轻松地在Obsidian中实现知识库的自动化查询和可视化，无需开发任何插件。"
+  ],
+  "extracted_at": "2026-01-14T05:24:32.028747"
+}

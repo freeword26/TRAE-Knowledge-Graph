@@ -1,0 +1,14 @@
+{
+  "file": "venv\\Lib\\site-packages\\trio\\_core\\_generated_io_kqueue.py",
+  "type": "python",
+  "functions": [
+    "current_kqueue",
+    "monitor_kevent",
+    "wait_kevent",
+    "wait_readable",
+    "wait_writable",
+    "notify_closing"
+  ],
+  "classes": [],
+  "extracted_at": "2026-01-14T05:25:26.495475"
+}

@@ -1,0 +1,23 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\线性代数\\线性空间\\线性独立.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "tags:",
+    "数学",
+    "\"[[--线性代数--]]\"",
+    "Cyletix",
+    "两个向量独立（线性无关）指的是这两个向量之间不存在非零的线性组合使其等于零向量。具体来说，设有两个向量 $\\mathbf{v}_1$ 和 $\\mathbf{v}_2$，它们线性独立的定义如下：",
+    "bc",
+    "3 \\cdot 2 = 6 - 6 = 0",
+    "3 \\cdot 2 = 5 - 6 = -1",
+    "#Legacy_Draft: 两个以上的情况",
+    "6 \\cdot 8) - 4 \\cdot (2 \\cdot 9 - 3 \\cdot 8) + 7 \\cdot (2 \\cdot 6 - 3 \\cdot 5)",
+    "48) - 4 \\cdot (18 - 24) + 7 \\cdot (12 - 15)",
+    "4 \\cdot (-6) + 7 \\cdot (-3)",
+    "21",
+    "0 \\cdot 0) - 0 \\cdot (0 \\cdot 1 - 0 \\cdot 0) + 0 \\cdot (0 \\cdot 0 - 1 \\cdot 0)",
+    "0 + 0"
+  ],
+  "extracted_at": "2026-01-14T10:57:24.160244"
+}

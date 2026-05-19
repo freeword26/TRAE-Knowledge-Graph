@@ -1,0 +1,36 @@
+{
+  "file": "obsidian_toolkit\\dataview\\trae_queries\\ob_preprocessing\\02_质量控制指标.md",
+  "type": "document",
+  "headings": [
+    "📊 OB预处理质量控制指标",
+    "📋 概述",
+    "🎯 质量评分分布",
+    "文档质量评分统计",
+    "质量评分分布图",
+    "🔍 质量问题分析",
+    "低质量文档识别",
+    "质量问题类型统计",
+    "📈 质量趋势分析",
+    "每周质量评分变化"
+  ],
+  "key_points": [
+    "28*24*60*60*1000);",
+    "i*7*24*60*60*1000);",
+    "weekStart.getDay()); // 设置为该周的第一天(周日)",
+    "docDate.getDay()); // 设置为该周的第一天(周日)",
+    "(file.frontmatter.previous_quality_score ? file.frontmatter.previous_quality_score : 0)) as \"改进幅度\",",
+    "(file.frontmatter.previous_quality_score ? file.frontmatter.previous_quality_score : 0)) DESC",
+    "本查询需要文档包含特定的前置元数据字段：",
+    "`quality_score`: 质量评分 (0-100)",
+    "`quality_issues`: 质量问题描述",
+    "`quality_issue_type`: 质量问题类型",
+    "`previous_quality_score`: 之前的质量评分",
+    "`quality_improvement_notes`: 质量改进说明",
+    "`needs_review`: 是否需要复审 (true/false)",
+    "`reviewer`: 审核人",
+    "`review_deadline`: 审核截止日期",
+    "质量评分建议范围：90-100分为优秀，80-89分为良好，70-79分为中等，60-69分为及格，60分以下为不及格",
+    "这些查询结果会根据Obsidian中的文档变化实时更新"
+  ],
+  "extracted_at": "2026-01-14T05:24:32.187666"
+}

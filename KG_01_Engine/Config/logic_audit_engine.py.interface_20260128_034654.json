@@ -1,0 +1,15 @@
+{
+  "file": "core\\analysis\\logic_audit_engine.py",
+  "type": "python",
+  "functions": [
+    "__init__",
+    "define_logic_rules",
+    "integrate_domain_knowledge",
+    "_identify_cross_domain_connections",
+    "generate_original_theory",
+    "audit_theory_logic",
+    "generate_theory_report"
+  ],
+  "classes": [],
+  "extracted_at": "2026-01-14T05:24:12.649325"
+}

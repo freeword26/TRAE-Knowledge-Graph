@@ -1,0 +1,16 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\微积分\\微分方程\\高阶微分方程降阶.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "tags:",
+    "数学",
+    "\"[[---微分方程---]]\"",
+    "Cyletix",
+    "从这节开始将讨论二阶以上的微分方程. ",
+    "#Legacy_Draft: 1. $y^{(n)}=f(x)$",
+    "#Legacy_Draft: 2. $y''=f(x,y')$",
+    "#Legacy_Draft: 3. $y''=f(y,y')$"
+  ],
+  "extracted_at": "2026-01-14T10:57:23.119010"
+}

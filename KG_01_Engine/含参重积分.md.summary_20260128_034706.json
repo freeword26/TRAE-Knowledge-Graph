@@ -1,0 +1,19 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\微积分\\重积分\\含参重积分.md",
+  "type": "document",
+  "headings": [
+    "定义  ",
+    "计算",
+    "求导 ",
+    "换元"
+  ],
+  "key_points": [
+    "tags:",
+    "数学",
+    "\"[[---重积分---]]\"",
+    "## 定义  ",
+    "$\\alpha$为参数，$(x, y, z)$为空间变量，积分结果依赖于$\\alpha$。",
+    "$V$为积分区域。"
+  ],
+  "extracted_at": "2026-01-14T05:24:30.325253"
+}

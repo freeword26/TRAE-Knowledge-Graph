@@ -1,0 +1,14 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\微积分\\极限\\费马引理.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "tags:",
+    "数学",
+    "\"[[--微积分--]]\"",
+    ">[!info] 必要条件",
+    "反之不一定,如$y=x^{3}$,在$x=0$导数为0,但不是极值。",
+    "$y= \\lvert x \\rvert$ 在$x=0$处不可导,但$x=0$处取极小值。"
+  ],
+  "extracted_at": "2026-01-14T05:24:29.926127"
+}

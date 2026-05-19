@@ -1,0 +1,28 @@
+{
+  "file": ".trae\\documents\\plan_20260110_215757.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "**创建 CommandParser 类**：",
+    "实现自然语言指令解析功能",
+    "将用户模糊指令转换为结构化 JSON 格式",
+    "支持领域识别、时间范围提取、动作识别等核心功能",
+    "提供命令验证和错误处理机制",
+    "**创建 ErrorHandler 类**：",
+    "实现错误熔断与恢复机制",
+    "定义模块降级策略：",
+    "01 模块降级：NLP 洗涤失败时，将数据移动到 curation/failed_parse/ 文件夹",
+    "02 模块降级：HugeGraph 连接失败时，将图数据暂存为本地 .json 文件",
+    "实现重试机制和错误日志记录",
+    "创建 `shared_resources/command_parser/` 文件夹",
+    "创建 `shared_resources/error_handler/` 文件夹",
+    "创建 `storage/curation/failed_parse/` 文件夹",
+    "创建 `storage/graph/offline/` 文件夹用于离线存储",
+    "`shared_resources/command_parser/command_parser.py` - 命令解析器核心类",
+    "`shared_resources/error_handler/error_handler.py` - 错误处理器核心类",
+    "`shared_resources/error_handler/fallback_strategy.py` - 降级策略实现",
+    "`storage/curation/failed_parse/.index.json` - 失败解析文件索引",
+    "`storage/graph/offline/.index.json` - 离线存储文件索引"
+  ],
+  "extracted_at": "2026-01-14T10:57:09.669950"
+}

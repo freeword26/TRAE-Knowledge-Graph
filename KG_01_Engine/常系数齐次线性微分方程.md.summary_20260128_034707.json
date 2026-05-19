@@ -1,0 +1,25 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\微积分\\微分方程\\常系数齐次线性微分方程.md",
+  "type": "document",
+  "headings": [
+    "求解",
+    "1. $\\Delta > 0$",
+    "2. $\\Delta = 0$",
+    "3. $\\Delta < 0$",
+    "相关链接"
+  ],
+  "key_points": [
+    "tags:",
+    "数学",
+    "公式",
+    "\"[[---微分方程---]]\"",
+    "\"[[常系数线性微分方程]]\"",
+    "Cyletix",
+    "Homogeneous linear differential equations with constant coefficients",
+    "$$y''+P(x)y'+Q(x)y=0$$",
+    "e^{-x}}{2} $$",
+    "# 相关链接",
+    "[[复系数齐次线性微分方程]]"
+  ],
+  "extracted_at": "2026-01-14T05:24:29.618140"
+}

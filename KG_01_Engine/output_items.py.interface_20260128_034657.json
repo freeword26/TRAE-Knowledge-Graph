@@ -1,0 +1,24 @@
+// 永久保留 [KEEP]
+{
+  "file": "venv\\Lib\\site-packages\\openai\\resources\\evals\\runs\\output_items.py",
+  "type": "python",
+  "functions": [
+    "with_raw_response",
+    "with_streaming_response",
+    "retrieve",
+    "list",
+    "with_raw_response",
+    "with_streaming_response",
+    "retrieve",
+    "list",
+    "__init__",
+    "__init__",
+    "__init__",
+    "__init__"
+  ],
+  "classes": [
+    "OutputItems",
+    "AsyncOutputItems"
+  ],
+  "extracted_at": "2026-01-14T05:24:45.331516"
+}

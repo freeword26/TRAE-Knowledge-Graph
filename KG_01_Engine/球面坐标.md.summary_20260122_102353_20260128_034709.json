@@ -1,0 +1,15 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\微积分\\重积分\\球面坐标.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "tags:",
+    "数学",
+    "\"[[三重积分#球面坐标]]\"",
+    "#Legacy_Draft: 表面积微元",
+    "$r$ 是原点到点的直线距离。",
+    "$\\theta$ 是从正 $x$ 轴到点的投影在 $xy$ 平面的角度。",
+    "$\\phi$ 是从正 $z$ 轴到该点的角度。"
+  ],
+  "extracted_at": "2026-01-14T10:57:23.419655"
+}

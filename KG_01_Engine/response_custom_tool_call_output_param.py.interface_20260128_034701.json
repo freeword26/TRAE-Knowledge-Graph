@@ -1,0 +1,10 @@
+// 永久保留 [KEEP]
+{
+  "file": "venv\\Lib\\site-packages\\openai\\types\\responses\\response_custom_tool_call_output_param.py",
+  "type": "python",
+  "functions": [],
+  "classes": [
+    "ResponseCustomToolCallOutputParam"
+  ],
+  "extracted_at": "2026-01-14T05:24:49.676823"
+}

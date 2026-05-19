@@ -1,0 +1,39 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\Other\\李群李代数\\矩阵指数.md",
+  "type": "document",
+  "headings": [
+    "简介",
+    "定义",
+    "李代数版本的描述",
+    "几何意义",
+    "性质",
+    "推导",
+    "总结",
+    "计算",
+    "1. 幂级数展开 (Power Series Expansion)",
+    "2. 对角化 (Diagonalization)"
+  ],
+  "key_points": [
+    "tags:",
+    "数学",
+    "\"[[--线性代数--]]\"",
+    "\"[[--李群李代数--]]\"",
+    "\"[[指数导数]]\"",
+    "Cyletix",
+    "GPT-4",
+    "GPT-5",
+    "matrix exponential",
+    "指数映射",
+    "exponential map",
+    "## 简介",
+    "## 定义",
+    "$A\\in\\mathfrak{so}(3)$ → $\\exp(A)\\in SO(3)$  ",
+    "$A\\in\\mathfrak{su}(n)$ → $\\exp(A)\\in SU(n)$",
+    "## 几何意义",
+    "在李代数 $\\mathfrak{g}$ 中, $A$ 表示\"速度\" 或\"生成元\" ; ",
+    "在李群 $G$ 中, $e^A$ 表示\"运动\" 或\"有限变换\" . ",
+    "## 性质",
+    "当 $A$ 为对称矩阵时, $e^A$ 是正定矩阵"
+  ],
+  "extracted_at": "2026-01-14T05:24:28.876699"
+}

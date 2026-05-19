@@ -1,0 +1,21 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\Other\\复分析\\极点的计算方法.md",
+  "type": "document",
+  "headings": [
+    "问题",
+    "1. 题目分析",
+    "2. 转化为指数形式",
+    "3. 求解 $z$",
+    "4. 取不同的 $k$ 值",
+    "5. 结论"
+  ],
+  "key_points": [
+    "tags:",
+    "数学",
+    "\"[[--复分析--]]\"",
+    "### 问题",
+    "i \\frac{\\sqrt{2}}{2}",
+    "i \\frac{\\sqrt{2}}{2}"
+  ],
+  "extracted_at": "2026-01-14T05:24:28.576378"
+}

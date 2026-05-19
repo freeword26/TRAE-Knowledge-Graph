@@ -1,0 +1,39 @@
+{
+  "file": "knowledge_graph_project\\knowledge_cards\\knowledge_cards_system\\reports\\terminology_dictionary.md",
+  "type": "document",
+  "headings": [
+    "知识卡片术语词典",
+    "概述",
+    "统计信息",
+    "机器学习",
+    "基础概念",
+    "a/b testing",
+    "acceleration",
+    "anomaly detection",
+    "average sentence length",
+    "average word length"
+  ],
+  "key_points": [
+    "**特征工程术语**: 282 个",
+    "**NLP术语**: 183 个",
+    "**跨域关联**: 791 个",
+    "**内部关系**: 919 个",
+    "## 机器学习",
+    "**类型**: 基础概念",
+    "**置信度**: 1.00",
+    "**定义**: a/b testing 是机器学习和数据科学中的基础概念。",
+    "**标签**: 特征工程, 机器学习, 数据预处理",
+    "#### acceleration",
+    "**类型**: 基础概念",
+    "**置信度**: 1.00",
+    "**定义**: acceleration 是机器学习和数据科学中的基础概念。",
+    "**标签**: 特征工程, 机器学习, 数据预处理",
+    "#### anomaly detection",
+    "**类型**: 基础概念",
+    "**置信度**: 1.00",
+    "**定义**: anomaly detection 是机器学习和数据科学中的基础概念。",
+    "**标签**: 特征工程, 机器学习, 数据预处理",
+    "#### average sentence length"
+  ],
+  "extracted_at": "2026-01-14T05:24:24.856823"
+}

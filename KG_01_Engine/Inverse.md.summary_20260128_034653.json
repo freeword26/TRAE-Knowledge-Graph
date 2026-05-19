@@ -1,0 +1,14 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\Other\\抽象代数\\Inverse.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "tags:",
+    "数学",
+    "\"[[群|group]]\"",
+    "逆元",
+    "Cyletix",
+    "for all $g \\in G$, there is $h \\in G$, $g\\cdot h=h\\cdot g=e$"
+  ],
+  "extracted_at": "2026-01-14T05:24:28.748996"
+}

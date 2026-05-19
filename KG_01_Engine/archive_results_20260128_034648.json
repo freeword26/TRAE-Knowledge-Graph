@@ -1,0 +1,216 @@
+// 永久保留 [KEEP]
+{
+  "archive_result": {
+    "total_assets": 19,
+    "archived_assets": 19,
+    "failed_assets": 0,
+    "errors": [],
+    "results": [
+      {
+        "success": true,
+        "original_path": "f:\\软件开发\\research\\课题01\\24时区SKU寿命与全球脉冲预测研究报告.md",
+        "archived_path": "./archives\\high\\document/markdown\\50d3bb12_24时区SKU寿命与全球脉冲预测研究报告.md",
+        "metadata_path": "./archives\\high\\document/markdown\\50d3bb12_24时区SKU寿命与全球脉冲预测研究报告.md.metadata.json",
+        "archive_time": "2026-01-13T04:52:08.461051",
+        "asset_id": "asset_1768251128.459522_182218",
+        "value_level": "high"
+      },
+      {
+        "success": true,
+        "original_path": "f:\\软件开发\\research\\课题01\\SKU寿命跨时区传导机制研究.md",
+        "archived_path": "./archives\\high\\document/markdown\\40bd02f4_SKU寿命跨时区传导机制研究.md",
+        "metadata_path": "./archives\\high\\document/markdown\\40bd02f4_SKU寿命跨时区传导机制研究.md.metadata.json",
+        "archive_time": "2026-01-13T04:52:08.477744",
+        "asset_id": "asset_1768251128.476221_602505",
+        "value_level": "high"
+      },
+      {
+        "success": true,
+        "original_path": "f:\\软件开发\\research\\课题01\\SKU溢价机制分析与策略建议.md",
+        "archived_path": "./archives\\high\\document/markdown\\2c5d28b7_SKU溢价机制分析与策略建议.md",
+        "metadata_path": "./archives\\high\\document/markdown\\2c5d28b7_SKU溢价机制分析与策略建议.md.metadata.json",
+        "archive_time": "2026-01-13T04:52:08.494063",
+        "asset_id": "asset_1768251128.493558_175808",
+        "value_level": "high"
+      },
+      {
+        "success": true,
+        "original_path": "f:\\软件开发\\research\\课题01\\SKU溢价计算与分解.md",
+        "archived_path": "./archives\\high\\document/markdown\\a6d5cb11_SKU溢价计算与分解.md",
+        "metadata_path": "./archives\\high\\document/markdown\\a6d5cb11_SKU溢价计算与分解.md.metadata.json",
+        "archive_time": "2026-01-13T04:52:08.511743",
+        "asset_id": "asset_1768251128.508943_856100",
+        "value_level": "high"
+      },
+      {
+        "success": true,
+        "original_path": "f:\\软件开发\\research\\课题01\\SKU溢价预测模型开发.md",
+        "archived_path": "./archives\\high\\document/markdown\\5287f60d_SKU溢价预测模型开发.md",
+        "metadata_path": "./archives\\high\\document/markdown\\5287f60d_SKU溢价预测模型开发.md.metadata.json",
+        "archive_time": "2026-01-13T04:52:08.526903",
+        "asset_id": "asset_1768251128.52538_580123",
+        "value_level": "high"
+      },
+      {
+        "success": true,
+        "original_path": "f:\\软件开发\\research\\课题01\\全球脉冲预测模型构建.md",
+        "archived_path": "./archives\\high\\document/markdown\\69833fad_全球脉冲预测模型构建.md",
+        "metadata_path": "./archives\\high\\document/markdown\\69833fad_全球脉冲预测模型构建.md.metadata.json",
+        "archive_time": "2026-01-13T04:52:08.543877",
+        "asset_id": "asset_1768251128.542369_60822",
+        "value_level": "high"
+      },
+      {
+        "success": true,
+        "original_path": "f:\\软件开发\\research\\课题01\\实施工具与系统设计.md",
+        "archived_path": "./archives\\high\\document/markdown\\3a75ba13_实施工具与系统设计.md",
+        "metadata_path": "./archives\\high\\document/markdown\\3a75ba13_实施工具与系统设计.md.metadata.json",
+        "archive_time": "2026-01-13T04:52:08.562320",
+        "asset_id": "asset_1768251128.559097_436565",
+        "value_level": "high"
+      },
+      {
+        "success": true,
+        "original_path": "f:\\软件开发\\research\\课题01\\文化资本量化模型构建.md",
+        "archived_path": "./archives\\high\\document/markdown\\b4400e7b_文化资本量化模型构建.md",
+        "metadata_path": "./archives\\high\\document/markdown\\b4400e7b_文化资本量化模型构建.md.metadata.json",
+        "archive_time": "2026-01-13T04:52:08.578254",
+        "asset_id": "asset_1768251128.577745_419176",
+        "value_level": "high"
+      },
+      {
+        "success": true,
+        "original_path": "f:\\软件开发\\research\\课题01\\案例分析与最佳实践总结.md",
+        "archived_path": "./archives\\high\\document/markdown\\2eb5a7b6_案例分析与最佳实践总结.md",
+        "metadata_path": "./archives\\high\\document/markdown\\2eb5a7b6_案例分析与最佳实践总结.md.metadata.json",
+        "archive_time": "2026-01-13T04:52:08.600580",
+        "asset_id": "asset_1768251128.597531_863703",
+        "value_level": "high"
+      },
+      {
+        "success": true,
+        "original_path": "f:\\软件开发\\research\\课题01\\模型参数调优.md",
+        "archived_path": "./archives\\high\\document/markdown\\2f90a054_模型参数调优.md",
+        "metadata_path": "./archives\\high\\document/markdown\\2f90a054_模型参数调优.md.metadata.json",
+        "archive_time": "2026-01-13T04:52:08.618809",
+        "asset_id": "asset_1768251128.617285_848777",
+        "value_level": "high"
+      },
+      {
+        "success": true,
+        "original_path": "f:\\软件开发\\research\\课题01\\模型验证与评估.md",
+        "archived_path": "./archives\\high\\document/markdown\\e73d38ed_模型验证与评估.md",
+        "metadata_path": "./archives\\high\\document/markdown\\e73d38ed_模型验证与评估.md.metadata.json",
+        "archive_time": "2026-01-13T04:52:08.637121",
+        "asset_id": "asset_1768251128.635604_510637",
+        "value_level": "high"
+      },
+      {
+        "success": true,
+        "original_path": "f:\\软件开发\\research\\课题01\\特征工程与变量选择.md",
+        "archived_path": "./archives\\high\\document/markdown\\33af38a7_特征工程与变量选择.md",
+        "metadata_path": "./archives\\high\\document/markdown\\33af38a7_特征工程与变量选择.md.metadata.json",
+        "archive_time": "2026-01-13T04:52:08.654957",
+        "asset_id": "asset_1768251128.652179_626680",
+        "value_level": "high"
+      },
+      {
+        "success": true,
+        "original_path": "f:\\软件开发\\research\\课题01\\特征工程与数据标准化.md",
+        "archived_path": "./archives\\high\\document/markdown\\ee0b0d2d_特征工程与数据标准化.md",
+        "metadata_path": "./archives\\high\\document/markdown\\ee0b0d2d_特征工程与数据标准化.md.metadata.json",
+        "archive_time": "2026-01-13T04:52:08.674571",
+        "asset_id": "asset_1768251128.673456_314423",
+        "value_level": "high"
+      },
+      {
+        "success": true,
+        "original_path": "f:\\软件开发\\research\\课题01\\跨时区SKU溢价策略优化.md",
+        "archived_path": "./archives\\high\\document/markdown\\c76b457f_跨时区SKU溢价策略优化.md",
+        "metadata_path": "./archives\\high\\document/markdown\\c76b457f_跨时区SKU溢价策略优化.md.metadata.json",
+        "archive_time": "2026-01-13T04:52:08.698940",
+        "asset_id": "asset_1768251128.695929_512441",
+        "value_level": "high"
+      },
+      {
+        "success": true,
+        "original_path": "f:\\软件开发\\research\\课题01\\技能树掌握度与生存韧性系数计算.md",
+        "archived_path": "./archives\\high\\document/markdown\\af22f4bf_技能树掌握度与生存韧性系数计算.md",
+        "metadata_path": "./archives\\high\\document/markdown\\af22f4bf_技能树掌握度与生存韧性系数计算.md.metadata.json",
+        "archive_time": "2026-01-13T04:52:08.728532",
+        "asset_id": "asset_1768251128.719721_329660",
+        "value_level": "high"
+      },
+      {
+        "success": true,
+        "original_path": "f:\\软件开发\\research\\课题01\\数据清洗与预处理.md",
+        "archived_path": "./archives\\high\\document/markdown\\be472c40_数据清洗与预处理.md",
+        "metadata_path": "./archives\\high\\document/markdown\\be472c40_数据清洗与预处理.md.metadata.json",
+        "archive_time": "2026-01-13T04:52:08.754554",
+        "asset_id": "asset_1768251128.75151_394751",
+        "value_level": "high"
+      },
+      {
+        "success": true,
+        "original_path": "f:\\软件开发\\research\\课题01\\数据采集与清洗.md",
+        "archived_path": "./archives\\high\\document/markdown\\6e6086a9_数据采集与清洗.md",
+        "metadata_path": "./archives\\high\\document/markdown\\6e6086a9_数据采集与清洗.md.metadata.json",
+        "archive_time": "2026-01-13T04:52:08.796535",
+        "asset_id": "asset_1768251128.791945_736146",
+        "value_level": "high"
+      },
+      {
+        "success": true,
+        "original_path": "f:\\软件开发\\research\\课题01\\SKU溢价机制分析.md",
+        "archived_path": "./archives\\high\\document/markdown\\0b9947df_SKU溢价机制分析.md",
+        "metadata_path": "./archives\\high\\document/markdown\\0b9947df_SKU溢价机制分析.md.metadata.json",
+        "archive_time": "2026-01-13T04:52:08.819587",
+        "asset_id": "asset_1768251128.816549_351959",
+        "value_level": "high"
+      },
+      {
+        "success": true,
+        "original_path": "f:\\软件开发\\research\\课题01\\全球时区市场特征分析.md",
+        "archived_path": "./archives\\high\\document/markdown\\807859bf_全球时区市场特征分析.md",
+        "metadata_path": "./archives\\high\\document/markdown\\807859bf_全球时区市场特征分析.md.metadata.json",
+        "archive_time": "2026-01-13T04:52:08.855925",
+        "asset_id": "asset_1768251128.853367_666493",
+        "value_level": "high"
+      }
+    ],
+    "validation": {
+      "total_assets": 19,
+      "valid_assets": 19,
+      "invalid_assets": 0,
+      "errors": [],
+      "warnings": [],
+      "status": "success"
+    }
+  },
+  "archive_report": {
+    "archive_root": "./archives",
+    "validation": {
+      "total_assets": 19,
+      "valid_assets": 19,
+      "invalid_assets": 0,
+      "errors": [],
+      "warnings": [],
+      "status": "success"
+    },
+    "distribution": {
+      "by_level": {
+        "critical": 0,
+        "high": 57,
+        "medium": 0,
+        "low": 0,
+        "trivial": 0
+      },
+      "by_type": {
+        "document_markdown": 57
+      },
+      "total_size": 364927
+    },
+    "report_time": "2026-01-13T04:52:08.884461",
+    "archived_assets_count": 19
+  }
+}

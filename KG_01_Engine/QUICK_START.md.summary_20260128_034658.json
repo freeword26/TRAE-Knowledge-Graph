@@ -1,0 +1,18 @@
+{
+  "file": "obsidian_toolkit\\docs\\icons\\QUICK_START.md",
+  "type": "document",
+  "headings": [
+    "🚀 Emoji图标工具快速开始",
+    "演示文件",
+    "实际使用",
+    "注意事项"
+  ],
+  "key_points": [
+    "`demo_emoji_icons.html` - 查看功能演示",
+    "`icons/` - 存放演示图标文件",
+    "实际下载需要网络连接",
+    "建议先查看 README.md 了解完整功能",
+    "可以自定义emoji集合文件"
+  ],
+  "extracted_at": "2026-01-14T05:24:32.310257"
+}

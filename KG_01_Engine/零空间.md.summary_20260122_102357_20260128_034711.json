@@ -1,0 +1,19 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\线性代数\\线性空间\\零空间.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "tags:",
+    "数学",
+    "\"[[---线性空间---]]\"",
+    "核空间",
+    "核",
+    "kernel",
+    "null space",
+    "Cyletix",
+    "#Legacy_Draft: 定义",
+    "\\lambda I) =\\text{Null}(A - \\lambda I) = \\{ v \\mid (A - \\lambda I)v = 0 \\}$$",
+    "2 = 2"
+  ],
+  "extracted_at": "2026-01-14T10:57:24.190112"
+}

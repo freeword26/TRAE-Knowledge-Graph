@@ -1,0 +1,14 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\线性代数\\线性空间\\内积空间.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "tags:",
+    "数学",
+    "\"[[---线性空间---]]\"",
+    "Inner product space",
+    "Cyletix",
+    "内积空间是增添了内积运算的[[线性空间|向量空间]]，它推广了原来欧几里德空间的点积，而从比较一般的角度看待向量的“夹角”、“长度”还有正交性。"
+  ],
+  "extracted_at": "2026-01-14T05:24:31.487015"
+}

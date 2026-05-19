@@ -1,0 +1,29 @@
+// 永久保留 [KEEP]
+{
+  "file": "venv\\Lib\\site-packages\\sqlalchemy\\log.py",
+  "type": "python",
+  "functions": [
+    "_add_default_handler",
+    "_qual_logger_name_for_cls",
+    "class_logger",
+    "_should_log_debug",
+    "_should_log_info",
+    "__init__",
+    "debug",
+    "info",
+    "warning",
+    "error",
+    "exception",
+    "critical",
+    "log",
+    "isEnabledFor",
+    "getEffectiveLevel",
+    "instance_logger",
+    "__get__",
+    "__get__",
+    "__get__",
+    "__set__"
+  ],
+  "classes": [],
+  "extracted_at": "2026-01-14T05:25:24.070094"
+}

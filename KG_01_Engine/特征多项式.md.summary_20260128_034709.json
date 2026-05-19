@@ -1,0 +1,13 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\线性代数\\相似变换\\特征多项式.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "tags:",
+    "数学",
+    "\"[[---相似变换---]]\"",
+    "Cyletix",
+    "矩阵 $A$ 的特征多项式为 行列式 $\\det(A - \\lambda I) = 0$ 确定的多项式。"
+  ],
+  "extracted_at": "2026-01-14T05:24:31.279960"
+}

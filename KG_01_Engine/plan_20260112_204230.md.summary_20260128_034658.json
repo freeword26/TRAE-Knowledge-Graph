@@ -1,0 +1,39 @@
+{
+  "file": ".trae\\documents\\plan_20260112_204230.md",
+  "type": "document",
+  "headings": [
+    "赛博战略推演室：T26-T45任务树实施计划",
+    "1. 商业推演：基于贝叶斯定理的SKU动态套利审计",
+    "核心文件扩展",
+    "功能实现",
+    "2. 社会学调研：T1-145协议下的社会现象语义抓取与刚需评估",
+    "核心文件创建与扩展",
+    "功能实现",
+    "3. 宏观经济：AI协作产业链的GDP贡献率与岗位对冲模拟",
+    "核心文件扩展",
+    "功能实现"
+  ],
+  "key_points": [
+    "**扩展 `math_prover.py`**：",
+    "添加 `bayesian_sku_audit` 方法，实现基于贝叶斯定理的SKU动态定价审计",
+    "集成 `jensen_inequality_risk` 到SKU风险评估",
+    "添加 `kirchhoff_flow_conservation` 到SKU现金流分析",
+    "**扩展 `sku_decision_engine.py`**：",
+    "集成 `MathProver` 类，实现数学定理驱动的SKU决策",
+    "添加 `dynamic_pricing_audit` 函数，支持实时价格调整审计",
+    "实现跨时区套利机会识别",
+    "贝叶斯动态定价：根据实时销售数据调整价格预期",
+    "风险溢价评估：使用杰森不等式评估价格波动风险",
+    "现金流守恒检查：使用基尔霍夫定律检查SKU现金流逻辑",
+    "**创建 `social_semantic_crawler.py`**：",
+    "实现社交媒体语义标签抓取",
+    "集成布尔迪厄\"场域\"理论分析框架",
+    "支持语义降维提取商业机会点",
+    "**扩展 `retail_simulator.py`**：",
+    "增强 `calculate_social_risk_factor` 方法",
+    "添加 `field_analysis` 方法，实现场域理论分析",
+    "扩展 `calculate_rigid_demand_conversion` 支持语义驱动的需求评估",
+    "社会现象语义抓取：监控\"焦虑、隔离、效率\"等关键词"
+  ],
+  "extracted_at": "2026-01-14T05:24:10.322647"
+}

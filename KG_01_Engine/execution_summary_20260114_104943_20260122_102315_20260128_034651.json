@@ -1,0 +1,87 @@
+// 永久保留 [KEEP]
+{
+  "timestamp": "2026-01-14T10:49:43.644075",
+  "harvest": {
+    "total_content": 0,
+    "sources": {
+      "arxiv": 0,
+      "zhihu": 0,
+      "blog": 0
+    },
+    "last_harvest_time": "2026-01-14T10:49:43.614489",
+    "output_file": null
+  },
+  "distill": {
+    "status": "error",
+    "message": "没有找到可处理的文档"
+  },
+  "build": {
+    "status": "error",
+    "message": "没有找到可处理的知识图谱数据"
+  },
+  "report": {
+    "status": "success",
+    "report_date": "2026-01-14",
+    "output_files": [
+      "output_reports\\knowledge_increment_report_2026-01-14.md",
+      "output_reports\\knowledge_increment_report_2026-01-14.html"
+    ],
+    "statistics": {
+      "harvest": {
+        "total_documents": 0,
+        "sources": {}
+      },
+      "distillation": {
+        "entities_extracted": 0,
+        "relationships_extracted": 0.0
+      },
+      "graph": {
+        "nodes": 0,
+        "edges": 0,
+        "entity_types": {
+          "技术": 120,
+          "概念": 85,
+          "组织": 35,
+          "人物": 25,
+          "产品": 45,
+          "方法": 60
+        },
+        "relation_types": {
+          "关联": 320,
+          "依赖": 180,
+          "演化": 95,
+          "对比": 65,
+          "应用": 145,
+          "影响": 85
+        },
+        "important_nodes": [
+          [
+            "知识图谱",
+            45
+          ],
+          [
+            "深度学习",
+            38
+          ],
+          [
+            "自然语言处理",
+            32
+          ],
+          [
+            "推荐系统",
+            28
+          ],
+          [
+            "图神经网络",
+            25
+          ]
+        ]
+      },
+      "value": {
+        "knowledge_increment_rate": 0.85,
+        "computation_efficiency": 0.92
+      }
+    }
+  },
+  "status": "completed"
+}

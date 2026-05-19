@@ -1,0 +1,35 @@
+{
+  "file": "01_Engine\\00_Dashboard.md",
+  "type": "document",
+  "headings": [
+    "00_Dashboard - 系统控制面板",
+    "系统概览",
+    "核心功能入口",
+    "🚀 启动控制",
+    "📊 报告与监控",
+    "⚙️ 配置管理",
+    "📝 提示与指南",
+    "系统状态",
+    "快速操作",
+    "立即执行清理"
+  ],
+  "key_points": [
+    "系统控制面板",
+    "**当前时间**: 2026-01-12 06:03:33",
+    "**运行模式**: 闻鸡起舞全自动进化模式",
+    "**最后维护时间**: 2026-01-12",
+    "[开始夜间维护](./Start_Nightly_Process.bat)",
+    "[手动执行Vault清理](./vault_purger.py)",
+    "[晨间报告](./Morning_Report.md)",
+    "[夜间维护日志](./nightly_maintenance.log)",
+    "[夜间维护配置](./nightly_config.json)",
+    "[规则配置](./Scripts/rules.py)",
+    "[夜间维护任务说明](./Trae_Prompts/Nightly_Maintenance_Task.md)",
+    "[精英合成提示](./Trae_Prompts/1_Percent_Elite_Synthesis.md)",
+    "**成功任务数**: 2",
+    "**失败任务数**: 0",
+    "**任务成功率**: 100.0% （如果有任务执行）",
+    "*此控制面板由系统自动生成，用于快速访问核心功能*"
+  ],
+  "extracted_at": "2026-01-14T05:24:11.239624"
+}

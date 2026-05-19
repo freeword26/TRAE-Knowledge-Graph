@@ -1,0 +1,28 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\微积分\\级数\\几何级数.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "tags:",
+    "数学",
+    "\"[[---级数---]]\"",
+    "Cyletix",
+    "DeepSeekV3",
+    "GPT-4o",
+    "Wikipedia",
+    "#Legacy_Draft: 定义",
+    "$a$ 是首项，",
+    "$r$ 是公比（common ratio）",
+    "r}$。",
+    "r}.",
+    "r^n}{1 - r} \\quad (r \\neq 1)",
+    "r}",
+    "x}$ 在 $x = 0$ 处的泰勒展开为：",
+    "x} = 1 + x + x^2 + x^3 + \\cdots \\quad (|x| < 1)",
+    "x}$ 下的特例。",
+    "r^n}{1 - r} \\quad (r \\neq 1)",
+    "r}",
+    "rS = a \\implies S(1 - r) = a."
+  ],
+  "extracted_at": "2026-01-14T10:57:23.307520"
+}

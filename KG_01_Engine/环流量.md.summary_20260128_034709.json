@@ -1,0 +1,19 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\微积分\\曲线曲面积分\\环流量.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "tags:",
+    "数学",
+    "\"[[---曲线曲面积分---]]\"",
+    "Cyletix",
+    "GPT-4",
+    "Circulation",
+    "环流量是指沿闭合曲线的向量场的线积分：",
+    "$\\Gamma$ 是环流量。",
+    "$C$ 是闭合曲线。",
+    "$v$ 是速度矢量。",
+    "$dr$ 是沿曲线 $C$ 的微小位移矢量。"
+  ],
+  "extracted_at": "2026-01-14T05:24:29.776945"
+}

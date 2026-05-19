@@ -1,0 +1,28 @@
+{
+  "file": "docs\\feature_engineering_dictionaries\\vocabularies\\color_terms\\international_color_standards.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "红 (hóng) - Red",
+    "橙 (chéng) - Orange  ",
+    "黄 (huáng) - Yellow",
+    "绿 (lǜ) - Green",
+    "青 (qīng) - Cyan/Teal",
+    "蓝 (lán) - Blue",
+    "紫 (zǐ) - Purple",
+    "黑 (hēi) - Black",
+    "白 (bái) - White",
+    "灰 (huī) - Gray",
+    "朱红 (zhū hóng) - Vermilion",
+    "胭脂红 (yān zhī hóng) - Carmine",
+    "玫瑰红 (méi guī hóng) - Rose Red",
+    "桃红 (táo hóng) - Peach",
+    "粉红 (fěn hóng) - Pink",
+    "橙红 (chéng hóng) - Orange Red",
+    "橘红 (jú hóng) - Tangerine",
+    "杏黄 (xìng huáng) - Apricot",
+    "柠檬黄 (níng méng huáng) - Lemon",
+    "金黄 (jīn huáng) - Golden"
+  ],
+  "extracted_at": "2026-01-14T10:57:14.073581"
+}

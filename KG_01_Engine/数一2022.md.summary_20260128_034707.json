@@ -1,0 +1,39 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\Other\\例题\\高数1真题\\数一2022.md",
+  "type": "document",
+  "headings": [
+    "一、选择题  ",
+    "(1)  ",
+    "(2)  ",
+    "(2)  ",
+    "(3)  ",
+    "(4)  ",
+    "(5)  ",
+    "(6)  ",
+    "(7)  ",
+    "(8)  "
+  ],
+  "key_points": [
+    "tags:",
+    "数学",
+    "例题",
+    "真题",
+    "# 一、选择题  ",
+    "(1) 分析题式  ",
+    "由原式 $\\displaystyle \\lim _{x \\rightarrow 1} \\frac{f(x)}{\\ln x}=1$, 将 $x=1$ 代入分母，$\\displaystyle \\lim _{x \\rightarrow 1} \\ln x=0$  ",
+    "(2)分子与分母为等价无穷小  ",
+    "已知分母为0  ",
+    "则分子也为 0 ，所以 $\\displaystyle \\lim _{x \\rightarrow 1} f(x)=0$  ",
+    "乘法求导:先一后二<br>![|200](/_assets_/Images/20241205131412.png)",
+    "计算偏导数：  ",
+    "计算 $z$ 对 $x$ 的偏导数：$\\frac{\\partial z}{\\partial x} = yf\\left(\\frac{y}{x}\\right) - y^2f'\\left(\\frac{y}{x}\\right)\\frac{1}{x}$  ",
+    "计算 $z$ 对 $y$ 的偏导数：$\\frac{\\partial z}{\\partial y} = xf\\left(\\frac{y}{x}\\right) + xyf'\\left(\\frac{y}{x}\\right)\\frac{1}{x}$  ",
+    "将两个偏导数代入题式：$x\\frac{\\partial z}{\\partial x} + y\\frac{\\partial z}{\\partial y} = y^2(\\ln y - \\ln x)$  ",
+    "得$xyf\\left(\\frac{y}{x}\\right) - y^2f'\\left(\\frac{y}{x}\\right) + xyf\\left(\\frac{y}{x}\\right) + y^2f'\\left(\\frac{y}{x}\\right) = y^2(\\ln y - \\ln x)$  ",
+    "化简左边后，得：$2xyf\\left(\\frac{y}{x}\\right) = y^2(\\ln y - \\ln x)$  ",
+    "$\\xrightarrow[]{\\text{同除}x^2}\\frac yxf\\left(\\frac yx\\right)=\\left(\\frac yx\\right)^2\\ln\\frac yx.$  ",
+    "令$\\xrightarrow[]{u=\\frac{y}{x}}u f(u)=u^2 \\ln u$  ",
+    "解出 : $f(u)=\\frac{1}{2} u \\ln u, u>0$.  "
+  ],
+  "extracted_at": "2026-01-14T05:24:28.463623"
+}

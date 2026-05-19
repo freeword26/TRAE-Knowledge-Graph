@@ -1,0 +1,151 @@
+// 永久保留 [KEEP]
+{
+  "timestamp": "2026-01-21T03:18:41.484792",
+  "task_id": "T1",
+  "task_name": "系统存储检查",
+  "status": "completed",
+  "disk_usage": {
+    "C:\\": {
+      "device": "C:\\",
+      "fstype": "NTFS",
+      "opts": "rw,fixed",
+      "total": 106634932224,
+      "used": 54055038976,
+      "free": 52579893248,
+      "percent": 50.7
+    },
+    "D:\\": {
+      "device": "D:\\",
+      "fstype": "NTFS",
+      "opts": "rw,fixed",
+      "total": 196496846848,
+      "used": 25531400192,
+      "free": 170965446656,
+      "percent": 13.0
+    },
+    "E:\\": {
+      "device": "E:\\",
+      "fstype": "NTFS",
+      "opts": "rw,fixed",
+      "total": 195901263872,
+      "used": 125293887488,
+      "free": 70607376384,
+      "percent": 64.0
+    },
+    "F:\\": {
+      "device": "F:\\",
+      "fstype": "NTFS",
+      "opts": "rw,fixed",
+      "total": 1800392232960,
+      "used": 97811230720,
+      "free": 1702581002240,
+      "percent": 5.4
+    },
+    "H:\\": {
+      "device": "H:\\",
+      "fstype": "NTFS",
+      "opts": "rw,fixed",
+      "total": 1000202039296,
+      "used": 822703194112,
+      "free": 177498845184,
+      "percent": 82.3
+    },
+    "J:\\": {
+      "device": "J:\\",
+      "fstype": "FAT32",
+      "opts": "rw,removable",
+      "total": 62897717248,
+      "used": 58269171712,
+      "free": 4628545536,
+      "percent": 92.6
+    }
+  },
+  "file_system_health": {
+    "C:\\": {
+      "status": "healthy",
+      "fstype": "NTFS",
+      "accessible": true
+    },
+    "D:\\": {
+      "status": "healthy",
+      "fstype": "NTFS",
+      "accessible": true
+    },
+    "E:\\": {
+      "status": "healthy",
+      "fstype": "NTFS",
+      "accessible": true
+    },
+    "F:\\": {
+      "status": "healthy",
+      "fstype": "NTFS",
+      "accessible": true
+    },
+    "H:\\": {
+      "status": "healthy",
+      "fstype": "NTFS",
+      "accessible": true
+    },
+    "I:\\": {
+      "status": "unhealthy",
+      "fstype": "",
+      "accessible": false,
+      "error": "[WinError 21] 设备未就绪。: 'I:\\\\'"
+    },
+    "J:\\": {
+      "status": "healthy",
+      "fstype": "FAT32",
+      "accessible": true
+    }
+  },
+  "storage_status": {
+    "C:\\": {
+      "status": "healthy",
+      "percent_used": 50.7,
+      "total_gb": 99.31,
+      "used_gb": 50.34,
+      "free_gb": 48.97
+    },
+    "D:\\": {
+      "status": "healthy",
+      "percent_used": 13.0,
+      "total_gb": 183.0,
+      "used_gb": 23.78,
+      "free_gb": 159.22
+    },
+    "E:\\": {
+      "status": "healthy",
+      "percent_used": 64.0,
+      "total_gb": 182.45,
+      "used_gb": 116.69,
+      "free_gb": 65.76
+    },
+    "F:\\": {
+      "status": "healthy",
+      "percent_used": 5.4,
+      "total_gb": 1676.75,
+      "used_gb": 91.09,
+      "free_gb": 1585.65
+    },
+    "H:\\": {
+      "status": "warning",
+      "percent_used": 82.3,
+      "total_gb": 931.51,
+      "used_gb": 766.2,
+      "free_gb": 165.31
+    },
+    "J:\\": {
+      "status": "critical",
+      "percent_used": 92.6,
+      "total_gb": 58.58,
+      "used_gb": 54.27,
+      "free_gb": 4.31
+    }
+  },
+  "summary": {
+    "total_partitions": 6,
+    "healthy_partitions": 4,
+    "warning_partitions": 1,
+    "critical_partitions": 1
+  }
+}

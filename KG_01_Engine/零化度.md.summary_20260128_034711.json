@@ -1,0 +1,22 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\线性代数\\线性空间\\零化度.md",
+  "type": "document",
+  "headings": [
+    "计算方法",
+    "特殊情况",
+    "示例"
+  ],
+  "key_points": [
+    "tags:",
+    "数学",
+    "\"[[---线性空间---]]\"",
+    "nullity",
+    "Cyletix",
+    "零化度(Nullity)是矩阵[[零空间]]的维数, 即所有使得$Ax = 0$的向量集合的维数. ",
+    "\\lambda I) = \\dim(\\text{Null}(A - \\lambda I))$$",
+    "\\text{rank}(A) $$",
+    "\\text{rank}(A) $$",
+    "2 = 2"
+  ],
+  "extracted_at": "2026-01-14T05:24:31.658023"
+}

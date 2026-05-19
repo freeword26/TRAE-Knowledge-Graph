@@ -1,0 +1,28 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\微积分\\曲线曲面积分\\斯托克斯公式.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "tags:",
+    "数学",
+    "公式",
+    "斯托克斯定理",
+    "Stokes theorem",
+    "\"[[---曲线曲面积分---]]\"",
+    "#Legacy_Draft: 定义",
+    "$\\mathbf{F}$ 是三维空间向量场, 可写成对坐标轴的分量形式$\\mathbf{F} = (F_x, F_y, F_z)$ 。",
+    "$d\\mathbf{r}$ 是曲线积分的微小路径元素。",
+    "$\\partial S$ 是曲面 $S$ 的边界曲线，取正方向（根据右手法则）。",
+    "$\\nabla \\times \\mathbf{F}$ 是 $\\mathbf{F}$ 的[[旋度]]。",
+    "$d\\mathbf{S}$ 是曲面积分的微小面积元素。",
+    "\\frac{\\partial F_y}{\\partial z}, \\frac{\\partial F_x}{\\partial z} - \\frac{\\partial F_z}{\\partial x}, \\frac{\\partial F_y}{\\partial x} - \\frac{\\partial F_x}{\\partial y} \\right) ",
+    "\\frac{\\partial F_y}{\\partial z} \\right) dS_x + \\left( \\frac{\\partial F_x}{\\partial z} - \\frac{\\partial F_z}{\\partial x} \\right) dS_y + \\left( \\frac{\\partial F_y}{\\partial x} - \\frac{\\partial F_x}{\\partial y} \\right) dS_z \\right) $$",
+    "#Legacy_Draft: 示例",
+    "\\frac{\\partial 0}{\\partial z}, \\frac{\\partial 0}{\\partial z} - \\frac{\\partial z^2}{\\partial x}, \\frac{\\partial 0}{\\partial x} - \\frac{\\partial 0}{\\partial y} \\right) = (0, 0, 0) $$",
+    "\\frac{\\partial (-x)}{\\partial z}, \\frac{\\partial y}{\\partial z} - \\frac{\\partial 0}{\\partial x}, \\frac{\\partial (-x)}{\\partial x} - \\frac{\\partial y}{\\partial y} \\right) = (0, 0, -1 - (-1)) = (0, 0, -2) $$",
+    "x \\, dy + 0 \\, dz) = -2\\pi $$",
+    "#Legacy_Draft: 应用",
+    "$M$ 是一个带方向的 $n$ 维流形（例如平面、曲面或更高维超曲面）。"
+  ],
+  "extracted_at": "2026-01-14T10:57:23.159275"
+}

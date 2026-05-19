@@ -1,0 +1,26 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\线性代数\\线性空间\\维数.md",
+  "type": "document",
+  "headings": [
+    "Introduction",
+    "Definition",
+    "Properties",
+    "Examples",
+    "Applications"
+  ],
+  "key_points": [
+    "tags:",
+    "数学",
+    "\"[[---线性空间---]]\"",
+    "Dimension",
+    "Cyletix",
+    "GPT-4",
+    "#### Introduction",
+    "**零维空间**：仅包含零向量。",
+    "**一维空间**：所有向量都可以表示为一个基向量的倍数。",
+    "**二维空间**：平面上所有向量都可以表示为两个基向量的线性组合。",
+    "实数集 $\\mathbb{R}$ 是一个一维向量空间。",
+    "平面上的向量集 $\\mathbb{R}^2$ 是一个二维向量空间。"
+  ],
+  "extracted_at": "2026-01-14T05:24:31.643182"
+}

@@ -1,0 +1,22 @@
+{
+  "file": "OPEN_NOTEBOOK_DEPLOYMENT_GUIDE.md",
+  "type": "document",
+  "headings": [
+    "改为 8503 端口"
+  ],
+  "key_points": [
+    "将 `open-notebook-compose.yml` 复制到项目目录",
+    "将 `open-notebook-env.example` 复制到项目目录并命名为 `.env`",
+    "`-f`: 指定 Compose 配置文件",
+    "`-d`: 后台运行模式",
+    "\"8503:3000\"  # 改为 8503 端口",
+    "数据库：`./DATA/surrealdb`",
+    "文件上传：`./DATA/uploads`",
+    "缓存：`./DATA/cache`",
+    "**前端**：Next.js 应用",
+    "**后端**：Python FastAPI",
+    "**数据库**：SurrealDB 图数据库",
+    "**容器编排**：Docker Compose"
+  ],
+  "extracted_at": "2026-01-14T10:57:09.112446"
+}

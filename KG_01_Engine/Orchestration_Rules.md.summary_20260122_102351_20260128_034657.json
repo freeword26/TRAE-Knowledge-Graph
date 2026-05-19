@@ -1,0 +1,25 @@
+{
+  "file": ".trae\\Orchestration_Rules.md",
+  "type": "document",
+  "headings": [
+    "每周一执行"
+  ],
+  "key_points": [
+    "type: \"manual\"",
+    "type: \"schedule\"",
+    "id: \"task1\"",
+    "id: \"task2\"",
+    "id: \"task3\"",
+    "id: \"task4\"",
+    "id: \"task5\"",
+    "id: \"task6\"",
+    "name: \"任务执行失败率过高\"",
+    "name: \"资源利用率过高\"",
+    "name: \"任务执行延迟率过高\"",
+    "[.trae/Autopilot_Workflow.md](Autopilot_Workflow.md)",
+    "[.trae/Master_Mission_Control.md](Master_Mission_Control.md)",
+    "[.trae/Agent3_System_Prompt.md](Agent3_System_Prompt.md)",
+    "[.trae/Daily_Report.md](Daily_Report.md)"
+  ],
+  "extracted_at": "2026-01-14T10:57:09.227023"
+}

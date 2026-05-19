@@ -1,0 +1,31 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\Other\\例题\\高数1真题\\数一2021.md",
+  "type": "document",
+  "headings": [
+    "(7)",
+    "答案"
+  ],
+  "key_points": [
+    "tags:",
+    "数学",
+    "例题",
+    "真题",
+    "#Legacy_Draft: 一、选择题",
+    "数一2021 答 应选 D. ",
+    "思路",
+    "这道题先使用导数的定义，",
+    "在连续使用两次洛必达求得求得极限",
+    "因为 $\\displaystyle  f'(0) \\xlongequal[]{\\text{导数定义}}\\lim_{x \\to 0} \\frac{f(x) - f(0)}{x} \\xlongequal[f(0)=1]{f(x)=\\frac{e^{x}-1}{x}}\\lim_{x \\to 0} \\frac{\\frac{e^x - 1}{x} - x}{x}$",
+    "$\\displaystyle  \\xlongequal[]{\\text{通分}}\\lim_{x \\to 0} \\frac{e^x - 1 - x}{x^2} \\xlongequal[\\text{或洛必达}]{\\text{泰勒}}\\lim_{x \\to 0} \\frac{1}{2}x^2 = \\frac{1}{2}$",
+    "解",
+    "根据全微分的定义：$\\mathrm{d} f(1,1)=f_1^{\\prime}(1,1) \\mathrm{d} x+f_2^{\\prime}(1,1) \\mathrm{d} y$",
+    "需要对 $f(x+1, \\mathrm{e}^x) = x(x+1)^2$ 和 $f(x, x^2) = 2x^2 \\ln x$ 分别对 $x$ 求导",
+    "对 $f(x+1, \\mathrm{e}^x) = x(x+1)^2\\xrightarrow[]{\\text{等式左右都对}x\\text{求导}}$\t",
+    "$\\displaystyle f_1'(x+1, \\mathrm{e}^x) + f_2'(x+1, \\mathrm{e}^x) \\cdot \\mathrm{e}^x = (x+1)^2 + 2x(x+1)$",
+    "代入 $x=0$ 得到: $f_1'(1,1) + f_2'(1,1) = 1$",
+    "对 $f(x, x^2) = 2x^2 \\ln x\\xrightarrow[]{\\text{等式左右都对}x\\text{求导}}$",
+    "$\\displaystyle f_1'(x, x^2) + 2x \\cdot f_2'(x, x^2) = 4x \\ln x + 2x$\t",
+    "代入 $x=1$ ，得到 $f_1'(1,1) + 2f_2'(1,1) = 2$\t"
+  ],
+  "extracted_at": "2026-01-14T10:57:19.659970"
+}

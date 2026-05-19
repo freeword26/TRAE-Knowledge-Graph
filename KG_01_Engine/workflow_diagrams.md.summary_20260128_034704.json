@@ -1,0 +1,17 @@
+{
+  "file": "open-notebook\\workflow_diagrams.md",
+  "type": "document",
+  "headings": [
+    "Open Notebook 系统工作流程图",
+    "1. 文档管理工作流",
+    "2. 知识提取与处理工作流",
+    "3. 技能管理与学习路径工作流",
+    "4. AI 增强功能工作流",
+    "5. 工作流集成（与N8N/Kouzi）",
+    "6. 知识图谱构建与查询工作流",
+    "7. 技能树与学习路径生成工作流",
+    "8. 系统架构与数据流"
+  ],
+  "key_points": [],
+  "extracted_at": "2026-01-14T05:24:33.379774"
+}

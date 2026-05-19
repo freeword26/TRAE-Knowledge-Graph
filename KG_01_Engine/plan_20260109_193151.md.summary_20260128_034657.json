@@ -1,0 +1,39 @@
+{
+  "file": ".trae\\documents\\plan_20260109_193151.md",
+  "type": "document",
+  "headings": [
+    "Wolai-Obsidian同步协议实施方案",
+    "一、核心功能设计",
+    "1. 自动监听Wolai状态",
+    "2. 格式化搬运流程",
+    "3. 同步状态管理",
+    "二、技术实现方案",
+    "1. 核心组件",
+    "2. 配置文件",
+    "3. 工作流程",
+    "三、文件结构"
+  ],
+  "key_points": [
+    "**扩展agent3_listening.py**：添加对\"已完成\"任务的监听逻辑",
+    "**状态检测**：定期轮询Wolai任务队列，检测状态为\"已完成\"的任务",
+    "**任务过滤**：只处理未同步到Obsidian的\"已完成\"任务",
+    "**Agent 2执行**：从本地存储抓取原始脚本或论文",
+    "**Agent 1执行**：将内容\"卡片化\"，按[论点/论证]格式写成Markdown文件",
+    "**Agent 3执行**：将Markdown自动写入Obsidian仓库目录",
+    "**双向同步**：确保Wolai和Obsidian内容的一致性",
+    "**增量更新**：只处理新增或修改的内容",
+    "**冲突解决**：智能处理内容冲突",
+    "**wolai_obsidian_sync.py** - Wolai-Obsidian同步管理器",
+    "**wolai_listener.py** - Wolai任务状态监听器",
+    "**obsidian_formatter.py** - Obsidian格式转换器",
+    "**sync_status_manager.py** - 同步状态管理器",
+    "**wolai_obsidian_config.json** - 同步协议配置",
+    "**sync_rules.json** - 同步规则配置",
+    "**obsidian_templates/** - Obsidian模板目录",
+    "`.trae/wolai_obsidian_config.json`",
+    "`.trae/sync_rules.json`",
+    "`.trae/obsidian_templates/`",
+    "`.trae/wolai_obsidian_sync.py`"
+  ],
+  "extracted_at": "2026-01-14T05:24:09.770425"
+}

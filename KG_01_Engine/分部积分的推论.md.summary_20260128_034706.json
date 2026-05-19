@@ -1,0 +1,30 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\微积分\\积分\\分部积分的推论.md",
+  "type": "document",
+  "headings": [
+    "余弦-指数",
+    "推导",
+    "正弦-指数",
+    "推导",
+    "幂函数-指数",
+    "幂函数-对数 ",
+    "幂函数-三角函数",
+    "幂函数-反三角"
+  ],
+  "key_points": [
+    "tags:",
+    "数学",
+    "公式",
+    "\"[[分部积分法]]\"",
+    "\"[[拉普拉斯变换]]\"",
+    "Cyletix",
+    "# 余弦-指数",
+    "\\frac{n}{m} \\underline{\\int e^{mt} \\cos(nt) dt}\\right)",
+    "n \\cos(nt)}{m^2 + n^2}$$",
+    "\\frac{n}{m}\\int e^{mt} \\cos(nt) dt",
+    "\\frac{n}{m}\\left(\\frac{1}{m} e^{mt} \\cos(nt) + \\frac{n}{m} \\underline{\\int e^{mt} \\sin(nt) dt}\\right)",
+    "n \\cos(nt)}{m^2 + n^2}$$",
+    "# 幂函数-指数"
+  ],
+  "extracted_at": "2026-01-14T05:24:29.973064"
+}

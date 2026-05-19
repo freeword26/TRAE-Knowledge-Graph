@@ -1,0 +1,34 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\线性代数\\补充\\Matroid的基.md",
+  "type": "document",
+  "headings": [
+    "示例",
+    "性质",
+    "交换性质",
+    "基的数量与大小",
+    "对偶",
+    "电路",
+    "参考"
+  ],
+  "key_points": [
+    "tags:",
+    "数学",
+    "\"[[--线性代数--]]\"",
+    "\"[[组合数学]]\"",
+    "(**超纲内容**)",
+    "**图拟阵 (graphic matroid)**：基是图的**生成森林**。",
+    "**横拟阵 (transversal matroid)**：基是匹配端点的**横截面**。",
+    "**线性拟阵 (linear matroid)**：基是向量空间中的**基**。",
+    "**均匀拟阵 (uniform matroid)**：基是所有满足 $|B| = k$ 的集合。",
+    "**分区拟阵 (partition matroid)**：基是每个类别中元素数量恰好为 $k_c$ 的集合。",
+    "**自由拟阵 (free matroid)**：基是全集 $E$。",
+    "**基交换性质**：若 $a \\in A \\setminus B$，则存在 $b \\in B \\setminus A$，使得",
+    "**对称基交换性质**：存在 $b \\in B \\setminus A$，使得",
+    "**多对称交换性质**：对于任意 $X \\subseteq A \\setminus B$，存在 $Y \\subseteq B \\setminus A$ 使得",
+    "**双射交换性质**：存在双射 $f: A \\to B$ 使得",
+    "[Matroids Lecture 3 - Federico Ardila](https://www.youtube.com/watch?v=L7U1k_urI0U)",
+    "[Theory of Matroids - Neil White](https://archive.org/details/theoryofmatroids1986unse)",
+    "[Matroid Theory - D.J.A. Welsh]"
+  ],
+  "extracted_at": "2026-01-14T05:24:31.695217"
+}

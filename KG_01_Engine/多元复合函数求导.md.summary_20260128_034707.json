@@ -1,0 +1,27 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\微积分\\多元函数微分\\多元复合函数求导.md",
+  "type": "document",
+  "headings": [
+    "定义和基本概念",
+    "链式法则",
+    "示例"
+  ],
+  "key_points": [
+    "tags:",
+    "数学",
+    "\"[[---多元函数微分---]]\"",
+    "Cyletix",
+    "GPT-4",
+    "### 定义和基本概念",
+    "v$ 和 $y = h(u, v) = uv$，我们来求 $z$ 对 $u$ 和 $v$ 的偏导数。",
+    "v) = 2u",
+    "v) = -1",
+    "v$ 和 $y = uv$，所以：",
+    "v) \\cdot 2u + 2(uv) \\cdot v = 4u(u^2 - v) + 2uv^2",
+    "v$ 和 $y = uv$，所以：",
+    "v) \\cdot (-1) + 2(uv) \\cdot u = -2(u^2 - v) + 2u^2v",
+    "v) + 2uv^2",
+    "v) + 2u^2v"
+  ],
+  "extracted_at": "2026-01-14T05:24:29.322920"
+}

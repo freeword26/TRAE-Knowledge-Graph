@@ -1,0 +1,13 @@
+// 永久保留 [KEEP]
+{
+  "total_documents": 3,
+  "total_terms_extracted": 43,
+  "average_terms_per_document": 14.333333333333334,
+  "average_quality_score": 0.8929292929292929,
+  "timestamp": 1770638411.951761,
+  "extraction_methods": [
+    "pattern_based",
+    "frequency_based",
+    "llm_based"
+  ]
+}

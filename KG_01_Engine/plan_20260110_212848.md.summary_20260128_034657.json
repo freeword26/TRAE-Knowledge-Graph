@@ -1,0 +1,36 @@
+{
+  "file": ".trae\\documents\\plan_20260110_212848.md",
+  "type": "document",
+  "headings": [
+    "实现 Agent 2 新配置方案",
+    "1. 目录结构调整",
+    "2. 核心功能更新",
+    "3. 配置文件创建",
+    "4. 流水线协调更新",
+    "5. 测试验证",
+    "关键技术要点"
+  ],
+  "key_points": [
+    "创建 `storage/curation/raw/` 文件夹用于存放原始剪藏文件",
+    "创建 `storage/obsidian/arguments/` 文件夹用于存放生成的 Markdown 卡片",
+    "在 `arguments/` 下创建三个领域子文件夹：`美学/`、`商业/`、`神经科学/`",
+    "**修改 T39Agent2Wash 类**：",
+    "更新监控目录为 `storage/curation/raw/`",
+    "实现核心论点提取功能，每个文件提取 3-5 个核心论点",
+    "实现 Markdown 卡片生成功能，包含 YAML 前 matter 模板",
+    "移除 `_push_to_hugegraph` 方法调用（遵循新规则禁止修改 graph 目录）",
+    "添加 OCR 识别率检查，低于 80% 时记录日志并跳过",
+    "创建 `.traerules.agent2` 配置文件，包含：",
+    "Role: Curation Wash Agent (Agent 2)",
+    "Territory: /storage/curation/ & /storage/obsidian/arguments/",
+    "核心任务栈定义",
+    "行为准则",
+    "更新 `main.py` 中的流水线配置，确保 Agent 2 正确使用新的目录结构和功能",
+    "保持现有的基于文件锁的通信机制",
+    "测试新的目录结构和文件流动",
+    "验证 Markdown 卡片生成是否符合 YAML 模板规范",
+    "测试 OCR 阈值检查功能",
+    "确保 Agent 2 不再修改 graph 目录"
+  ],
+  "extracted_at": "2026-01-14T05:24:09.939399"
+}

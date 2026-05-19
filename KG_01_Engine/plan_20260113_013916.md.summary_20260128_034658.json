@@ -1,0 +1,35 @@
+{
+  "file": ".trae\\documents\\plan_20260113_013916.md",
+  "type": "document",
+  "headings": [
+    "增强全球人才模式分析功能计划",
+    "1. 增强 CN 模式：政府培训大纲与新岗位匹配度分析",
+    "2. 增强 EU 模式：行业工会与再教育假期覆盖率分析",
+    "3. 增强 US 模式：企业自主培养计划与 VC 投资热点分析",
+    "4. 技术实现细节",
+    "5. 预期成果"
+  ],
+  "key_points": [
+    "添加 `_analyze_government_training_policy` 方法：分析政府培训政策的系统性和针对性",
+    "添加 `_analyze_skill_certification_system` 方法：评估技能认证体系的完善度和认可度",
+    "添加 `_analyze_new_job_demand_forecast` 方法：分析新岗位需求预测的准确性和前瞻性",
+    "增强 `_analyze_government_training_match` 方法：添加与产业需求的深度匹配度评估",
+    "添加 `_analyze_retraining_leave_legal_protection` 方法：分析再教育假期的法律保障和实施情况",
+    "添加 `_analyze_trade_union_influence` 方法：评估行业工会在技能培训中的影响力和协调能力",
+    "添加 `_analyze_cross_industry_skill_recognition` 方法：分析跨行业技能认证的互认机制",
+    "增强 `_analyze_social_partnership_effectiveness` 方法：添加具体成效的量化评估",
+    "添加 `_analyze_corporate_training_roi` 方法：分析企业培训的投资回报率和长期效益",
+    "添加 `_analyze_vc_investment_skill_match` 方法：评估 VC 投资领域与技能需求的匹配度",
+    "添加 `_analyze_startup_ecosystem_talent_impact` 方法：分析创业生态系统对人才培养的影响",
+    "增强 `_analyze_higher_education_alignment` 方法：添加产学研合作的具体成效评估",
+    "为每个新方法添加详细的关键词列表和评分逻辑",
+    "更新模式特定分析的返回结构，确保新的分析维度被正确集成",
+    "保持与现有代码风格和架构的一致性",
+    "确保所有分析方法都能返回标准化的评分（0-1范围）",
+    "CN 模式：更全面的政府培训与岗位匹配分析，提供更具体的政策建议",
+    "EU 模式：更深入的行业工会与再教育假期分析，评估社会伙伴关系的实际效果",
+    "US 模式：更详细的企业培养与投资热点分析，揭示创业生态对人才的影响",
+    "整体：增强 Agent3 能力锚点提取协议的全球人才分析能力，提供更精准的断层修复建议"
+  ],
+  "extracted_at": "2026-01-14T05:24:10.569543"
+}

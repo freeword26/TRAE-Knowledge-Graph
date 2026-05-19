@@ -1,0 +1,93 @@
+// 永久保留 [KEEP]
+{
+  "timestamp": "2026-01-14T10:54:32.386049",
+  "total_analyzed_files": 8508,
+  "total_blind_spots": 21533,
+  "blind_spots_by_type": {
+    "duplicate_code": 4733,
+    "commented_out_code": 1096,
+    "unreachable_code": 885,
+    "unused_variable": 7656,
+    "missing_return": 6127,
+    "vague_description": 77,
+    "infinite_loop": 282,
+    "incomplete_section": 1,
+    "empty_exception_handler": 477,
+    "empty_catch_block": 37,
+    "potentially_undefined_variable": 110,
+    "callback_hell": 51,
+    "contradiction": 1
+  },
+  "sample_blind_spots": [
+    {
+      "file": "f:\\软件开发\\Agent3_Role_Enhancement_Notification.md",
+      "type": "duplicate_code",
+      "description": "存在重复的代码块，可能导致维护困难",
+      "location": "Duplicate code lines",
+      "identified_at": "2026-01-14T06:16:18.336070"
+    },
+    {
+      "file": "f:\\软件开发\\agent_collaboration_map.md",
+      "type": "duplicate_code",
+      "description": "存在重复的代码块，可能导致维护困难",
+      "location": "Duplicate code lines",
+      "identified_at": "2026-01-14T06:16:18.346736"
+    },
+    {
+      "file": "f:\\软件开发\\api_request_examples.md",
+      "type": "commented_out_code",
+      "description": "存在注释掉的代码，可能是逻辑死角",
+      "location": "Commented code",
+      "identified_at": "2026-01-14T06:16:18.400792"
+    },
+    {
+      "file": "f:\\软件开发\\api_request_examples.md",
+      "type": "duplicate_code",
+      "description": "存在重复的代码块，可能导致维护困难",
+      "location": "Duplicate code lines",
+      "identified_at": "2026-01-14T06:16:18.400792"
+    },
+    {
+      "file": "f:\\软件开发\\api_request_examples.md",
+      "type": "unreachable_code",
+      "description": "存在不可达代码，逻辑执行盲区",
+      "location": "Unreachable code after return",
+      "identified_at": "2026-01-14T06:16:18.400792"
+    },
+    {
+      "file": "f:\\软件开发\\api_testing_plan.py",
+      "type": "unused_variable",
+      "description": "未使用的变量，可能是逻辑错误",
+      "location": "Python variable assignment",
+      "identified_at": "2026-01-14T06:16:18.406937"
+    },
+    {
+      "file": "f:\\软件开发\\api_testing_plan.py",
+      "type": "missing_return",
+      "description": "函数可能缺少返回值",
+      "location": "Python function definition",
+      "identified_at": "2026-01-14T06:16:18.406937"
+    },
+    {
+      "file": "f:\\软件开发\\api_testing_plan.py",
+      "type": "duplicate_code",
+      "description": "存在重复的代码块，可能导致维护困难",
+      "location": "Duplicate code lines",
+      "identified_at": "2026-01-14T06:16:18.406937"
+    },
+    {
+      "file": "f:\\软件开发\\asset_scanner.py",
+      "type": "unused_variable",
+      "description": "未使用的变量，可能是逻辑错误",
+      "location": "Python variable assignment",
+      "identified_at": "2026-01-14T06:16:18.462167"
+    },
+    {
+      "file": "f:\\软件开发\\asset_scanner.py",
+      "type": "missing_return",
+      "description": "函数可能缺少返回值",
+      "location": "Python function definition",
+      "identified_at": "2026-01-14T06:16:18.462167"
+    }
+  ]
+}

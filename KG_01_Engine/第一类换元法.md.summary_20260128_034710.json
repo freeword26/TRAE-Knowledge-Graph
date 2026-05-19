@@ -1,0 +1,27 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\微积分\\积分\\第一类换元法.md",
+  "type": "document",
+  "headings": [
+    "简介",
+    "定理与公式",
+    "不定积分形式",
+    "定积分形式",
+    "计算",
+    "常见模式",
+    "经验法则",
+    "示例"
+  ],
+  "key_points": [
+    "tags:",
+    "数学",
+    "\"[[---积分---]]\"",
+    "u-substitution",
+    "Substitution Method for Integration",
+    "First Substitution Method",
+    "Cyletix",
+    "Gemini",
+    "## 简介",
+    "F(g(a))"
+  ],
+  "extracted_at": "2026-01-14T05:24:30.024663"
+}

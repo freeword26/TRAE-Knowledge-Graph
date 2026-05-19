@@ -1,0 +1,225 @@
+// 永久保留 [KEEP]
+{
+  "system_name": "医药级严谨性知识图谱系统",
+  "version": "1.0.0",
+  "description": "基于 HugeGraph 和语义检索的医药级严谨性生成系统，支持全链路溯源、确定性核查和版本差异增量显示",
+
+  "hugegraph": {
+    "host": "localhost",
+    "port": 8080,
+    "graph": "knowledge_graph",
+    "timeout": 30,
+    "retry_count": 3,
+    "connection_pool_size": 10,
+    "max_retries": 5,
+    "retry_delay": 1000
+  },
+
+  "vector_database": {
+    "type": "chroma",
+    "host": "localhost",
+    "port": 8000,
+    "collection_name": "knowledge_embeddings",
+    "embedding_model": "text-embedding-ada-002",
+    "dimension": 1536,
+    "max_results": 100,
+    "similarity_threshold": 0.7
+  },
+
+  "semantic_retrieval": {
+    "max_context_length": 4000,
+    "max_results_per_query": 20,
+    "query_rewrite_strategies": [
+      "synonym_expansion",
+      "hierarchy_expansion",
+      "context_expansion",
+      "query_decomposition"
+    ],
+    "context_injection": {
+      "max_fragments": 10,
+      "min_score": 0.6,
+      "diversity_threshold": 0.3
+    }
+  },
+
+  "graph_query": {
+    "max_depth": 5,
+    "max_results": 50,
+    "timeout": 10,
+    "cache_enabled": true,
+    "cache_ttl": 3600
+  },
+
+  "self_rag_workflow": {
+    "parallel_retrieval": {
+      "vector_agent_count": 2,
+      "graph_agent_count": 2,
+      "max_vector_results": 10,
+      "max_graph_results": 10
+    },
+    "evidence_grading": {
+      "min_evidence_score": 0.6,
+      "grading_dimensions": [
+        "relevance",
+        "consistency",
+        "completeness"
+      ],
+      "weight_relevance": 0.4,
+      "weight_consistency": 0.3,
+      "weight_completeness": 0.3
+    },
+    "hallucination_detection": {
+      "max_hallucination_score": 0.3,
+      "claim_extraction_method": "sentence_based",
+      "verification_threshold": 0.7
+    },
+    "generation": {
+      "max_regeneration_attempts": 3,
+      "temperature": 0.7,
+      "max_tokens": 2000
+    }
+  },
+
+  "rigor_scoring": {
+    "dimensions": {
+      "accuracy": {
+        "weight": 0.25,
+        "min_threshold": 0.7
+      },
+      "completeness": {
+        "weight": 0.20,
+        "min_threshold": 0.6
+      },
+      "consistency": {
+        "weight": 0.20,
+        "min_threshold": 0.7
+      },
+      "relevance": {
+        "weight": 0.15,
+        "min_threshold": 0.7
+      },
+      "clarity": {
+        "weight": 0.10,
+        "min_threshold": 0.6
+      },
+      "verifiability": {
+        "weight": 0.10,
+        "min_threshold": 0.6
+      }
+    },
+    "overall_thresholds": {
+      "verified": 0.85,
+      "partially_verified": 0.70,
+      "unverified": 0.50
+    }
+  },
+
+  "lineage_tracking": {
+    "enabled": true,
+    "max_chain_depth": 10,
+    "max_tree_depth": 5,
+    "retention_days": 90,
+    "auto_cleanup": true,
+    "version_diff_enabled": true
+  },
+
+  "monitoring": {
+    "enabled": true,
+    "metrics_interval": 60,
+    "log_level": "INFO",
+    "log_directory": "logs",
+    "performance_tracking": true,
+    "error_tracking": true
+  },
+
+  "cache": {
+    "enabled": true,
+    "type": "memory",
+    "max_size": 1000,
+    "ttl": 3600,
+    "eviction_policy": "lru"
+  },
+
+  "security": {
+    "authentication": {
+      "enabled": false,
+      "method": "api_key"
+    },
+    "encryption": {
+      "enabled": false,
+      "algorithm": "aes-256"
+    },
+    "rate_limiting": {
+      "enabled": true,
+      "max_requests_per_minute": 100
+    }
+  },
+
+  "api": {
+    "host": "0.0.0.0",
+    "port": 5000,
+    "workers": 4,
+    "timeout": 30,
+    "cors_enabled": true,
+    "cors_origins": ["*"]
+  },
+
+  "agents": {
+    "agent_1": {
+      "name": "Vector Retrieval Agent 1",
+      "type": "vector_retrieval",
+      "priority": 1,
+      "enabled": true
+    },
+    "agent_2": {
+      "name": "Vector Retrieval Agent 2",
+      "type": "vector_retrieval",
+      "priority": 1,
+      "enabled": true
+    },
+    "agent_3": {
+      "name": "Graph Query Agent 1",
+      "type": "graph_query",
+      "priority": 2,
+      "enabled": true
+    },
+    "agent_4": {
+      "name": "Graph Query Agent 2",
+      "type": "graph_query",
+      "priority": 2,
+      "enabled": true
+    },
+    "verification_agent": {
+      "name": "Verification Agent",
+      "type": "verification",
+      "priority": 3,
+      "enabled": true
+    }
+  },
+
+  "data_sources": {
+    "obsidian_vault": {
+      "enabled": true,
+      "path": "F:\\Obsidian_Vault",
+      "indexing_interval": 300
+    },
+    "pdf_documents": {
+      "enabled": true,
+      "path": "documents/pdf",
+      "chunk_size": 500,
+      "chunk_overlap": 50
+    },
+    "web_crawler": {
+      "enabled": false,
+      "max_pages": 1000,
+      "crawl_depth": 3
+    }
+  },
+
+  "performance": {
+    "max_concurrent_queries": 10,
+    "query_timeout": 30,
+    "batch_size": 100,
+    "async_enabled": true
+  }
+}

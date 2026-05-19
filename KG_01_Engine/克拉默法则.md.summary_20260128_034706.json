@@ -1,0 +1,19 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\线性代数\\行列式\\克拉默法则.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "tags:",
+    "数学",
+    "\"[[---行列式---]]\"",
+    "\"[[行列式]]\"",
+    "Cramer's Rule",
+    "克莱姆法则",
+    "Cyletix",
+    "GPT-4",
+    "克拉默法则是一种解线性方程组的技巧, 利用行列式来表达未知数的解析解。",
+    "如果所有 $D_k=0$,则该方程组有无穷多解",
+    "如果存在 $D_k\\neq 0$,则该方程组无解"
+  ],
+  "extracted_at": "2026-01-14T05:24:31.668471"
+}

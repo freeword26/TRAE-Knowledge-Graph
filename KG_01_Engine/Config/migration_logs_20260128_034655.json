@@ -1,0 +1,192 @@
+[
+  {
+    "timestamp": "2026-01-18T21:58:23.448883",
+    "level": "info",
+    "message": "成功连接到数据库: f:\\知识图谱\\_Knowledge_Graph\\knowledge_graph.db"
+  },
+  {
+    "timestamp": "2026-01-18T21:58:23.448883",
+    "level": "info",
+    "message": "创建/更新系统集成配置表"
+  },
+  {
+    "timestamp": "2026-01-18T21:58:23.456256",
+    "level": "info",
+    "message": "更新了hugegraph配置"
+  },
+  {
+    "timestamp": "2026-01-18T21:58:23.465318",
+    "level": "info",
+    "message": "更新了chromadb配置"
+  },
+  {
+    "timestamp": "2026-01-18T21:58:23.472637",
+    "level": "info",
+    "message": "更新了litellm配置"
+  },
+  {
+    "timestamp": "2026-01-18T21:58:23.472637",
+    "level": "info",
+    "message": "系统集成配置表创建/更新完成"
+  },
+  {
+    "timestamp": "2026-01-18T21:58:23.472637",
+    "level": "info",
+    "message": "数据库结构信息:"
+  },
+  {
+    "timestamp": "2026-01-18T21:58:23.472637",
+    "level": "info",
+    "message": "表 sqlite_sequence: ['name', 'seq']"
+  },
+  {
+    "timestamp": "2026-01-18T21:58:23.472637",
+    "level": "info",
+    "message": "表 system_integrations: ['id', 'system_name', 'system_type', 'configuration', 'status', 'created_at', 'updated_at']"
+  },
+  {
+    "timestamp": "2026-01-18T21:58:23.472637",
+    "level": "info",
+    "message": "测试 chromadb (vector_database) 连接..."
+  },
+  {
+    "timestamp": "2026-01-18T21:58:24.246945",
+    "level": "info",
+    "message": "ChromaDB连接测试成功"
+  },
+  {
+    "timestamp": "2026-01-18T21:58:24.246945",
+    "level": "info",
+    "message": "测试 hugegraph (graph_database) 连接..."
+  },
+  {
+    "timestamp": "2026-01-18T21:58:24.248493",
+    "level": "info",
+    "message": "HugeGraph客户端未安装，跳过连接测试"
+  },
+  {
+    "timestamp": "2026-01-18T21:58:24.248493",
+    "level": "info",
+    "message": "测试 litellm (llm_api) 连接..."
+  },
+  {
+    "timestamp": "2026-01-18T21:58:24.248493",
+    "level": "info",
+    "message": "LiteLLM未安装，跳过导入测试"
+  },
+  {
+    "timestamp": "2026-01-18T21:58:24.248493",
+    "level": "info",
+    "message": "开始完整数据迁移"
+  },
+  {
+    "timestamp": "2026-01-18T21:58:24.248493",
+    "level": "info",
+    "message": "创建/更新系统集成配置表"
+  },
+  {
+    "timestamp": "2026-01-18T21:58:24.254276",
+    "level": "info",
+    "message": "更新了hugegraph配置"
+  },
+  {
+    "timestamp": "2026-01-18T21:58:24.261388",
+    "level": "info",
+    "message": "更新了chromadb配置"
+  },
+  {
+    "timestamp": "2026-01-18T21:58:24.267515",
+    "level": "info",
+    "message": "更新了litellm配置"
+  },
+  {
+    "timestamp": "2026-01-18T21:58:24.267515",
+    "level": "info",
+    "message": "系统集成配置表创建/更新完成"
+  },
+  {
+    "timestamp": "2026-01-18T21:58:24.267515",
+    "level": "info",
+    "message": "数据库结构信息:"
+  },
+  {
+    "timestamp": "2026-01-18T21:58:24.267515",
+    "level": "info",
+    "message": "表 sqlite_sequence: ['name', 'seq']"
+  },
+  {
+    "timestamp": "2026-01-18T21:58:24.267515",
+    "level": "info",
+    "message": "表 system_integrations: ['id', 'system_name', 'system_type', 'configuration', 'status', 'created_at', 'updated_at']"
+  },
+  {
+    "timestamp": "2026-01-18T21:58:24.267515",
+    "level": "info",
+    "message": "尝试迁移到HugeGraph，配置: {'host': 'localhost', 'port': 8080, 'graph': 'knowledge_graph', 'user': 'admin', 'password': 'admin'}"
+  },
+  {
+    "timestamp": "2026-01-18T21:58:24.267515",
+    "level": "info",
+    "message": "开始迁移数据到HugeGraph"
+  },
+  {
+    "timestamp": "2026-01-18T21:58:24.267515",
+    "level": "info",
+    "message": "HugeGraph客户端未安装，跳过连接测试"
+  },
+  {
+    "timestamp": "2026-01-18T21:58:24.269049",
+    "level": "info",
+    "message": "HugeGraph连接测试失败，跳过迁移"
+  },
+  {
+    "timestamp": "2026-01-18T21:58:24.269049",
+    "level": "info",
+    "message": "尝试迁移到ChromaDB，配置: {'persist_directory': './chromadb', 'collection_name': 'notebook_embeddings', 'embedding_model': 'sentence-transformers/all-MiniLM-L6-v2', 'hnsw_space': 'cosine'}"
+  },
+  {
+    "timestamp": "2026-01-18T21:58:24.269049",
+    "level": "info",
+    "message": "开始迁移数据到ChromaDB"
+  },
+  {
+    "timestamp": "2026-01-18T21:58:24.284338",
+    "level": "info",
+    "message": "ChromaDB连接测试成功"
+  },
+  {
+    "timestamp": "2026-01-18T21:58:24.324993",
+    "level": "info",
+    "message": "迁移知识节点数据到ChromaDB"
+  },
+  {
+    "timestamp": "2026-01-18T21:58:24.324993",
+    "level": "info",
+    "message": "知识节点表不存在，跳过获取知识节点"
+  },
+  {
+    "timestamp": "2026-01-18T21:58:24.324993",
+    "level": "info",
+    "message": "文档表不存在，跳过获取文档"
+  },
+  {
+    "timestamp": "2026-01-18T21:58:24.324993",
+    "level": "info",
+    "message": "没有数据可迁移到ChromaDB"
+  },
+  {
+    "timestamp": "2026-01-18T21:58:24.324993",
+    "level": "info",
+    "message": "测试LiteLLM连接，配置: {'model': 'gpt-3.5-turbo', 'api_key': '', 'temperature': 0.7}"
+  },
+  {
+    "timestamp": "2026-01-18T21:58:24.324993",
+    "level": "info",
+    "message": "LiteLLM未安装，跳过导入测试"
+  },
+  {
+    "timestamp": "2026-01-18T21:58:24.324993",
+    "level": "info",
+    "message": "完整数据迁移完成"
+  }
+]

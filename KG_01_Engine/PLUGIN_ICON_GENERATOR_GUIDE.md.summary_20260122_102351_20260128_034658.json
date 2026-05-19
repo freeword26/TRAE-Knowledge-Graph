@@ -1,0 +1,33 @@
+{
+  "file": "obsidian_toolkit\\docs\\icons\\PLUGIN_ICON_GENERATOR_GUIDE.md",
+  "type": "document",
+  "headings": [
+    "生成的SVG图标",
+    "不同类型和主题的图标",
+    "组织类插件图标",
+    "详细生成报告"
+  ],
+  "key_points": [
+    "✅ **多插件类型支持**：10种插件类型，每种都有专门的emoji映射",
+    "✅ **多主题配色**：6种预定义主题配色方案",
+    "✅ **批量生成**：支持JSON配置文件批量生成",
+    "✅ **多种格式**：SVG、PNG、ICO格式支持",
+    "✅ **尺寸灵活**：支持16px到128px等多种尺寸",
+    "✅ **详细报告**：生成完整的图标信息报告",
+    "**generated_at**: 生成时间戳",
+    "**total_icons**: 图标总数",
+    "**icons**: 每个图标的详细信息",
+    "plugin_name: 插件名称",
+    "plugin_type: 插件类型",
+    "emoji: 使用的emoji",
+    "theme: 主题配色",
+    "icon_path: 图标文件路径",
+    "size: 图标尺寸",
+    "format: 输出格式",
+    "**plugin_types**: 使用的插件类型列表",
+    "**themes_used**: 使用的主题列表",
+    "**formats_generated**: 生成的格式列表",
+    "**SVG输出**: 矢量图形，支持任意缩放不失真"
+  ],
+  "extracted_at": "2026-01-14T10:57:24.581075"
+}

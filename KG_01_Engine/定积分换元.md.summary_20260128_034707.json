@@ -1,0 +1,13 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\微积分\\积分\\定积分换元.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "tags:",
+    "数学",
+    "\"[[---积分---]]\"",
+    "Cyletix",
+    "$$\\int _{a}^{b}f(x) \\, dx=\\int _{\\alpha}^{\\beta}f[\\phi(t)]\\phi'(t) \\, dt  $$"
+  ],
+  "extracted_at": "2026-01-14T05:24:29.991376"
+}

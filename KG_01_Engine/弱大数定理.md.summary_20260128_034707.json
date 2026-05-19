@@ -1,0 +1,14 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\概率论\\极限定理\\弱大数定理.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "tags:",
+    "数学",
+    "\"[[大数定律]]\"",
+    "辛钦大数定理",
+    "Cyletix",
+    "设$X_1, X_2, ... , X_n$ 相互独立, 服从同一分布的随机变量序列, 且有数学期望$E(X_k)=\\mu$ , 则序列"
+  ],
+  "extracted_at": "2026-01-14T05:24:30.768928"
+}

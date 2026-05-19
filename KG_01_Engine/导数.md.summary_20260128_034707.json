@@ -1,0 +1,39 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\微积分\\导数\\导数.md",
+  "type": "document",
+  "headings": [
+    "简介",
+    "定义",
+    "导函数 (The Derivative Function)",
+    "在一点的导数 (Derivative at a Point)",
+    "可导性与单侧导数",
+    "可导性 (Differentiability)",
+    "单侧导数 (One-sided Derivatives)",
+    "性质",
+    "几何意义",
+    "物理意义"
+  ],
+  "key_points": [
+    "tags:",
+    "数学",
+    "\"[[---微分---]]\"",
+    "Derivative",
+    "Derivative Function",
+    "导函数",
+    "微商",
+    "Cyletix",
+    "Gemini",
+    "## 简介",
+    "| :--- | :--- |",
+    "f(x)}{h}",
+    "f(x_0)}{\\Delta x}",
+    "f(x_0)}{x - x_0}",
+    "**左导数**: $\\displaystyle f'_{-}(x_0) = \\lim_{x \\to x_0^-} \\frac{f(x) - f(x_0)}{x - x_0}$",
+    "**右导数**: $\\displaystyle f'_{+}(x_0) = \\lim_{x \\to x_0^+} \\frac{f(x) - f(x_0)}{x - x_0}$",
+    "**在一点的导数** $f'(x_0)$ 是函数曲线 $y=f(x)$ 在点 $(x_0, f(x_0))$ 处**切线的斜率**。",
+    "**导函数** $f'(x)$ 描述了曲线上每一点切线斜率的变化情况。",
+    "**瞬时速度**是位移对时间的导数。",
+    "**瞬时加速度**是速度对时间的导数。"
+  ],
+  "extracted_at": "2026-01-14T05:24:29.438827"
+}

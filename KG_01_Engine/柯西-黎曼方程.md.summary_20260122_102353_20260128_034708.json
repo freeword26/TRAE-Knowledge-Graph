@@ -1,0 +1,20 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\Other\\复分析\\柯西-黎曼方程.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "tags:",
+    "数学",
+    "\"[[--复分析--]]\"",
+    "#Legacy_Draft: 简介",
+    "$u(x, y)$ 是 $f(z)$ 的实部；",
+    "$v(x, y)$ 是 $f(z)$ 的虚部；",
+    "$z = x + i y$，其中 $x, y$ 分别是实部和虚部。",
+    "f(z)}{\\Delta z},",
+    "柯西-黎曼方程在流体力学和电磁学中具有重要应用，例如描述二维无旋流场的速度势和流函数。",
+    "y^2 + 2xyi$，其中：",
+    "y^2, \\quad v(x, y) = 2xy.",
+    "i y$**  "
+  ],
+  "extracted_at": "2026-01-14T10:57:20.917355"
+}

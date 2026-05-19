@@ -1,0 +1,12 @@
+// 永久保留 [KEEP]
+{
+  "file": "venv\\Lib\\site-packages\\trio\\_core\\_generated_io_epoll.py",
+  "type": "python",
+  "functions": [
+    "wait_readable",
+    "wait_writable",
+    "notify_closing"
+  ],
+  "classes": [],
+  "extracted_at": "2026-01-14T05:25:26.493663"
+}

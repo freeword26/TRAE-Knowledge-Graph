@@ -1,0 +1,16 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\线性代数\\矩阵\\共轭矩阵.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "tags:",
+    "数学",
+    "\"[[---矩阵---]]\"",
+    "Cyletix",
+    "当A为复矩阵时,用$\\bar{a}_{ij}$表示$a_{ij}$的共轭复数. 共轭矩阵记为",
+    "$\\overline{A+B}=\\bar{A}+\\bar{B}$",
+    "$\\overline{\\lambda A}=\\bar{\\lambda}\\bar{A}$ ",
+    "$\\overline{AB}=\\bar{A}\\bar{B}$"
+  ],
+  "extracted_at": "2026-01-14T10:57:23.964275"
+}

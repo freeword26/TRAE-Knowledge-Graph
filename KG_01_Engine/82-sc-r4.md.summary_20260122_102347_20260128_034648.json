@@ -1,0 +1,29 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\Other\\例题\\東工過去問\\82-sc-r4.md",
+  "type": "document",
+  "headings": [
+    "問1"
+  ],
+  "key_points": [
+    "tags:",
+    "数学",
+    "例题",
+    "\"[[82-sc-r4.pdf]]\"",
+    "Cyletix",
+    "#Legacy_Draft: 専門試験",
+    "#Legacy_Draft: 問題2",
+    "#Legacy_Draft: 問題3",
+    "\\mu)^2}{2\\sigma^2}\\right)$。",
+    "X_2$，求其矩量母函数 $M_y(\\theta), M_Z(\\theta)$，并由此推导出 $\\mu_1, \\mu_2, \\sigma_0^2$。",
+    "#Legacy_Draft: 問題4",
+    "7e^{2t}$$",
+    "7e^{2t}$$",
+    "5e^{2t}$$",
+    "#Legacy_Draft: 追試験",
+    "#Legacy_Draft: 問題2",
+    "b||^2$，目标是最小化这个损失函数来找到 $x$ 的近似解。如果已知 $W$ 的秩为 $n$，描述如何用 $W$ 和 $b$ 表达出使 $L(x)$ 最小的 $x$。",
+    "#Legacy_Draft: 問題3",
+    "#Legacy_Draft: 問題4"
+  ],
+  "extracted_at": "2026-01-14T10:57:18.726410"
+}

@@ -1,0 +1,10 @@
+// 永久保留 [KEEP]
+{
+  "file": "venv\\Lib\\site-packages\\openai\\types\\responses\\response_computer_tool_call_output_screenshot_param.py",
+  "type": "python",
+  "functions": [],
+  "classes": [
+    "ResponseComputerToolCallOutputScreenshotParam"
+  ],
+  "extracted_at": "2026-01-14T05:24:49.646162"
+}

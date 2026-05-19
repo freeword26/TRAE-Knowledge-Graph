@@ -1,0 +1,17 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\Other\\例题\\東工過去問\\傅里叶级数基底线性变换.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "tags:",
+    "数学",
+    "\"[[82-sc-r3#追試験#問題2#問3]]\"",
+    "以下内容为GPT4生成，但结果是错的，请尝试找出错误的步骤",
+    "为了使用线性代数的方法证明由 $\\sin t$，$\\cos t$，$\\sin 3t$ 和 $\\cos 3t$ 构成的空间 $X$ 中的任意元素 $f$ 可以表示为 $\\sin t$，$\\cos t$，$\\sin^3 t$，$\\cos^3 t$ 的线性组合，我们可以考虑这些函数构成的向量空间及其基底的变换关系。",
+    "4\\sin^3 t",
+    "3\\cos t",
+    "\\frac{1}{4}\\sin 3t",
+    "3d) \\cos t + (-4c) \\sin^3 t + (4d) \\cos^3 t"
+  ],
+  "extracted_at": "2026-01-14T05:24:28.392941"
+}

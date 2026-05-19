@@ -1,0 +1,30 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\微积分\\极限\\极限.md",
+  "type": "document",
+  "headings": [
+    "定义"
+  ],
+  "key_points": [
+    "tags:",
+    "数学",
+    "\"[[---极限与连续---]]\"",
+    "Cyletix",
+    "DeepSeekR1",
+    "極限",
+    "きょくげん",
+    "本章分为三部分：",
+    "[[#数列的极限]]",
+    "[[#函数的极限]]",
+    "[[#极限运算的本质]]",
+    "#Legacy_Draft: 数列的极限",
+    "经典示例",
+    "#Legacy_Draft: 函数的极限",
+    "**δ邻域**：$U(x_0,\\delta)=(x_0-\\delta,x_0+\\delta)$",
+    "**去心邻域**：$U^\\circ(x_0,\\delta)=U(x_0,\\delta)\\setminus\\{x_0\\}$",
+    "若 $A>0$，则 $\\exists\\delta>0,\\ x\\in U^\\circ(a,\\delta) \\Rightarrow f(x)>\\dfrac{A}{2}$",
+    "若 $A<0$，则 $\\exists\\delta>0,\\ x\\in U^\\circ(a,\\delta) \\Rightarrow f(x)<\\dfrac{A}{2}$",
+    "计算示例",
+    "#Legacy_Draft: 极限运算的本质"
+  ],
+  "extracted_at": "2026-01-14T10:57:23.210776"
+}

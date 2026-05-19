@@ -1,0 +1,39 @@
+{
+  "file": "docs\\feature_engineering_dictionaries\\vocabularies\\eastern_history\\eastern_historical_figures.md",
+  "type": "document",
+  "headings": [
+    "东方历史人物",
+    "中国古代 (Ancient China)",
+    "政治家和统治者",
+    "文学家和艺术家",
+    "科学家和发明家",
+    "军事家和改革家",
+    "东亚其他国家 (East Asian Countries)",
+    "日本古代 (Ancient Japan)",
+    "朝鲜古代 (Ancient Korea)",
+    "南亚古代 (Ancient South Asia)"
+  ],
+  "key_points": [
+    "国籍: 鲁国 (Lu State)",
+    "时期: 春秋时期 (Spring and Autumn Period)",
+    "领域: 哲学 (Philosophy)",
+    "生卒年: 公元前551年 - 公元前479年",
+    "朝代: 春秋时期",
+    "主要成就: 创立儒家学派、整理《春秋》、提出教育理念、构建道德思想体系",
+    "历史影响: 奠定了中华文明的思想基础，影响了东亚文化圈2000多年",
+    "关键词: 孔子、儒家、教育、伦理、春秋",
+    "相关人物: 孟子、荀子、董仲舒",
+    "相关事件: 春秋时期、百家争鸣",
+    "国籍: 秦国 (Qin State)",
+    "时期: 战国时期 (Warring States Period)",
+    "领域: 政治 (Politics)",
+    "生卒年: 公元前259年 - 公元前210年",
+    "朝代: 秦朝",
+    "主要成就: 统一六国、建立中央集权制、修筑长城、统一文字货币",
+    "历史影响: 结束了500多年的分裂局面，奠定了中国统一的基础",
+    "关键词: 秦始皇、统一、中央集权、长城",
+    "相关人物: 李斯、王翦、蒙恬",
+    "相关事件: 长平之战、秦朝建立、焚书坑儒"
+  ],
+  "extracted_at": "2026-01-14T05:24:17.592984"
+}

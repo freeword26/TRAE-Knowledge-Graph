@@ -1,0 +1,19 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\概率论\\随机变量函数\\高斯分布的矩生成函数.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "tags:",
+    "数学",
+    "\"[[矩生成函数]]\"",
+    "高斯分布的矩生成函数 (Moment Generating Function, MGF) 可以通过其定义来计算。对于随机变量 $X$，其矩生成函数 $M_X(t)$ 定义为：",
+    "\\frac{(x-\\mu)^2}{2\\sigma^2}} \\, dx$$",
+    "\\frac{(x-\\mu)^2}{2\\sigma^2} = tx - \\frac{x^2 - 2\\mu x + \\mu^2}{2\\sigma^2} = -\\frac{x^2}{2\\sigma^2} + \\frac{\\mu x}{\\sigma^2} + tx - \\frac{\\mu^2}{2\\sigma^2} = -\\frac{x^2}{2\\sigma^2} + \\left( t + \\frac{\\mu}{\\sigma^2} \\right)x - \\frac{\\mu^2}{2\\sigma^2}$$",
+    "2x\\sigma^2 \\left( t + \\frac{\\mu}{\\sigma^2} \\right) \\right) = -\\frac{1}{2\\sigma^2} \\left( (x - \\sigma^2 (t + \\frac{\\mu}{\\sigma^2}))^2 - \\sigma^4 (t + \\frac{\\mu}{\\sigma^2})^2 \\right)$$",
+    "\\sigma^2 (t + \\frac{\\mu}{\\sigma^2}))^2 + \\frac{\\sigma^2}{2} (t + \\frac{\\mu}{\\sigma^2})^2 - \\frac{\\mu^2}{2\\sigma^2}} \\, dx$$",
+    "\\frac{\\mu^2}{2\\sigma^2}}$$",
+    "(-1)) = 2\\pi$$",
+    "\\mu}{\\sigma}$，则 $dz = \\frac{dx}{\\sigma}$，因此积分变为："
+  ],
+  "extracted_at": "2026-01-14T05:24:30.944046"
+}

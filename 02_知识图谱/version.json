@@ -1,0 +1,12 @@
+{
+  "project_name": "知识图谱",
+  "version": "1.0.1",
+  "build_date": "2026-02-01T14:18:17.964025",
+  "last_update": "2026-02-01",
+  "commit_hash": "initial",
+  "authors": [
+    "System Manager"
+  ],
+  "description": "知识图谱 project",
+  "dependencies_updated": true
+}

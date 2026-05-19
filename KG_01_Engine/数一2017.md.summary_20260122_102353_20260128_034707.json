@@ -1,0 +1,28 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\Other\\例题\\高数1真题\\数一2017.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "tags:",
+    "数学",
+    "例题",
+    "真题",
+    "#Legacy_Draft: 一、选择题",
+    "- 要使函数在 $x=0$ 处连续，函数$f(x)$左极限和右极限以及函数值必须相等。",
+    "计算右极限",
+    "$\\displaystyle \\lim_{x \\rightarrow 0^+} \\frac{1-\\cos \\sqrt{x}}{ax}\\xlongequal[]{1 - \\frac{(\\sqrt{x})^2}{2}}\\lim_{x \\rightarrow 0^+} \\frac{\\frac{1}{2}x}{ax} = \\frac{1}{2a}$",
+    "计算左极限：$\\displaystyle \\lim_{x \\rightarrow 0^-} b = b$。",
+    "左极限＝右极限＝函数值：$\\frac{1}{2a} = b$。",
+    "- 判断 $f(x) f'(x) > 0$ 对 $f(x)$ 的影响",
+    "构造辅助函数 $g(x) = \\frac{1}{2} f^2(x)$，$g(x)$ 是可导的",
+    "分析 $g(x)$ 的单调性",
+    "由 $g'(x) = f(x) f'(x) > 0$，得出 $g(x)$ 是单调递增函数",
+    "比较 $g(1)$ 和 $g(-1)$ 的大小",
+    "由$1>-1$",
+    "$\\displaystyle \\xrightarrow[]{g^{\\prime}(x)>0} g(1) > g(-1)$",
+    "$\\displaystyle \\xrightarrow[]{g(x) = \\frac{1}{2} f^2(x)}\\frac{1}{2} f^2(1) > \\frac{1}{2} f^2(-1)$",
+    "进一步得到 $f^2(1) > f^2(-1)\\xrightarrow[]{\\text{开根号}}|f(1)| > |f(-1)|$",
+    "答 应选(D)."
+  ],
+  "extracted_at": "2026-01-14T10:57:19.486315"
+}

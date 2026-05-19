@@ -1,0 +1,23 @@
+{
+  "file": "storage\\obsidian\\arguments\\neuro\\math_probes_knowledge_card.md",
+  "type": "document",
+  "headings": [
+    "核心论点 (Key Arguments)",
+    "跨域连接 (Cross-Domain Links)"
+  ],
+  "key_points": [
+    "title: tension_monitor.py",
+    "## 核心论点 (Key Arguments)",
+    "[ ] 贝叶斯更新定理: P(A|B) = P(B|A) * P(A) / P(B) (置信度: 0.95)",
+    "[ ] 杰森不等式: E[f(X)] ≥ f(E[X]) (置信度: 0.9)",
+    "[ ] 基尔霍夫定律: Σ(input) = Σ(output) (置信度: 0.92)",
+    "[ ] 数学探针应力指数计算: 综合三大定理的应力分析 (置信度: 0.88)",
+    "[[数学探针]]",
+    "[[贝叶斯定理]]",
+    "[[杰森不等式]]",
+    "[[基尔霍夫定律]]",
+    "[[认知失调]]",
+    "*本卡片由 Agent 3 自动生成。当前知识海拔：65m*"
+  ],
+  "extracted_at": "2026-01-14T05:24:35.308088"
+}

@@ -1,0 +1,1615 @@
+// 永久保留 [KEEP]
+{
+  "nodes": [
+    {
+      "node_id": "BIO_DNA_20260218000813",
+      "card_id": "BIO_DNA_20260218000813",
+      "title": "DNA",
+      "discipline": "生物",
+      "card_type": "概念卡片",
+      "complexity": "高复杂度",
+      "tags": [
+        "DNA",
+        "生物",
+        "概念",
+        "遗传"
+      ]
+    },
+    {
+      "node_id": "BIO_基因_20260218001639",
+      "card_id": "BIO_基因_20260218001639",
+      "title": "基因",
+      "discipline": "生物",
+      "card_type": "概念卡片",
+      "complexity": "高复杂度",
+      "tags": [
+        "基因",
+        "生物",
+        "概念"
+      ]
+    },
+    {
+      "node_id": "BIO_细胞_20260218001631",
+      "card_id": "BIO_细胞_20260218001631",
+      "title": "细胞",
+      "discipline": "生物",
+      "card_type": "概念卡片",
+      "complexity": "高复杂度",
+      "tags": [
+        "细胞",
+        "生物",
+        "概念"
+      ]
+    },
+    {
+      "node_id": "BIO_蛋白质_20260218001659",
+      "card_id": "BIO_蛋白质_20260218001659",
+      "title": "蛋白质",
+      "discipline": "生物",
+      "card_type": "概念卡片",
+      "complexity": "高复杂度",
+      "tags": [
+        "蛋白质",
+        "生物",
+        "概念"
+      ]
+    },
+    {
+      "node_id": "BIO_酶生物催化剂_20260218001725",
+      "card_id": "BIO_酶生物催化剂_20260218001725",
+      "title": "酶（生物催化剂）",
+      "discipline": "生物",
+      "card_type": "概念卡片",
+      "complexity": "高复杂度",
+      "tags": [
+        "酶",
+        "生物",
+        "概念",
+        "催化剂"
+      ]
+    },
+    {
+      "node_id": "CHEM_分子_20260218001548",
+      "card_id": "CHEM_分子_20260218001548",
+      "title": "分子",
+      "discipline": "化学",
+      "card_type": "概念卡片",
+      "complexity": "高复杂度",
+      "tags": [
+        "分子",
+        "化学",
+        "概念"
+      ]
+    },
+    {
+      "node_id": "CHEM_化学反应_20260218001614",
+      "card_id": "CHEM_化学反应_20260218001614",
+      "title": "化学反应",
+      "discipline": "化学",
+      "card_type": "概念卡片",
+      "complexity": "高复杂度",
+      "tags": [
+        "化学反应",
+        "化学",
+        "概念"
+      ]
+    },
+    {
+      "node_id": "CHEM_化学平衡_20260218001622",
+      "card_id": "CHEM_化学平衡_20260218001622",
+      "title": "化学平衡",
+      "discipline": "化学",
+      "card_type": "概念卡片",
+      "complexity": "高复杂度",
+      "tags": [
+        "化学平衡",
+        "化学",
+        "概念"
+      ]
+    },
+    {
+      "node_id": "CHEM_化学键_20260218000803",
+      "card_id": "CHEM_化学键_20260218000803",
+      "title": "化学键",
+      "discipline": "化学",
+      "card_type": "概念卡片",
+      "complexity": "高复杂度",
+      "tags": [
+        "化学键",
+        "化学",
+        "概念"
+      ]
+    },
+    {
+      "node_id": "CHEM_原子_20260218001540",
+      "card_id": "CHEM_原子_20260218001540",
+      "title": "原子",
+      "discipline": "化学",
+      "card_type": "概念卡片",
+      "complexity": "高复杂度",
+      "tags": [
+        "原子",
+        "化学",
+        "概念"
+      ]
+    },
+    {
+      "node_id": "CHEM_离子_20260218001606",
+      "card_id": "CHEM_离子_20260218001606",
+      "title": "离子",
+      "discipline": "化学",
+      "card_type": "概念卡片",
+      "complexity": "高复杂度",
+      "tags": [
+        "离子",
+        "化学",
+        "概念"
+      ]
+    },
+    {
+      "node_id": "CS_数据库_20260218001812",
+      "card_id": "CS_数据库_20260218001812",
+      "title": "数据库",
+      "discipline": "计算机科学",
+      "card_type": "概念卡片",
+      "complexity": "高复杂度",
+      "tags": [
+        "数据库",
+        "计算机",
+        "概念"
+      ]
+    },
+    {
+      "node_id": "CS_数据结构_20260218000832",
+      "card_id": "CS_数据结构_20260218000832",
+      "title": "数据结构",
+      "discipline": "计算机科学",
+      "card_type": "概念卡片",
+      "complexity": "高复杂度",
+      "tags": [
+        "数据结构",
+        "计算机",
+        "概念"
+      ]
+    },
+    {
+      "node_id": "CS_数据结构_20260218001734",
+      "card_id": "CS_数据结构_20260218001734",
+      "title": "数据结构",
+      "discipline": "计算机科学",
+      "card_type": "概念卡片",
+      "complexity": "高复杂度",
+      "tags": [
+        "数据结构",
+        "计算机",
+        "概念",
+        "算法"
+      ]
+    },
+    {
+      "node_id": "CS_算法_20260218001015",
+      "card_id": "CS_算法_20260218001015",
+      "title": "算法",
+      "discipline": "计算机科学",
+      "card_type": "概念卡片",
+      "complexity": "高复杂度",
+      "tags": [
+        "算法",
+        "计算机",
+        "概念"
+      ]
+    },
+    {
+      "node_id": "CS_算法_20260218001742",
+      "card_id": "CS_算法_20260218001742",
+      "title": "算法",
+      "discipline": "计算机科学",
+      "card_type": "概念卡片",
+      "complexity": "高复杂度",
+      "tags": [
+        "算法",
+        "计算机",
+        "概念",
+        "数据结构"
+      ]
+    },
+    {
+      "node_id": "CS_编程语言_20260218001804",
+      "card_id": "CS_编程语言_20260218001804",
+      "title": "编程语言",
+      "discipline": "计算机科学",
+      "card_type": "概念卡片",
+      "complexity": "高复杂度",
+      "tags": [
+        "编程语言",
+        "计算机",
+        "概念"
+      ]
+    },
+    {
+      "node_id": "CS_网络_20260218001823",
+      "card_id": "CS_网络_20260218001823",
+      "title": "网络",
+      "discipline": "计算机科学",
+      "card_type": "概念卡片",
+      "complexity": "高复杂度",
+      "tags": [
+        "网络",
+        "计算机",
+        "概念"
+      ]
+    },
+    {
+      "node_id": "MATH_三角函数_20260218001305",
+      "card_id": "MATH_三角函数_20260218001305",
+      "title": "三角函数",
+      "discipline": "数学",
+      "card_type": "概念卡片",
+      "complexity": "高复杂度",
+      "tags": [
+        "三角函数",
+        "数学",
+        "概念"
+      ]
+    },
+    {
+      "node_id": "MATH_傅里叶级数_20260218001403",
+      "card_id": "MATH_傅里叶级数_20260218001403",
+      "title": "傅里叶级数",
+      "discipline": "数学",
+      "card_type": "概念卡片",
+      "complexity": "高复杂度",
+      "tags": [
+        "傅里叶级数",
+        "数学",
+        "概念",
+        "级数"
+      ]
+    },
+    {
+      "node_id": "MATH_向量_20260218001201",
+      "card_id": "MATH_向量_20260218001201",
+      "title": "向量",
+      "discipline": "数学",
+      "card_type": "概念卡片",
+      "complexity": "高复杂度",
+      "tags": [
+        "向量",
+        "数学",
+        "概念",
+        "线性代数"
+      ]
+    },
+    {
+      "node_id": "MATH_复数_20260218001128",
+      "card_id": "MATH_复数_20260218001128",
+      "title": "复数",
+      "discipline": "数学",
+      "card_type": "概念卡片",
+      "complexity": "高复杂度",
+      "tags": [
+        "复数",
+        "数学",
+        "概念"
+      ]
+    },
+    {
+      "node_id": "MATH_实数_20260218001057",
+      "card_id": "MATH_实数_20260218001057",
+      "title": "实数",
+      "discipline": "数学",
+      "card_type": "概念卡片",
+      "complexity": "高复杂度",
+      "tags": [
+        "实数",
+        "数学",
+        "概念"
+      ]
+    },
+    {
+      "node_id": "MATH_对数函数_20260218001325",
+      "card_id": "MATH_对数函数_20260218001325",
+      "title": "对数函数",
+      "discipline": "数学",
+      "card_type": "概念卡片",
+      "complexity": "高复杂度",
+      "tags": [
+        "对数函数",
+        "数学",
+        "概念"
+      ]
+    },
+    {
+      "node_id": "MATH_导数_20260217234930",
+      "card_id": "MATH_导数_20260217234930",
+      "title": "导数",
+      "discipline": "数学",
+      "card_type": "概念卡片",
+      "complexity": "高复杂度",
+      "tags": [
+        "微积分",
+        "数学分析",
+        "变化率"
+      ]
+    },
+    {
+      "node_id": "MATH_导数_20260218000636",
+      "card_id": "MATH_导数_20260218000636",
+      "title": "导数",
+      "discipline": "数学",
+      "card_type": "概念卡片",
+      "complexity": "高复杂度",
+      "tags": [
+        "导数",
+        "数学",
+        "概念",
+        "微积分"
+      ]
+    },
+    {
+      "node_id": "MATH_微分方程_20260218000922",
+      "card_id": "MATH_微分方程_20260218000922",
+      "title": "微分方程",
+      "discipline": "数学",
+      "card_type": "概念卡片",
+      "complexity": "高复杂度",
+      "tags": [
+        "微分方程",
+        "数学",
+        "概念"
+      ]
+    },
+    {
+      "node_id": "MATH_微积分基本定理_20260218000603",
+      "card_id": "MATH_微积分基本定理_20260218000603",
+      "title": "微积分基本定理",
+      "discipline": "数学",
+      "card_type": "定理卡片",
+      "complexity": "高复杂度",
+      "tags": [
+        "微积分",
+        "数学",
+        "定理"
+      ]
+    },
+    {
+      "node_id": "MATH_指数函数_20260218001315",
+      "card_id": "MATH_指数函数_20260218001315",
+      "title": "指数函数",
+      "discipline": "数学",
+      "card_type": "概念卡片",
+      "complexity": "高复杂度",
+      "tags": [
+        "指数函数",
+        "数学",
+        "概念"
+      ]
+    },
+    {
+      "node_id": "MATH_无理数_20260218001119",
+      "card_id": "MATH_无理数_20260218001119",
+      "title": "无理数",
+      "discipline": "数学",
+      "card_type": "概念卡片",
+      "complexity": "高复杂度",
+      "tags": [
+        "无理数",
+        "数学",
+        "概念"
+      ]
+    },
+    {
+      "node_id": "MATH_有理数_20260218001108",
+      "card_id": "MATH_有理数_20260218001108",
+      "title": "有理数",
+      "discipline": "数学",
+      "card_type": "概念卡片",
+      "complexity": "高复杂度",
+      "tags": [
+        "有理数",
+        "数学",
+        "概念"
+      ]
+    },
+    {
+      "node_id": "MATH_极限_20260218000624",
+      "card_id": "MATH_极限_20260218000624",
+      "title": "极限",
+      "discipline": "数学",
+      "card_type": "概念卡片",
+      "complexity": "高复杂度",
+      "tags": [
+        "极限",
+        "数学",
+        "概念"
+      ]
+    },
+    {
+      "node_id": "MATH_概率论_20260218000940",
+      "card_id": "MATH_概率论_20260218000940",
+      "title": "概率论",
+      "discipline": "数学",
+      "card_type": "概念卡片",
+      "complexity": "高复杂度",
+      "tags": [
+        "概率论",
+        "数学",
+        "概念"
+      ]
+    },
+    {
+      "node_id": "MATH_泰勒级数_20260218001352",
+      "card_id": "MATH_泰勒级数_20260218001352",
+      "title": "泰勒级数",
+      "discipline": "数学",
+      "card_type": "概念卡片",
+      "complexity": "高复杂度",
+      "tags": [
+        "泰勒级数",
+        "数学",
+        "概念",
+        "级数"
+      ]
+    },
+    {
+      "node_id": "MATH_特征值_20260218001218",
+      "card_id": "MATH_特征值_20260218001218",
+      "title": "特征值",
+      "discipline": "数学",
+      "card_type": "概念卡片",
+      "complexity": "高复杂度",
+      "tags": [
+        "特征值",
+        "数学",
+        "概念",
+        "线性代数"
+      ]
+    },
+    {
+      "node_id": "MATH_特征向量_20260218001227",
+      "card_id": "MATH_特征向量_20260218001227",
+      "title": "特征向量",
+      "discipline": "数学",
+      "card_type": "概念卡片",
+      "complexity": "高复杂度",
+      "tags": [
+        "特征向量",
+        "数学",
+        "概念",
+        "线性代数"
+      ]
+    },
+    {
+      "node_id": "MATH_矩阵_20260218001138",
+      "card_id": "MATH_矩阵_20260218001138",
+      "title": "矩阵",
+      "discipline": "数学",
+      "card_type": "概念卡片",
+      "complexity": "高复杂度",
+      "tags": [
+        "矩阵",
+        "数学",
+        "概念",
+        "线性代数"
+      ]
+    },
+    {
+      "node_id": "MATH_积分_20260218000705",
+      "card_id": "MATH_积分_20260218000705",
+      "title": "积分",
+      "discipline": "数学",
+      "card_type": "概念卡片",
+      "complexity": "高复杂度",
+      "tags": [
+        "积分",
+        "数学",
+        "概念",
+        "微积分"
+      ]
+    },
+    {
+      "node_id": "MATH_级数_20260218001334",
+      "card_id": "MATH_级数_20260218001334",
+      "title": "级数",
+      "discipline": "数学",
+      "card_type": "概念卡片",
+      "complexity": "高复杂度",
+      "tags": [
+        "级数",
+        "数学",
+        "概念"
+      ]
+    },
+    {
+      "node_id": "MATH_线性代数_20260218000932",
+      "card_id": "MATH_线性代数_20260218000932",
+      "title": "线性代数",
+      "discipline": "数学",
+      "card_type": "概念卡片",
+      "complexity": "高复杂度",
+      "tags": [
+        "线性代数",
+        "数学",
+        "概念"
+      ]
+    },
+    {
+      "node_id": "MATH_线性方程组_20260218001210",
+      "card_id": "MATH_线性方程组_20260218001210",
+      "title": "线性方程组",
+      "discipline": "数学",
+      "card_type": "概念卡片",
+      "complexity": "高复杂度",
+      "tags": [
+        "线性方程组",
+        "数学",
+        "概念",
+        "线性代数"
+      ]
+    },
+    {
+      "node_id": "MATH_统计学_20260218000948",
+      "card_id": "MATH_统计学_20260218000948",
+      "title": "统计学",
+      "discipline": "数学",
+      "card_type": "概念卡片",
+      "complexity": "高复杂度",
+      "tags": [
+        "统计学",
+        "数学",
+        "概念"
+      ]
+    },
+    {
+      "node_id": "MATH_行列式_20260218001254",
+      "card_id": "MATH_行列式_20260218001254",
+      "title": "行列式",
+      "discipline": "数学",
+      "card_type": "概念卡片",
+      "complexity": "高复杂度",
+      "tags": [
+        "行列式",
+        "数学",
+        "概念",
+        "线性代数"
+      ]
+    },
+    {
+      "node_id": "PHYS_动能_20260218001520",
+      "card_id": "PHYS_动能_20260218001520",
+      "title": "动能",
+      "discipline": "物理",
+      "card_type": "概念卡片",
+      "complexity": "高复杂度",
+      "tags": [
+        "动能",
+        "物理",
+        "概念",
+        "力学"
+      ]
+    },
+    {
+      "node_id": "PHYS_动量_20260218001503",
+      "card_id": "PHYS_动量_20260218001503",
+      "title": "动量",
+      "discipline": "物理",
+      "card_type": "概念卡片",
+      "complexity": "高复杂度",
+      "tags": [
+        "动量",
+        "物理",
+        "概念",
+        "力学"
+      ]
+    },
+    {
+      "node_id": "PHYS_势能_20260218001530",
+      "card_id": "PHYS_势能_20260218001530",
+      "title": "势能",
+      "discipline": "物理",
+      "card_type": "概念卡片",
+      "complexity": "高复杂度",
+      "tags": [
+        "势能",
+        "物理",
+        "概念",
+        "力学"
+      ]
+    },
+    {
+      "node_id": "PHYS_牛顿第一定律_20260218001411",
+      "card_id": "PHYS_牛顿第一定律_20260218001411",
+      "title": "牛顿第一定律",
+      "discipline": "物理",
+      "card_type": "定理卡片",
+      "complexity": "高复杂度",
+      "tags": [
+        "牛顿第一定律",
+        "物理",
+        "定理",
+        "力学"
+      ]
+    },
+    {
+      "node_id": "PHYS_牛顿第一定律_20260218001435",
+      "card_id": "PHYS_牛顿第一定律_20260218001435",
+      "title": "牛顿第一定律",
+      "discipline": "物理",
+      "card_type": "定理卡片",
+      "complexity": "高复杂度",
+      "tags": [
+        "牛顿第一定律",
+        "物理",
+        "定理",
+        "力学"
+      ]
+    },
+    {
+      "node_id": "PHYS_牛顿第三定律_20260218001444",
+      "card_id": "PHYS_牛顿第三定律_20260218001444",
+      "title": "牛顿第三定律",
+      "discipline": "物理",
+      "card_type": "定理卡片",
+      "complexity": "高复杂度",
+      "tags": [
+        "牛顿第三定律",
+        "物理",
+        "定理",
+        "力学"
+      ]
+    },
+    {
+      "node_id": "PHYS_牛顿第二定律_20260218000713",
+      "card_id": "PHYS_牛顿第二定律_20260218000713",
+      "title": "牛顿第二定律",
+      "discipline": "物理",
+      "card_type": "定理卡片",
+      "complexity": "高复杂度",
+      "tags": [
+        "牛顿第二定律",
+        "物理",
+        "定理",
+        "力学"
+      ]
+    },
+    {
+      "node_id": "PHYS_能量守恒定律_20260218001006",
+      "card_id": "PHYS_能量守恒定律_20260218001006",
+      "title": "能量守恒定律",
+      "discipline": "物理",
+      "card_type": "定理卡片",
+      "complexity": "高复杂度",
+      "tags": [
+        "能量守恒定律",
+        "物理",
+        "定理"
+      ]
+    },
+    {
+      "node_id": "PHYS_角动量_20260218001511",
+      "card_id": "PHYS_角动量_20260218001511",
+      "title": "角动量",
+      "discipline": "物理",
+      "card_type": "概念卡片",
+      "complexity": "高复杂度",
+      "tags": [
+        "角动量",
+        "物理",
+        "概念",
+        "力学"
+      ]
+    },
+    {
+      "node_id": "GEN_README_20260218001830",
+      "card_id": "GEN_README_20260218001830",
+      "title": "01_基础学科知识库",
+      "discipline": "",
+      "card_type": "概念卡片",
+      "complexity": "高复杂度",
+      "tags": []
+    },
+    {
+      "node_id": "GEN_知识库总索引_20260218001830",
+      "card_id": "GEN_知识库总索引_20260218001830",
+      "title": "基础学科知识库总索引",
+      "discipline": "",
+      "card_type": "概念卡片",
+      "complexity": "高复杂度",
+      "tags": []
+    },
+    {
+      "node_id": "GEN_化学学科知识依赖图_20260218001830",
+      "card_id": "GEN_化学学科知识依赖图_20260218001830",
+      "title": "化学学科知识依赖图",
+      "discipline": "",
+      "card_type": "概念卡片",
+      "complexity": "高复杂度",
+      "tags": []
+    },
+    {
+      "node_id": "GEN_化学学科知识网络索引_20260218001830",
+      "card_id": "GEN_化学学科知识网络索引_20260218001830",
+      "title": "化学学科知识网络索引",
+      "discipline": "",
+      "card_type": "概念卡片",
+      "complexity": "高复杂度",
+      "tags": []
+    },
+    {
+      "node_id": "GEN_数学学科知识依赖图_20260218001830",
+      "card_id": "GEN_数学学科知识依赖图_20260218001830",
+      "title": "数学学科知识依赖图",
+      "discipline": "",
+      "card_type": "概念卡片",
+      "complexity": "高复杂度",
+      "tags": []
+    },
+    {
+      "node_id": "GEN_数学学科知识网络索引_20260218001830",
+      "card_id": "GEN_数学学科知识网络索引_20260218001830",
+      "title": "数学学科知识网络索引",
+      "discipline": "",
+      "card_type": "概念卡片",
+      "complexity": "高复杂度",
+      "tags": []
+    },
+    {
+      "node_id": "GEN_物理学科知识依赖图_20260218001830",
+      "card_id": "GEN_物理学科知识依赖图_20260218001830",
+      "title": "物理学科知识依赖图",
+      "discipline": "",
+      "card_type": "概念卡片",
+      "complexity": "高复杂度",
+      "tags": []
+    },
+    {
+      "node_id": "GEN_物理学科知识网络索引_20260218001830",
+      "card_id": "GEN_物理学科知识网络索引_20260218001830",
+      "title": "物理学科知识网络索引",
+      "discipline": "",
+      "card_type": "概念卡片",
+      "complexity": "高复杂度",
+      "tags": []
+    },
+    {
+      "node_id": "GEN_生物学科知识依赖图_20260218001830",
+      "card_id": "GEN_生物学科知识依赖图_20260218001830",
+      "title": "生物学科知识依赖图",
+      "discipline": "",
+      "card_type": "概念卡片",
+      "complexity": "高复杂度",
+      "tags": []
+    },
+    {
+      "node_id": "GEN_生物学科知识网络索引_20260218001830",
+      "card_id": "GEN_生物学科知识网络索引_20260218001830",
+      "title": "生物学科知识网络索引",
+      "discipline": "",
+      "card_type": "概念卡片",
+      "complexity": "高复杂度",
+      "tags": []
+    },
+    {
+      "node_id": "GEN_计算机学科知识依赖图_20260218001830",
+      "card_id": "GEN_计算机学科知识依赖图_20260218001830",
+      "title": "计算机学科知识依赖图",
+      "discipline": "",
+      "card_type": "概念卡片",
+      "complexity": "高复杂度",
+      "tags": []
+    },
+    {
+      "node_id": "GEN_计算机学科知识网络索_20260218001830",
+      "card_id": "GEN_计算机学科知识网络索_20260218001830",
+      "title": "计算机学科知识网络索引",
+      "discipline": "",
+      "card_type": "概念卡片",
+      "complexity": "高复杂度",
+      "tags": []
+    },
+    {
+      "node_id": "GEN_算法复杂度定理_20260218001830",
+      "card_id": "GEN_算法复杂度定理_20260218001830",
+      "title": "动态规划：O(n)",
+      "discipline": "计算机",
+      "card_type": "定理卡片",
+      "complexity": "中复杂度",
+      "tags": [
+        "定理",
+        "定律",
+        "计算机",
+        "算法"
+      ]
+    },
+    {
+      "node_id": "GEN_排序算法_20260218001830",
+      "card_id": "GEN_排序算法_20260218001830",
+      "title": "排序算法",
+      "discipline": "计算机",
+      "card_type": "方法卡片",
+      "complexity": "中复杂度",
+      "tags": [
+        "方法",
+        "技巧",
+        "计算机",
+        "算法"
+      ]
+    },
+    {
+      "node_id": "GEN_搜索算法_20260218001830",
+      "card_id": "GEN_搜索算法_20260218001830",
+      "title": "搜索算法",
+      "discipline": "计算机",
+      "card_type": "方法卡片",
+      "complexity": "中复杂度",
+      "tags": [
+        "方法",
+        "技巧",
+        "计算机",
+        "算法"
+      ]
+    },
+    {
+      "node_id": "GEN_数据结构基础_20260218001830",
+      "card_id": "GEN_数据结构基础_20260218001830",
+      "title": "数据结构基础",
+      "discipline": "计算机",
+      "card_type": "概念卡片",
+      "complexity": "低复杂度",
+      "tags": [
+        "概念",
+        "定义",
+        "计算机",
+        "数据结构"
+      ]
+    },
+    {
+      "node_id": "GEN_算法_20260218001830",
+      "card_id": "GEN_算法_20260218001830",
+      "title": "算法",
+      "discipline": "计算机",
+      "card_type": "概念卡片",
+      "complexity": "低复杂度",
+      "tags": [
+        "概念",
+        "定义",
+        "计算机",
+        "算法"
+      ]
+    },
+    {
+      "node_id": "GEN_编程基础_20260218001830",
+      "card_id": "GEN_编程基础_20260218001830",
+      "title": "编程基础",
+      "discipline": "计算机",
+      "card_type": "概念卡片",
+      "complexity": "低复杂度",
+      "tags": [
+        "概念",
+        "定义",
+        "计算机",
+        "编程"
+      ]
+    },
+    {
+      "node_id": "GEN_BATCH001_20260218001830",
+      "card_id": "GEN_BATCH001_20260218001830",
+      "title": "批量处理示例卡片 1",
+      "discipline": "",
+      "card_type": "概念卡片",
+      "complexity": "高复杂度",
+      "tags": []
+    },
+    {
+      "node_id": "GEN_BATCH002_20260218001830",
+      "card_id": "GEN_BATCH002_20260218001830",
+      "title": "批量处理示例卡片 2",
+      "discipline": "",
+      "card_type": "概念卡片",
+      "complexity": "高复杂度",
+      "tags": []
+    },
+    {
+      "node_id": "GEN_BATCH003_20260218001830",
+      "card_id": "GEN_BATCH003_20260218001830",
+      "title": "批量处理示例卡片 3",
+      "discipline": "",
+      "card_type": "概念卡片",
+      "complexity": "高复杂度",
+      "tags": []
+    },
+    {
+      "node_id": "GEN_BATCH004_20260218001830",
+      "card_id": "GEN_BATCH004_20260218001830",
+      "title": "批量处理示例卡片 4",
+      "discipline": "",
+      "card_type": "概念卡片",
+      "complexity": "高复杂度",
+      "tags": []
+    },
+    {
+      "node_id": "GEN_BATCH005_20260218001830",
+      "card_id": "GEN_BATCH005_20260218001830",
+      "title": "批量处理示例卡片 5",
+      "discipline": "",
+      "card_type": "概念卡片",
+      "complexity": "高复杂度",
+      "tags": []
+    },
+    {
+      "node_id": "GEN_BATCH006_20260218001830",
+      "card_id": "GEN_BATCH006_20260218001830",
+      "title": "批量处理示例卡片 6",
+      "discipline": "",
+      "card_type": "概念卡片",
+      "complexity": "高复杂度",
+      "tags": []
+    },
+    {
+      "node_id": "GEN_BATCH007_20260218001830",
+      "card_id": "GEN_BATCH007_20260218001830",
+      "title": "批量处理示例卡片 7",
+      "discipline": "",
+      "card_type": "概念卡片",
+      "complexity": "高复杂度",
+      "tags": []
+    },
+    {
+      "node_id": "GEN_BATCH008_20260218001830",
+      "card_id": "GEN_BATCH008_20260218001830",
+      "title": "批量处理示例卡片 8",
+      "discipline": "",
+      "card_type": "概念卡片",
+      "complexity": "高复杂度",
+      "tags": []
+    },
+    {
+      "node_id": "GEN_BATCH009_20260218001830",
+      "card_id": "GEN_BATCH009_20260218001830",
+      "title": "批量处理示例卡片 9",
+      "discipline": "",
+      "card_type": "概念卡片",
+      "complexity": "高复杂度",
+      "tags": []
+    },
+    {
+      "node_id": "GEN_BATCH010_20260218001830",
+      "card_id": "GEN_BATCH010_20260218001830",
+      "title": "批量处理示例卡片 10",
+      "discipline": "",
+      "card_type": "概念卡片",
+      "complexity": "高复杂度",
+      "tags": []
+    },
+    {
+      "node_id": "GEN_BATCH011_20260218001830",
+      "card_id": "GEN_BATCH011_20260218001830",
+      "title": "批量处理示例卡片 11",
+      "discipline": "",
+      "card_type": "概念卡片",
+      "complexity": "高复杂度",
+      "tags": []
+    },
+    {
+      "node_id": "GEN_BATCH012_20260218001830",
+      "card_id": "GEN_BATCH012_20260218001830",
+      "title": "批量处理示例卡片 12",
+      "discipline": "",
+      "card_type": "概念卡片",
+      "complexity": "高复杂度",
+      "tags": []
+    },
+    {
+      "node_id": "GEN_BATCH013_20260218001830",
+      "card_id": "GEN_BATCH013_20260218001830",
+      "title": "批量处理示例卡片 13",
+      "discipline": "",
+      "card_type": "概念卡片",
+      "complexity": "高复杂度",
+      "tags": []
+    },
+    {
+      "node_id": "GEN_BATCH014_20260218001830",
+      "card_id": "GEN_BATCH014_20260218001830",
+      "title": "批量处理示例卡片 14",
+      "discipline": "",
+      "card_type": "概念卡片",
+      "complexity": "高复杂度",
+      "tags": []
+    },
+    {
+      "node_id": "GEN_BATCH015_20260218001830",
+      "card_id": "GEN_BATCH015_20260218001830",
+      "title": "批量处理示例卡片 15",
+      "discipline": "",
+      "card_type": "概念卡片",
+      "complexity": "高复杂度",
+      "tags": []
+    },
+    {
+      "node_id": "GEN_BATCH016_20260218001830",
+      "card_id": "GEN_BATCH016_20260218001830",
+      "title": "批量处理示例卡片 16",
+      "discipline": "",
+      "card_type": "概念卡片",
+      "complexity": "高复杂度",
+      "tags": []
+    },
+    {
+      "node_id": "GEN_BATCH017_20260218001830",
+      "card_id": "GEN_BATCH017_20260218001830",
+      "title": "批量处理示例卡片 17",
+      "discipline": "",
+      "card_type": "概念卡片",
+      "complexity": "高复杂度",
+      "tags": []
+    },
+    {
+      "node_id": "GEN_BATCH018_20260218001830",
+      "card_id": "GEN_BATCH018_20260218001830",
+      "title": "批量处理示例卡片 18",
+      "discipline": "",
+      "card_type": "概念卡片",
+      "complexity": "高复杂度",
+      "tags": []
+    },
+    {
+      "node_id": "GEN_BATCH019_20260218001830",
+      "card_id": "GEN_BATCH019_20260218001830",
+      "title": "批量处理示例卡片 19",
+      "discipline": "",
+      "card_type": "概念卡片",
+      "complexity": "高复杂度",
+      "tags": []
+    },
+    {
+      "node_id": "GEN_BATCH020_20260218001830",
+      "card_id": "GEN_BATCH020_20260218001830",
+      "title": "批量处理示例卡片 20",
+      "discipline": "",
+      "card_type": "概念卡片",
+      "complexity": "高复杂度",
+      "tags": []
+    },
+    {
+      "node_id": "GEN_EXAMPLE001_20260218001830",
+      "card_id": "GEN_EXAMPLE001_20260218001830",
+      "title": "示例知识卡片",
+      "discipline": "",
+      "card_type": "概念卡片",
+      "complexity": "高复杂度",
+      "tags": []
+    },
+    {
+      "node_id": "GEN_LINK001_20260218001830",
+      "card_id": "GEN_LINK001_20260218001830",
+      "title": "基础概念",
+      "discipline": "",
+      "card_type": "概念卡片",
+      "complexity": "高复杂度",
+      "tags": []
+    },
+    {
+      "node_id": "GEN_LINK002_20260218001830",
+      "card_id": "GEN_LINK002_20260218001830",
+      "title": "高级概念",
+      "discipline": "",
+      "card_type": "概念卡片",
+      "complexity": "高复杂度",
+      "tags": []
+    },
+    {
+      "node_id": "GEN_LINK003_20260218001830",
+      "card_id": "GEN_LINK003_20260218001830",
+      "title": "应用示例",
+      "discipline": "",
+      "card_type": "概念卡片",
+      "complexity": "高复杂度",
+      "tags": []
+    },
+    {
+      "node_id": "GEN_LINK004_20260218001830",
+      "card_id": "GEN_LINK004_20260218001830",
+      "title": "孤立卡片",
+      "discipline": "",
+      "card_type": "概念卡片",
+      "complexity": "高复杂度",
+      "tags": []
+    },
+    {
+      "node_id": "GEN_DNA_20260218001830",
+      "card_id": "GEN_DNA_20260218001830",
+      "title": "DNA（脱氧核糖核酸）",
+      "discipline": "生物",
+      "card_type": "概念卡片",
+      "complexity": "低复杂度",
+      "tags": [
+        "概念",
+        "定义",
+        "生物",
+        "遗传学"
+      ]
+    },
+    {
+      "node_id": "GEN_细胞的基本结构_20260218001830",
+      "card_id": "GEN_细胞的基本结构_20260218001830",
+      "title": "细胞的基本结构",
+      "discipline": "生物",
+      "card_type": "概念卡片",
+      "complexity": "低复杂度",
+      "tags": [
+        "概念",
+        "定义",
+        "生物",
+        "细胞"
+      ]
+    },
+    {
+      "node_id": "GEN_牛顿第一定律_20260218001830",
+      "card_id": "GEN_牛顿第一定律_20260218001830",
+      "title": "牛顿第一定律",
+      "discipline": "物理",
+      "card_type": "定理卡片",
+      "complexity": "低复杂度",
+      "tags": [
+        "定理",
+        "定律",
+        "物理",
+        "力学"
+      ]
+    },
+    {
+      "node_id": "GEN_牛顿第三定律_20260218001830",
+      "card_id": "GEN_牛顿第三定律_20260218001830",
+      "title": "牛顿第三定律",
+      "discipline": "物理",
+      "card_type": "定理卡片",
+      "complexity": "中复杂度",
+      "tags": [
+        "定理",
+        "定律",
+        "物理",
+        "力学"
+      ]
+    },
+    {
+      "node_id": "GEN_牛顿第二定律_20260218001830",
+      "card_id": "GEN_牛顿第二定律_20260218001830",
+      "title": "牛顿第二定律",
+      "discipline": "物理",
+      "card_type": "定理卡片",
+      "complexity": "中复杂度",
+      "tags": [
+        "定理",
+        "定律",
+        "物理",
+        "力学"
+      ]
+    },
+    {
+      "node_id": "GEN_能量守恒定律_20260218001830",
+      "card_id": "GEN_能量守恒定律_20260218001830",
+      "title": "能量守恒定律",
+      "discipline": "物理",
+      "card_type": "定理卡片",
+      "complexity": "中复杂度",
+      "tags": [
+        "定理",
+        "定律",
+        "物理",
+        "能量"
+      ]
+    },
+    {
+      "node_id": "GEN_力学分析方法_20260218001830",
+      "card_id": "GEN_力学分析方法_20260218001830",
+      "title": "力学分析方法",
+      "discipline": "物理",
+      "card_type": "方法卡片",
+      "complexity": "中复杂度",
+      "tags": [
+        "方法",
+        "技巧",
+        "物理",
+        "力学"
+      ]
+    },
+    {
+      "node_id": "GEN_动量与冲量_20260218001830",
+      "card_id": "GEN_动量与冲量_20260218001830",
+      "title": "动量与冲量",
+      "discipline": "物理",
+      "card_type": "概念卡片",
+      "complexity": "中复杂度",
+      "tags": [
+        "概念",
+        "定义",
+        "物理",
+        "力学"
+      ]
+    },
+    {
+      "node_id": "GEN_运动学基础_20260218001830",
+      "card_id": "GEN_运动学基础_20260218001830",
+      "title": "运动学基础",
+      "discipline": "物理",
+      "card_type": "概念卡片",
+      "complexity": "低复杂度",
+      "tags": [
+        "概念",
+        "定义",
+        "物理",
+        "运动学"
+      ]
+    },
+    {
+      "node_id": "GEN_速度与加速度_20260218001830",
+      "card_id": "GEN_速度与加速度_20260218001830",
+      "title": "速度与加速度",
+      "discipline": "物理",
+      "card_type": "概念卡片",
+      "complexity": "低复杂度",
+      "tags": [
+        "概念",
+        "定义",
+        "物理",
+        "运动学"
+      ]
+    },
+    {
+      "node_id": "GEN_TESTDIAG00_20260218001830",
+      "card_id": "GEN_TESTDIAG00_20260218001830",
+      "title": "诊断测试卡片",
+      "discipline": "",
+      "card_type": "概念卡片",
+      "complexity": "高复杂度",
+      "tags": []
+    },
+    {
+      "node_id": "GEN_TESTINT001_20260218001830",
+      "card_id": "GEN_TESTINT001_20260218001830",
+      "title": "系统集成测试卡片",
+      "discipline": "",
+      "card_type": "概念卡片",
+      "complexity": "高复杂度",
+      "tags": []
+    },
+    {
+      "node_id": "GEN_TESTPERF00_20260218001830",
+      "card_id": "GEN_TESTPERF00_20260218001830",
+      "title": "性能测试卡片 9",
+      "discipline": "",
+      "card_type": "概念卡片",
+      "complexity": "高复杂度",
+      "tags": []
+    },
+    {
+      "node_id": "GEN_TESTPERF01_20260218001830",
+      "card_id": "GEN_TESTPERF01_20260218001830",
+      "title": "性能测试卡片 19",
+      "discipline": "",
+      "card_type": "概念卡片",
+      "complexity": "高复杂度",
+      "tags": []
+    },
+    {
+      "node_id": "GEN_TESTPERF02_20260218001830",
+      "card_id": "GEN_TESTPERF02_20260218001830",
+      "title": "性能测试卡片 29",
+      "discipline": "",
+      "card_type": "概念卡片",
+      "complexity": "高复杂度",
+      "tags": []
+    },
+    {
+      "node_id": "GEN_TESTPERF03_20260218001830",
+      "card_id": "GEN_TESTPERF03_20260218001830",
+      "title": "性能测试卡片 39",
+      "discipline": "",
+      "card_type": "概念卡片",
+      "complexity": "高复杂度",
+      "tags": []
+    },
+    {
+      "node_id": "GEN_TESTPERF04_20260218001830",
+      "card_id": "GEN_TESTPERF04_20260218001830",
+      "title": "性能测试卡片 49",
+      "discipline": "",
+      "card_type": "概念卡片",
+      "complexity": "高复杂度",
+      "tags": []
+    },
+    {
+      "node_id": "GEN_TESTPERF05_20260218001830",
+      "card_id": "GEN_TESTPERF05_20260218001830",
+      "title": "性能测试卡片 59",
+      "discipline": "",
+      "card_type": "概念卡片",
+      "complexity": "高复杂度",
+      "tags": []
+    },
+    {
+      "node_id": "GEN_TESTPERF06_20260218001830",
+      "card_id": "GEN_TESTPERF06_20260218001830",
+      "title": "性能测试卡片 69",
+      "discipline": "",
+      "card_type": "概念卡片",
+      "complexity": "高复杂度",
+      "tags": []
+    },
+    {
+      "node_id": "GEN_TESTPERF07_20260218001830",
+      "card_id": "GEN_TESTPERF07_20260218001830",
+      "title": "性能测试卡片 73",
+      "discipline": "",
+      "card_type": "概念卡片",
+      "complexity": "高复杂度",
+      "tags": []
+    },
+    {
+      "node_id": "GEN_TESTPERF07_20260218001831",
+      "card_id": "GEN_TESTPERF07_20260218001831",
+      "title": "性能测试卡片 79",
+      "discipline": "",
+      "card_type": "概念卡片",
+      "complexity": "高复杂度",
+      "tags": []
+    },
+    {
+      "node_id": "GEN_TESTPERF08_20260218001831",
+      "card_id": "GEN_TESTPERF08_20260218001831",
+      "title": "性能测试卡片 89",
+      "discipline": "",
+      "card_type": "概念卡片",
+      "complexity": "高复杂度",
+      "tags": []
+    },
+    {
+      "node_id": "GEN_TESTPERF09_20260218001831",
+      "card_id": "GEN_TESTPERF09_20260218001831",
+      "title": "性能测试卡片 99",
+      "discipline": "",
+      "card_type": "概念卡片",
+      "complexity": "高复杂度",
+      "tags": []
+    },
+    {
+      "node_id": "GEN_README_20260218001831",
+      "card_id": "GEN_README_20260218001831",
+      "title": "01_基础学科知识库",
+      "discipline": "",
+      "card_type": "概念卡片",
+      "complexity": "高复杂度",
+      "tags": []
+    },
+    {
+      "node_id": "GEN_勾股定理_20260218001831",
+      "card_id": "GEN_勾股定理_20260218001831",
+      "title": "勾股定理",
+      "discipline": "数学",
+      "card_type": "定理卡片",
+      "complexity": "中复杂度",
+      "tags": [
+        "定理",
+        "定律",
+        "数学",
+        "几何"
+      ]
+    },
+    {
+      "node_id": "GEN_微分中值定理_20260218001831",
+      "card_id": "GEN_微分中值定理_20260218001831",
+      "title": "微分中值定理",
+      "discipline": "数学",
+      "card_type": "定理卡片",
+      "complexity": "中复杂度",
+      "tags": [
+        "定理",
+        "定律",
+        "数学",
+        "微积分"
+      ]
+    },
+    {
+      "node_id": "GEN_微积分基本定理_20260218001831",
+      "card_id": "GEN_微积分基本定理_20260218001831",
+      "title": "微积分基本定理",
+      "discipline": "数学",
+      "card_type": "定理卡片",
+      "complexity": "中复杂度",
+      "tags": [
+        "定理",
+        "定律",
+        "数学",
+        "微积分"
+      ]
+    },
+    {
+      "node_id": "GEN_函数求导_20260218001831",
+      "card_id": "GEN_函数求导_20260218001831",
+      "title": "函数求导方法",
+      "discipline": "数学",
+      "card_type": "方法卡片",
+      "complexity": "中复杂度",
+      "tags": [
+        "方法",
+        "技巧",
+        "数学",
+        "微积分"
+      ]
+    },
+    {
+      "node_id": "GEN_积分计算方法_20260218001831",
+      "card_id": "GEN_积分计算方法_20260218001831",
+      "title": "积分计算方法",
+      "discipline": "数学",
+      "card_type": "方法卡片",
+      "complexity": "中复杂度",
+      "tags": [
+        "方法",
+        "技巧",
+        "数学",
+        "积分"
+      ]
+    },
+    {
+      "node_id": "GEN_三角函数基础_20260218001831",
+      "card_id": "GEN_三角函数基础_20260218001831",
+      "title": "三角函数基础",
+      "discipline": "数学",
+      "card_type": "概念卡片",
+      "complexity": "低复杂度",
+      "tags": [
+        "概念",
+        "定义",
+        "数学",
+        "三角函数"
+      ]
+    },
+    {
+      "node_id": "GEN_几何学基础_20260218001831",
+      "card_id": "GEN_几何学基础_20260218001831",
+      "title": "几何学基础",
+      "discipline": "数学",
+      "card_type": "概念卡片",
+      "complexity": "低复杂度",
+      "tags": [
+        "概念",
+        "定义",
+        "数学",
+        "几何学"
+      ]
+    },
+    {
+      "node_id": "GEN_函数的概念_20260218001831",
+      "card_id": "GEN_函数的概念_20260218001831",
+      "title": "函数的概念",
+      "discipline": "数学",
+      "card_type": "概念卡片",
+      "complexity": "低复杂度",
+      "tags": [
+        "概念",
+        "定义",
+        "数学",
+        "函数"
+      ]
+    },
+    {
+      "node_id": "GEN_导数与积分的关系_20260218001831",
+      "card_id": "GEN_导数与积分的关系_20260218001831",
+      "title": "导数与积分的关系",
+      "discipline": "数学",
+      "card_type": "概念卡片",
+      "complexity": "中复杂度",
+      "tags": [
+        "概念",
+        "定义",
+        "数学",
+        "微积分"
+      ]
+    },
+    {
+      "node_id": "GEN_概率论基础_20260218001831",
+      "card_id": "GEN_概率论基础_20260218001831",
+      "title": "概率论基础",
+      "discipline": "数学",
+      "card_type": "概念卡片",
+      "complexity": "中复杂度",
+      "tags": [
+        "概念",
+        "定义",
+        "数学",
+        "概率论"
+      ]
+    },
+    {
+      "node_id": "GEN_积分概念_20260218001831",
+      "card_id": "GEN_积分概念_20260218001831",
+      "title": "积分概念",
+      "discipline": "数学",
+      "card_type": "概念卡片",
+      "complexity": "中复杂度",
+      "tags": [
+        "概念",
+        "定义",
+        "数学",
+        "积分"
+      ]
+    },
+    {
+      "node_id": "GEN_统计学基础_20260218001831",
+      "card_id": "GEN_统计学基础_20260218001831",
+      "title": "统计学基础",
+      "discipline": "数学",
+      "card_type": "概念卡片",
+      "complexity": "中复杂度",
+      "tags": [
+        "概念",
+        "定义",
+        "数学",
+        "统计学"
+      ]
+    },
+    {
+      "node_id": "GEN_逻辑学基础_20260218001831",
+      "card_id": "GEN_逻辑学基础_20260218001831",
+      "title": "逻辑学基础",
+      "discipline": "数学",
+      "card_type": "概念卡片",
+      "complexity": "低复杂度",
+      "tags": [
+        "概念",
+        "定义",
+        "数学",
+        "逻辑学"
+      ]
+    },
+    {
+      "node_id": "GEN_集合论_20260218001831",
+      "card_id": "GEN_集合论_20260218001831",
+      "title": "集合论",
+      "discipline": "数学",
+      "card_type": "概念卡片",
+      "complexity": "低复杂度",
+      "tags": [
+        "概念",
+        "定义",
+        "数学",
+        "集合论"
+      ]
+    },
+    {
+      "node_id": "GEN_化学键_20260218001831",
+      "card_id": "GEN_化学键_20260218001831",
+      "title": "化学键",
+      "discipline": "化学",
+      "card_type": "概念卡片",
+      "complexity": "中复杂度",
+      "tags": [
+        "概念",
+        "定义",
+        "化学",
+        "化学键"
+      ]
+    },
+    {
+      "node_id": "GEN_原子结构_20260218001831",
+      "card_id": "GEN_原子结构_20260218001831",
+      "title": "原子结构",
+      "discipline": "化学",
+      "card_type": "概念卡片",
+      "complexity": "低复杂度",
+      "tags": [
+        "概念",
+        "定义",
+        "化学",
+        "原子"
+      ]
+    }
+  ],
+  "edges": [],
+  "metadata": {
+    "created_at": "2026-02-18T00:18:31.217023",
+    "total_cards": 135
+  }
+}

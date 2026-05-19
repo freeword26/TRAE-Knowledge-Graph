@@ -1,0 +1,28 @@
+{
+  "file": "docs\\latex_math_guide.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "title: LaTeX数学公式使用指南",
+    "#Legacy_Draft: LaTeX数学公式使用指南",
+    "**语法**: `$数学公式$`",
+    "**示例**: `$E = mc^2$`",
+    "**渲染效果**: $E = mc^2$",
+    "**语法**: `$$数学公式$$`",
+    "**示例**: `$$\\sum_{i=1}^{n} i = \\frac{n(n+1)}{2}$$`",
+    "**渲染效果**:",
+    "b$` | $a - b$ |",
+    "**上标**: `$x^2$` → $x^2$",
+    "**下标**: `$x_1$` → $x_1$",
+    "**组合**: `$x_{i+1}^2$` → $x_{i+1}^2$",
+    "**基础分数**: `$\\frac{numerator}{denominator}$` → $\\frac{numerator}{denominator}$",
+    "**嵌套分数**: `$\\frac{\\frac{1}{2}}{\\frac{3}{4}}$` → $\\frac{\\frac{1}{2}}{\\frac{3}{4}}$",
+    "**平方根**: `$\\sqrt{x}$` → $\\sqrt{x}$",
+    "**n次方根**: `$\\sqrt[n]{x}$` → $\\sqrt[n]{x}$",
+    "**求和**: `$\\sum_{i=1}^{n} x_i$` → $\\sum_{i=1}^{n} x_i$",
+    "**积分**: `$\\int_{a}^{b} f(x) dx$` → $\\int_{a}^{b} f(x) dx$",
+    "y = 1",
+    "y = 1"
+  ],
+  "extracted_at": "2026-01-14T10:57:11.436580"
+}

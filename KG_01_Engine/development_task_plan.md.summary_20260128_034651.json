@@ -1,0 +1,39 @@
+{
+  "file": "expert_learning_system\\threat_intel_miner\\development_task_plan.md",
+  "type": "document",
+  "headings": [
+    "轻量爬虫+暗网情报摘要项目 - 开发任务计划",
+    "1. 项目概述",
+    "2. 任务规划与风险/收益排序",
+    "2.1 任务优先级排序（基于风险/收益比）",
+    "2.2 详细任务描述",
+    "T1: 系统功能验证与测试",
+    "T2: 匿名化措施强化",
+    "T3: 性能优化与低功耗适配",
+    "T4: 威胁情报平台API集成",
+    "T5: Monero钱包集成"
+  ],
+  "key_points": [
+    "开发任务计划",
+    "验证爬虫核心功能（`crawler.py`）",
+    "测试NLP文本处理功能（`nlp_processor.py`）",
+    "验证数据库操作功能（`database.py`）",
+    "测试Docker容器构建和运行",
+    "编写基础功能测试用例",
+    "完善DoH客户端配置（`anonymizer.py`）",
+    "测试Tor代理集成",
+    "实现User-Agent轮换机制",
+    "开发IP代理池支持",
+    "验证匿名化措施有效性",
+    "优化Chrome Headless内存占用",
+    "实现爬取速率动态调整",
+    "开发资源使用监控功能",
+    "测试低功耗设备运行稳定性",
+    "优化数据库查询性能",
+    "开发VirusTotal API客户端",
+    "开发RecordedFuture API客户端",
+    "实现情报摘要自动化提交功能",
+    "测试API响应处理和错误重试机制"
+  ],
+  "extracted_at": "2026-01-14T05:24:21.797199"
+}

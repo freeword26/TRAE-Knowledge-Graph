@@ -1,0 +1,21 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\Other\\例题\\九州過去問\\R06-C-問1.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "tags:",
+    "数学",
+    "例题",
+    "過去問",
+    "\"[[R06ist]]\"",
+    "Cyletix",
+    "#Legacy_Draft: 問1",
+    "$K = \\{q_0, q_1, \\dots, q_8\\}$",
+    "$\\Sigma = \\{a, d\\}$",
+    "$\\delta$ ",
+    "$q_0$",
+    "$F = \\{q_2, q_5, q_8\\}$",
+    "(q0);% Start state arrow"
+  ],
+  "extracted_at": "2026-01-14T10:57:17.605236"
+}

@@ -1,0 +1,23 @@
+{
+  "file": "storage\\obsidian\\arguments\\business\\subsidy_game_knowledge_card.md",
+  "type": "document",
+  "headings": [
+    "核心论点 (Key Arguments)",
+    "跨域连接 (Cross-Domain Links)"
+  ],
+  "key_points": [
+    "title: subsidy_game.py",
+    "## 核心论点 (Key Arguments)",
+    "[ ] 需求计算: demand_change = price_ratio ** elasticity (置信度: 0.9)",
+    "[ ] 利润计算: profit = actual_revenue - total_cost (置信度: 0.95)",
+    "[ ] 竞争对手补贴反应: competitor_subsidy = min(base_reaction + risk_adjustment, max_subsidy_limit) (置信度: 0.85)",
+    "[ ] 市场份额计算: our_market_share = our_demand / total_demand (置信度: 0.88)",
+    "[[补贴博弈]]",
+    "[[博弈论]]",
+    "[[竞争策略]]",
+    "[[价格弹性]]",
+    "[[市场份额]]",
+    "*本卡片由 Agent 3 自动生成。当前知识海拔：65m*"
+  ],
+  "extracted_at": "2026-01-14T05:24:35.287864"
+}

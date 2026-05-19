@@ -1,0 +1,39 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\Other\\例题\\東工過去問\\82-sc-r3 追試験 問題4.md",
+  "type": "document",
+  "headings": [
+    "题目 4",
+    "步骤 1",
+    "步骤 2",
+    "步骤 3",
+    "步骤 4",
+    "解法",
+    "步骤 1: 寻找系数 $c_n$",
+    "步骤 2: 计算特定的 $c_n$ 值",
+    "步骤 3: 求解 $u(t)$",
+    "步骤 4: 初始条件的计算"
+  ],
+  "key_points": [
+    "tags:",
+    "数学",
+    "例题",
+    "\"[[82-sc-r3]]\"",
+    "Cyletix",
+    "## 题目 4",
+    "2t \\cdot \\frac{du}{dt} + 4u = 0 \\tag{1}$$",
+    "## 解法",
+    "2t \\sum_{n=1}^\\infty n c_n t^{n-1} + 4 \\sum_{n=0}^\\infty c_n t^n = 0$$",
+    "2 \\sum_{n=0}^\\infty (n+1) c_{n+1} t^n + 4 \\sum_{n=0}^\\infty c_n t^n = 0$$",
+    "2(n+1) c_{n+1} + 4 c_n = 0$$",
+    "4 c_n}{(n+2)(n+1)} \\tag{3}$$",
+    "在之前的变换中，我忽略了正确处理 $-2t \\frac{du}{dt}$ 项中的 $t$，这是一个错误。让我们重新整理这个部分。",
+    "2t \\frac{du}{dt} + 4u = 0$$",
+    "2t \\sum_{n=1}^\\infty n c_n t^{n-1} + 4 \\sum_{n=0}^\\infty c_n t^n = 0$$",
+    "2t \\sum_{n=1}^\\infty n c_n t^{n-1} = - 2 \\sum_{n=1}^\\infty n c_n t^n$$",
+    "2 \\sum_{n=1}^\\infty n c_n t^n + 4 \\sum_{n=0}^\\infty c_n t^n = 0$$",
+    "2 \\sum_{n=1}^\\infty n c_n t^n = - 2 \\sum_{n=0}^\\infty (n+1) c_{n+1} t^n$$",
+    "2 \\sum_{n=0}^\\infty (n+1) c_{n+1} t^n + 4 \\sum_{n=0}^\\infty c_n t^n = 0$$",
+    "2 (n+1) c_{n+1} + 4 c_n \\right] t^n = 0$$"
+  ],
+  "extracted_at": "2026-01-14T05:24:28.346663"
+}

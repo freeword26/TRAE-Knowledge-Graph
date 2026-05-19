@@ -1,0 +1,36 @@
+{
+  "file": ".trae\\documents\\plan_20260113_014237.md",
+  "type": "document",
+  "headings": [
+    "垂直行业全球对标逻辑实现方案",
+    "1. 配置文件增强",
+    "2. 核心功能实现",
+    "3. 行业特定实现",
+    "4. 报告生成优化",
+    "5. 测试验证",
+    "技术实现要点"
+  ],
+  "key_points": [
+    "在 `competency_config.json` 中添加 `vertical_industry_benchmarking` 配置部分",
+    "为 Smart Manufacturing 和 Digital Healthcare 行业添加：",
+    "强制关联能力要求",
+    "各国差异化权重配置",
+    "行业特定扫描重点",
+    "**行业识别功能**：实现 `_identify_vertical_industry` 方法，识别垂直行业类型",
+    "**强制关联分析**：实现 `_analyze_mandatory_associations` 方法，分析强制关联能力",
+    "**差异化权重应用**：实现 `_apply_differential_weights` 方法，应用各国差异化权重",
+    "**行业对标分析**：实现 `_analyze_industry_benchmarking` 方法，生成行业对标报告",
+    "**Smart Manufacturing**：",
+    "强制关联：产线存量数据接入能力 + 地缘供应链韧性政策",
+    "差异化权重：CN(落地成本) / US(算法高度) / DE(工艺精度)",
+    "**Digital Healthcare**：",
+    "强制关联：Agent 诊疗伦理边界 + 医保/福利支付逻辑",
+    "差异化权重：CN(吞吐效率) / US(合规成本) / DE(隐私主权)",
+    "在 `_generate_report` 方法中添加垂直行业全球对标分析部分",
+    "为每个行业提供详细的对标结果展示",
+    "确保与现有分析功能的集成展示",
+    "使用现有测试文件验证垂直行业全球对标功能",
+    "确保所有行业特定分析都能正确触发和计算"
+  ],
+  "extracted_at": "2026-01-14T05:24:10.592017"
+}

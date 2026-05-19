@@ -1,0 +1,15 @@
+{
+  "file": "agent_collaboration_map.md",
+  "type": "document",
+  "headings": [
+    "分布式 Agent 协作与存储映射图",
+    "系统架构概览",
+    "流水线触发机制",
+    "存储层级映射",
+    "冲突检测流程",
+    "系统健康状态监控",
+    "知识海拔计算模型"
+  ],
+  "key_points": [],
+  "extracted_at": "2026-01-14T05:24:09.141732"
+}

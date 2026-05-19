@@ -1,0 +1,413 @@
+// 永久保留 [KEEP]
+{
+  "updated_at": "2026-02-10 21:26:39",
+  "graph": {
+    "nodes": [
+      {
+        "id": "TASK-研究-20260210212639",
+        "label": "学习研究",
+        "type": "task",
+        "properties": {
+          "status": "待开始",
+          "priority": "中",
+          "created_at": "2026-02-10 21:26:39"
+        }
+      },
+      {
+        "id": "SKILL-研究",
+        "label": "研究",
+        "type": "skill"
+      },
+      {
+        "id": "TASK-算法-20260210212639",
+        "label": "学习算法",
+        "type": "task",
+        "properties": {
+          "status": "待开始",
+          "priority": "中",
+          "created_at": "2026-02-10 21:26:39"
+        }
+      },
+      {
+        "id": "SKILL-算法",
+        "label": "算法",
+        "type": "skill"
+      },
+      {
+        "id": "TASK-部署-20260210212639",
+        "label": "学习部署",
+        "type": "task",
+        "properties": {
+          "status": "待开始",
+          "priority": "中",
+          "created_at": "2026-02-10 21:26:39"
+        }
+      },
+      {
+        "id": "SKILL-部署",
+        "label": "部署",
+        "type": "skill"
+      },
+      {
+        "id": "TASK-设计-20260210212639",
+        "label": "学习设计",
+        "type": "task",
+        "properties": {
+          "status": "待开始",
+          "priority": "中",
+          "created_at": "2026-02-10 21:26:39"
+        }
+      },
+      {
+        "id": "SKILL-设计",
+        "label": "设计",
+        "type": "skill"
+      },
+      {
+        "id": "TASK-架构-20260210212639",
+        "label": "学习架构",
+        "type": "task",
+        "properties": {
+          "status": "待开始",
+          "priority": "中",
+          "created_at": "2026-02-10 21:26:39"
+        }
+      },
+      {
+        "id": "SKILL-架构",
+        "label": "架构",
+        "type": "skill"
+      },
+      {
+        "id": "TASK-敏捷开发-20260210212639",
+        "label": "学习敏捷开发",
+        "type": "task",
+        "properties": {
+          "status": "待开始",
+          "priority": "中",
+          "created_at": "2026-02-10 21:26:39"
+        }
+      },
+      {
+        "id": "SKILL-敏捷开发",
+        "label": "敏捷开发",
+        "type": "skill"
+      },
+      {
+        "id": "TASK-运维-20260210212639",
+        "label": "学习运维",
+        "type": "task",
+        "properties": {
+          "status": "待开始",
+          "priority": "中",
+          "created_at": "2026-02-10 21:26:39"
+        }
+      },
+      {
+        "id": "SKILL-运维",
+        "label": "运维",
+        "type": "skill"
+      },
+      {
+        "id": "TASK-测试-20260210212639",
+        "label": "学习测试",
+        "type": "task",
+        "properties": {
+          "status": "待开始",
+          "priority": "中",
+          "created_at": "2026-02-10 21:26:39"
+        }
+      },
+      {
+        "id": "SKILL-测试",
+        "label": "测试",
+        "type": "skill"
+      },
+      {
+        "id": "TASK-系统设计-20260210212639",
+        "label": "学习系统设计",
+        "type": "task",
+        "properties": {
+          "status": "待开始",
+          "priority": "中",
+          "created_at": "2026-02-10 21:26:39"
+        }
+      },
+      {
+        "id": "SKILL-系统设计",
+        "label": "系统设计",
+        "type": "skill"
+      },
+      {
+        "id": "TASK-写作-20260210212639",
+        "label": "学习写作",
+        "type": "task",
+        "properties": {
+          "status": "待开始",
+          "priority": "中",
+          "created_at": "2026-02-10 21:26:39"
+        }
+      },
+      {
+        "id": "SKILL-写作",
+        "label": "写作",
+        "type": "skill"
+      },
+      {
+        "id": "TASK-团队协作-20260210212639",
+        "label": "学习团队协作",
+        "type": "task",
+        "properties": {
+          "status": "待开始",
+          "priority": "中",
+          "created_at": "2026-02-10 21:26:39"
+        }
+      },
+      {
+        "id": "SKILL-团队协作",
+        "label": "团队协作",
+        "type": "skill"
+      },
+      {
+        "id": "TASK-需求分析-20260210212639",
+        "label": "学习需求分析",
+        "type": "task",
+        "properties": {
+          "status": "待开始",
+          "priority": "中",
+          "created_at": "2026-02-10 21:26:39"
+        }
+      },
+      {
+        "id": "SKILL-需求分析",
+        "label": "需求分析",
+        "type": "skill"
+      },
+      {
+        "id": "TASK-数据-20260210212639",
+        "label": "学习数据",
+        "type": "task",
+        "properties": {
+          "status": "待开始",
+          "priority": "中",
+          "created_at": "2026-02-10 21:26:39"
+        }
+      },
+      {
+        "id": "SKILL-数据",
+        "label": "数据",
+        "type": "skill"
+      },
+      {
+        "id": "TASK-沟通-20260210212639",
+        "label": "学习沟通",
+        "type": "task",
+        "properties": {
+          "status": "待开始",
+          "priority": "中",
+          "created_at": "2026-02-10 21:26:39"
+        }
+      },
+      {
+        "id": "SKILL-沟通",
+        "label": "沟通",
+        "type": "skill"
+      },
+      {
+        "id": "TASK-项目管理-20260210212639",
+        "label": "学习项目管理",
+        "type": "task",
+        "properties": {
+          "status": "待开始",
+          "priority": "中",
+          "created_at": "2026-02-10 21:26:39"
+        }
+      },
+      {
+        "id": "SKILL-项目管理",
+        "label": "项目管理",
+        "type": "skill"
+      },
+      {
+        "id": "TASK-开发-20260210212639",
+        "label": "学习开发",
+        "type": "task",
+        "properties": {
+          "status": "待开始",
+          "priority": "中",
+          "created_at": "2026-02-10 21:26:39"
+        }
+      },
+      {
+        "id": "SKILL-开发",
+        "label": "开发",
+        "type": "skill"
+      },
+      {
+        "id": "TASK-编程-20260210212639",
+        "label": "学习编程",
+        "type": "task",
+        "properties": {
+          "status": "待开始",
+          "priority": "中",
+          "created_at": "2026-02-10 21:26:39"
+        }
+      },
+      {
+        "id": "SKILL-编程",
+        "label": "编程",
+        "type": "skill"
+      },
+      {
+        "id": "TASK-管理-20260210212639",
+        "label": "学习管理",
+        "type": "task",
+        "properties": {
+          "status": "待开始",
+          "priority": "中",
+          "created_at": "2026-02-10 21:26:39"
+        }
+      },
+      {
+        "id": "SKILL-管理",
+        "label": "管理",
+        "type": "skill"
+      },
+      {
+        "id": "TASK-分析-20260210212639",
+        "label": "学习分析",
+        "type": "task",
+        "properties": {
+          "status": "待开始",
+          "priority": "中",
+          "created_at": "2026-02-10 21:26:39"
+        }
+      },
+      {
+        "id": "SKILL-分析",
+        "label": "分析",
+        "type": "skill"
+      }
+    ],
+    "edges": [
+      {
+        "source": "TASK-研究-20260210212639",
+        "target": "SKILL-研究",
+        "label": "需要",
+        "type": "requires"
+      },
+      {
+        "source": "TASK-算法-20260210212639",
+        "target": "SKILL-算法",
+        "label": "需要",
+        "type": "requires"
+      },
+      {
+        "source": "TASK-部署-20260210212639",
+        "target": "SKILL-部署",
+        "label": "需要",
+        "type": "requires"
+      },
+      {
+        "source": "TASK-设计-20260210212639",
+        "target": "SKILL-设计",
+        "label": "需要",
+        "type": "requires"
+      },
+      {
+        "source": "TASK-架构-20260210212639",
+        "target": "SKILL-架构",
+        "label": "需要",
+        "type": "requires"
+      },
+      {
+        "source": "TASK-敏捷开发-20260210212639",
+        "target": "SKILL-敏捷开发",
+        "label": "需要",
+        "type": "requires"
+      },
+      {
+        "source": "TASK-运维-20260210212639",
+        "target": "SKILL-运维",
+        "label": "需要",
+        "type": "requires"
+      },
+      {
+        "source": "TASK-测试-20260210212639",
+        "target": "SKILL-测试",
+        "label": "需要",
+        "type": "requires"
+      },
+      {
+        "source": "TASK-系统设计-20260210212639",
+        "target": "SKILL-系统设计",
+        "label": "需要",
+        "type": "requires"
+      },
+      {
+        "source": "TASK-写作-20260210212639",
+        "target": "SKILL-写作",
+        "label": "需要",
+        "type": "requires"
+      },
+      {
+        "source": "TASK-团队协作-20260210212639",
+        "target": "SKILL-团队协作",
+        "label": "需要",
+        "type": "requires"
+      },
+      {
+        "source": "TASK-需求分析-20260210212639",
+        "target": "SKILL-需求分析",
+        "label": "需要",
+        "type": "requires"
+      },
+      {
+        "source": "TASK-数据-20260210212639",
+        "target": "SKILL-数据",
+        "label": "需要",
+        "type": "requires"
+      },
+      {
+        "source": "TASK-沟通-20260210212639",
+        "target": "SKILL-沟通",
+        "label": "需要",
+        "type": "requires"
+      },
+      {
+        "source": "TASK-项目管理-20260210212639",
+        "target": "SKILL-项目管理",
+        "label": "需要",
+        "type": "requires"
+      },
+      {
+        "source": "TASK-开发-20260210212639",
+        "target": "SKILL-开发",
+        "label": "需要",
+        "type": "requires"
+      },
+      {
+        "source": "TASK-编程-20260210212639",
+        "target": "SKILL-编程",
+        "label": "需要",
+        "type": "requires"
+      },
+      {
+        "source": "TASK-管理-20260210212639",
+        "target": "SKILL-管理",
+        "label": "需要",
+        "type": "requires"
+      },
+      {
+        "source": "TASK-分析-20260210212639",
+        "target": "SKILL-分析",
+        "label": "需要",
+        "type": "requires"
+      }
+    ]
+  },
+  "stats": {
+    "nodes": 38,
+    "edges": 19
+  }
+}

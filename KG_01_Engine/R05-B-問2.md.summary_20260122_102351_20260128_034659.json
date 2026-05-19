@@ -1,0 +1,21 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\Other\\例题\\九州過去問\\R05-B-問2.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "tags:",
+    "数学",
+    "例题",
+    "過去問",
+    "\"[[R05ist]]\"",
+    "Cyletix",
+    "#Legacy_Draft: 問2",
+    "H(S_E)$ となることを示せ。",
+    "H(S_E)$。",
+    "#Legacy_Draft: 解答",
+    "p$，则",
+    "p) \\Rightarrow p = \\frac{2}{3}",
+    "H(S_E)$，从而 $C = 1 - H(S_E)$。"
+  ],
+  "extracted_at": "2026-01-14T10:57:17.400518"
+}

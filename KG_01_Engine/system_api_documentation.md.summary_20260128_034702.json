@@ -1,0 +1,30 @@
+{
+  "file": "expert-knowledge-system\\archive_20260112\\system_api_documentation.md",
+  "type": "document",
+  "headings": [
+    "经济激励系统API文档",
+    "1. 系统概述",
+    "主要功能",
+    "技术栈",
+    "2. API基础信息",
+    "基础URL",
+    "认证",
+    "响应格式",
+    "3. 数据模型",
+    "User"
+  ],
+  "key_points": [
+    "用户管理和技能掌握度跟踪",
+    "代币经济激励机制",
+    "价值证明工作流",
+    "服务市场交易",
+    "FastAPI框架",
+    "SQLite数据库",
+    "RESTful API设计",
+    "`user_id`: 用户ID（路径参数）",
+    "`skill_id`: 技能ID（可选）",
+    "`service_name`: 服务名称（可选）",
+    "`max_price`: 最高价格（可选）"
+  ],
+  "extracted_at": "2026-01-14T05:24:17.890550"
+}

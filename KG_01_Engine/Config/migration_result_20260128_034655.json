@@ -1,0 +1,763 @@
+{
+  "moved_files": [
+    {
+      "source": "f:\\软件开发\\OB批处理\\核心算法实现\\05_排序算法\\prompt_shield.py",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\04_Prompt工具集\\prompt_shield_20260127_052129.py",
+      "category": "04_Prompt工具集",
+      "pattern": "*prompt*.py"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\核心算法实现\\05_排序算法\\prompt_shield_1.py",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\04_Prompt工具集\\prompt_shield_1_20260127_052129.py",
+      "category": "04_Prompt工具集",
+      "pattern": "*prompt*.py"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\核心算法实现\\05_排序算法\\prompt_shield_2.py",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\04_Prompt工具集\\prompt_shield_2_20260127_052129.py",
+      "category": "04_Prompt工具集",
+      "pattern": "*prompt*.py"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\核心算法实现\\05_排序算法\\prompt_shield_3.py",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\04_Prompt工具集\\prompt_shield_3_20260127_052129.py",
+      "category": "04_Prompt工具集",
+      "pattern": "*prompt*.py"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\src\\tools\\arize_phoenix_prompt_manager.py",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\04_Prompt工具集\\arize_phoenix_prompt_manager_20260127_052129.py",
+      "category": "04_Prompt工具集",
+      "pattern": "*prompt*.py"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\src\\tools\\bitbucket_prompt_manager.py",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\04_Prompt工具集\\bitbucket_prompt_manager_20260127_052129.py",
+      "category": "04_Prompt工具集",
+      "pattern": "*prompt*.py"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\src\\tools\\configuration_prompt_depth_anything.py",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\04_Prompt工具集\\configuration_prompt_depth_anything_20260127_052129.py",
+      "category": "04_Prompt工具集",
+      "pattern": "*prompt*.py"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\src\\tools\\custom_prompt_management.py",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\04_Prompt工具集\\custom_prompt_management_20260127_052129.py",
+      "category": "04_Prompt工具集",
+      "pattern": "*prompt*.py"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\src\\tools\\generic_prompt_manager.py",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\04_Prompt工具集\\generic_prompt_manager_20260127_052129.py",
+      "category": "04_Prompt工具集",
+      "pattern": "*prompt*.py"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\src\\tools\\image_processing_prompt_depth_anything.py",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\04_Prompt工具集\\image_processing_prompt_depth_anything_20260127_052129.py",
+      "category": "04_Prompt工具集",
+      "pattern": "*prompt*.py"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\src\\tools\\image_processing_prompt_depth_anything_fast.py",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\04_Prompt工具集\\image_processing_prompt_depth_anything_fast_20260127_052129.py",
+      "category": "04_Prompt工具集",
+      "pattern": "*prompt*.py"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\src\\tools\\modeling_prompt_depth_anything.py",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\04_Prompt工具集\\modeling_prompt_depth_anything_20260127_052129.py",
+      "category": "04_Prompt工具集",
+      "pattern": "*prompt*.py"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\src\\tools\\modular_prompt_depth_anything.py",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\04_Prompt工具集\\modular_prompt_depth_anything_20260127_052130.py",
+      "category": "04_Prompt工具集",
+      "pattern": "*prompt*.py"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\src\\tools\\prompt_caching_cache.py",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\04_Prompt工具集\\prompt_caching_cache_20260127_052130.py",
+      "category": "04_Prompt工具集",
+      "pattern": "*prompt*.py"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\src\\tools\\prompt_caching_deployment_check.py",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\04_Prompt工具集\\prompt_caching_deployment_check_20260127_052130.py",
+      "category": "04_Prompt工具集",
+      "pattern": "*prompt*.py"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\src\\tools\\prompt_injection_detection.py",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\04_Prompt工具集\\prompt_injection_detection_20260127_052130.py",
+      "category": "04_Prompt工具集",
+      "pattern": "*prompt*.py"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\src\\tools\\prompt_management_base.py",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\04_Prompt工具集\\prompt_management_base_20260127_052130.py",
+      "category": "04_Prompt工具集",
+      "pattern": "*prompt*.py"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\src\\tools\\prompt_security.py",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\04_Prompt工具集\\prompt_security_20260127_052130.py",
+      "category": "04_Prompt工具集",
+      "pattern": "*prompt*.py"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\docs\\工具类工具类文档\\arize_phoenix_prompt_manager.py",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\04_Prompt工具集\\arize_phoenix_prompt_manager_20260127_052130.py",
+      "category": "04_Prompt工具集",
+      "pattern": "*prompt*.py"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\docs\\工具类工具类文档\\bitbucket_prompt_manager.py",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\04_Prompt工具集\\bitbucket_prompt_manager_20260127_052130.py",
+      "category": "04_Prompt工具集",
+      "pattern": "*prompt*.py"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\docs\\工具类工具类文档\\configuration_prompt_depth_anything.py",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\04_Prompt工具集\\configuration_prompt_depth_anything_20260127_052130.py",
+      "category": "04_Prompt工具集",
+      "pattern": "*prompt*.py"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\docs\\工具类工具类文档\\custom_prompt_management.py",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\04_Prompt工具集\\custom_prompt_management_20260127_052130.py",
+      "category": "04_Prompt工具集",
+      "pattern": "*prompt*.py"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\docs\\工具类工具类文档\\generic_prompt_manager.py",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\04_Prompt工具集\\generic_prompt_manager_20260127_052130.py",
+      "category": "04_Prompt工具集",
+      "pattern": "*prompt*.py"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\docs\\工具类工具类文档\\image_processing_prompt_depth_anything.py",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\04_Prompt工具集\\image_processing_prompt_depth_anything_20260127_052130.py",
+      "category": "04_Prompt工具集",
+      "pattern": "*prompt*.py"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\docs\\工具类工具类文档\\image_processing_prompt_depth_anything_fast.py",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\04_Prompt工具集\\image_processing_prompt_depth_anything_fast_20260127_052130.py",
+      "category": "04_Prompt工具集",
+      "pattern": "*prompt*.py"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\docs\\工具类工具类文档\\modeling_prompt_depth_anything.py",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\04_Prompt工具集\\modeling_prompt_depth_anything_20260127_052131.py",
+      "category": "04_Prompt工具集",
+      "pattern": "*prompt*.py"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\docs\\工具类工具类文档\\modular_prompt_depth_anything.py",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\04_Prompt工具集\\modular_prompt_depth_anything_20260127_052131.py",
+      "category": "04_Prompt工具集",
+      "pattern": "*prompt*.py"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\docs\\工具类工具类文档\\prompt_caching_cache.py",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\04_Prompt工具集\\prompt_caching_cache_20260127_052131.py",
+      "category": "04_Prompt工具集",
+      "pattern": "*prompt*.py"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\docs\\工具类工具类文档\\prompt_caching_deployment_check.py",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\04_Prompt工具集\\prompt_caching_deployment_check_20260127_052131.py",
+      "category": "04_Prompt工具集",
+      "pattern": "*prompt*.py"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\docs\\工具类工具类文档\\prompt_injection_detection.py",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\04_Prompt工具集\\prompt_injection_detection_20260127_052131.py",
+      "category": "04_Prompt工具集",
+      "pattern": "*prompt*.py"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\docs\\工具类工具类文档\\prompt_management_base.py",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\04_Prompt工具集\\prompt_management_base_20260127_052131.py",
+      "category": "04_Prompt工具集",
+      "pattern": "*prompt*.py"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\docs\\工具类工具类文档\\prompt_security.py",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\04_Prompt工具集\\prompt_security_20260127_052131.py",
+      "category": "04_Prompt工具集",
+      "pattern": "*prompt*.py"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\核心算法实现\\05_排序算法\\prompts.ts",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\04_Prompt工具集\\prompts_20260127_052132.ts",
+      "category": "04_Prompt工具集",
+      "pattern": "*prompt*.ts"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\OBP\\System\\02-核心系统\\Agent3_System_Prompt.md",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\05_Prompt分析文档\\Agent3_System_Prompt_20260127_052132.md",
+      "category": "05_Prompt分析文档",
+      "pattern": "*prompt*.md"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\OBP\\System\\02-核心系统\\project_coordinator_agent_prompt.md",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\05_Prompt分析文档\\project_coordinator_agent_prompt_20260127_052132.md",
+      "category": "05_Prompt分析文档",
+      "pattern": "*prompt*.md"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\OBP\\System\\02-核心系统\\更新Agent 3 System Prompt配置，添加自动化协作逻辑.md",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\05_Prompt分析文档\\更新Agent 3 System Prompt配置，添加自动化协作逻辑_20260127_052132.md",
+      "category": "05_Prompt分析文档",
+      "pattern": "*prompt*.md"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\02-知识管理系统\\08-其他文档\\Agent3_System_Prompt.md",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\05_Prompt分析文档\\Agent3_System_Prompt_20260127_052133.md",
+      "category": "05_Prompt分析文档",
+      "pattern": "*prompt*.md"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\02-知识管理系统\\08-其他文档\\copilot-prompts-er.md",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\05_Prompt分析文档\\copilot-prompts-er_20260127_052133.md",
+      "category": "05_Prompt分析文档",
+      "pattern": "*prompt*.md"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\02-知识管理系统\\08-其他文档\\project_coordinator_agent_prompt.md",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\05_Prompt分析文档\\project_coordinator_agent_prompt_20260127_052133.md",
+      "category": "05_Prompt分析文档",
+      "pattern": "*prompt*.md"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\02-知识管理系统\\08-其他文档\\更新Agent 3 System Prompt配置，添加自动化协作逻辑.md",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\05_Prompt分析文档\\更新Agent 3 System Prompt配置，添加自动化协作逻辑_20260127_052133.md",
+      "category": "05_Prompt分析文档",
+      "pattern": "*prompt*.md"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\02-知识管理系统\\其他\\Agent3_System_Prompt.md",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\05_Prompt分析文档\\Agent3_System_Prompt_20260127_052133.md",
+      "category": "05_Prompt分析文档",
+      "pattern": "*prompt*.md"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\02-知识管理系统\\其他\\copilot-prompts-er.md",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\05_Prompt分析文档\\copilot-prompts-er_20260127_052133.md",
+      "category": "05_Prompt分析文档",
+      "pattern": "*prompt*.md"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\02-知识管理系统\\其他\\project_coordinator_agent_prompt.md",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\05_Prompt分析文档\\project_coordinator_agent_prompt_20260127_052133.md",
+      "category": "05_Prompt分析文档",
+      "pattern": "*prompt*.md"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\02-知识管理系统\\其他\\更新Agent 3 System Prompt配置，添加自动化协作逻辑.md",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\05_Prompt分析文档\\更新Agent 3 System Prompt配置，添加自动化协作逻辑_20260127_052133.md",
+      "category": "05_Prompt分析文档",
+      "pattern": "*prompt*.md"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\02-知识管理系统\\技能追踪\\Agent1_System_Prompt_20260124_005123.md",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\05_Prompt分析文档\\Agent1_System_Prompt_20260124_005123_20260127_052133.md",
+      "category": "05_Prompt分析文档",
+      "pattern": "*prompt*.md"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\02-知识管理系统\\技能追踪\\Agent2_System_Prompt_20260124_005123.md",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\05_Prompt分析文档\\Agent2_System_Prompt_20260124_005123_20260127_052133.md",
+      "category": "05_Prompt分析文档",
+      "pattern": "*prompt*.md"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\02-知识管理系统\\技能追踪\\auto_execution_prompt_20260124_005125.md",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\05_Prompt分析文档\\auto_execution_prompt_20260124_005125_20260127_052133.md",
+      "category": "05_Prompt分析文档",
+      "pattern": "*prompt*.md"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\02-知识管理系统\\技能追踪\\inspiration_to_prompt_converter_20260124_005127.md",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\05_Prompt分析文档\\inspiration_to_prompt_converter_20260124_005127_20260127_052134.md",
+      "category": "05_Prompt分析文档",
+      "pattern": "*prompt*.md"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\02-知识管理系统\\技能追踪\\project_coordinator_agent_prompt.md",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\05_Prompt分析文档\\project_coordinator_agent_prompt_20260127_052134.md",
+      "category": "05_Prompt分析文档",
+      "pattern": "*prompt*.md"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\02-知识管理系统\\科技与创新\\-亚马逊Rufus+Prompt解析：抢占AI对话流量红利指南_20260124_005100.md",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\05_Prompt分析文档\\-亚马逊Rufus+Prompt解析：抢占AI对话流量红利指南_20260124_005100_20260127_052134.md",
+      "category": "05_Prompt分析文档",
+      "pattern": "*prompt*.md"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\02-知识管理系统\\科技与创新\\亚马逊Rufus+Prompt解析：抢占AI对话流量红利指南_20260124_005131.md",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\05_Prompt分析文档\\亚马逊Rufus+Prompt解析：抢占AI对话流量红利指南_20260124_005131_20260127_052134.md",
+      "category": "05_Prompt分析文档",
+      "pattern": "*prompt*.md"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\02-知识管理系统\\色彩\\知识图谱提取Prompt_20260124_005135.md",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\05_Prompt分析文档\\知识图谱提取Prompt_20260124_005135_20260127_052134.md",
+      "category": "05_Prompt分析文档",
+      "pattern": "*prompt*.md"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\02-知识管理系统\\技能追踪\\moc\\project\\copilot-prompts-er.md",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\05_Prompt分析文档\\copilot-prompts-er_20260127_052134.md",
+      "category": "05_Prompt分析文档",
+      "pattern": "*prompt*.md"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\02-数据处理\\07-其他文件\\文档文件\\copilot-prompts-er.md",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\05_Prompt分析文档\\copilot-prompts-er_20260127_052134.md",
+      "category": "05_Prompt分析文档",
+      "pattern": "*prompt*.md"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\02-数据处理\\07-其他文件\\文档文件\\project_coordinator_agent_prompt.md",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\05_Prompt分析文档\\project_coordinator_agent_prompt_20260127_052134.md",
+      "category": "05_Prompt分析文档",
+      "pattern": "*prompt*.md"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\02-知识管理系统\\08-其他文档\\llamaguard_prompt.txt",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\05_Prompt分析文档\\llamaguard_prompt_20260127_052135.txt",
+      "category": "05_Prompt分析文档",
+      "pattern": "*prompt*.txt"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\02-知识管理系统\\08-其他文档\\prompts.txt",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\05_Prompt分析文档\\prompts_20260127_052135.txt",
+      "category": "05_Prompt分析文档",
+      "pattern": "*prompt*.txt"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\02-知识管理系统\\技能追踪\\llamaguard_prompt.txt",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\05_Prompt分析文档\\llamaguard_prompt_20260127_052135.txt",
+      "category": "05_Prompt分析文档",
+      "pattern": "*prompt*.txt"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\02-知识管理系统\\技能追踪\\llamaguard_prompt_1.txt",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\05_Prompt分析文档\\llamaguard_prompt_1_20260127_052135.txt",
+      "category": "05_Prompt分析文档",
+      "pattern": "*prompt*.txt"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\02-知识管理系统\\技能追踪\\prompts.txt",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\05_Prompt分析文档\\prompts_20260127_052135.txt",
+      "category": "05_Prompt分析文档",
+      "pattern": "*prompt*.txt"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\02-知识管理系统\\技能追踪\\prompts_1.txt",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\05_Prompt分析文档\\prompts_1_20260127_052135.txt",
+      "category": "05_Prompt分析文档",
+      "pattern": "*prompt*.txt"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\02-知识管理系统\\色彩\\system_prompt.txt",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\05_Prompt分析文档\\system_prompt_20260127_052135.txt",
+      "category": "05_Prompt分析文档",
+      "pattern": "*prompt*.txt"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\02-知识管理系统\\技能追踪\\copilot_copilot-custom-prompts_Emojify_md.ajson",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\05_Prompt分析文档\\copilot_copilot-custom-prompts_Emojify_md_20260127_052136.ajson",
+      "category": "05_Prompt分析文档",
+      "pattern": "*prompt*.ajson"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\02-知识管理系统\\技能追踪\\copilot_copilot-custom-prompts_Emojify_md_20260122_102308.ajson",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\05_Prompt分析文档\\copilot_copilot-custom-prompts_Emojify_md_20260122_102308_20260127_052136.ajson",
+      "category": "05_Prompt分析文档",
+      "pattern": "*prompt*.ajson"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\02-知识管理系统\\技能追踪\\copilot_copilot-custom-prompts_Fix_grammar_and_spelling_md.ajson",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\05_Prompt分析文档\\copilot_copilot-custom-prompts_Fix_grammar_and_spelling_md_20260127_052136.ajson",
+      "category": "05_Prompt分析文档",
+      "pattern": "*prompt*.ajson"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\02-知识管理系统\\技能追踪\\copilot_copilot-custom-prompts_Fix_grammar_and_spelling_md_20260122_102308.ajson",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\05_Prompt分析文档\\copilot_copilot-custom-prompts_Fix_grammar_and_spelling_md_20260122_102308_20260127_052136.ajson",
+      "category": "05_Prompt分析文档",
+      "pattern": "*prompt*.ajson"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\02-知识管理系统\\技能追踪\\copilot_copilot-custom-prompts_Generate_glossary_md.ajson",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\05_Prompt分析文档\\copilot_copilot-custom-prompts_Generate_glossary_md_20260127_052136.ajson",
+      "category": "05_Prompt分析文档",
+      "pattern": "*prompt*.ajson"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\02-知识管理系统\\技能追踪\\copilot_copilot-custom-prompts_Generate_glossary_md_20260122_102308.ajson",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\05_Prompt分析文档\\copilot_copilot-custom-prompts_Generate_glossary_md_20260122_102308_20260127_052136.ajson",
+      "category": "05_Prompt分析文档",
+      "pattern": "*prompt*.ajson"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\02-知识管理系统\\技能追踪\\copilot_copilot-custom-prompts_Generate_table_of_contents_md.ajson",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\05_Prompt分析文档\\copilot_copilot-custom-prompts_Generate_table_of_contents_md_20260127_052136.ajson",
+      "category": "05_Prompt分析文档",
+      "pattern": "*prompt*.ajson"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\02-知识管理系统\\技能追踪\\copilot_copilot-custom-prompts_Generate_table_of_contents_md_20260122_102308.ajson",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\05_Prompt分析文档\\copilot_copilot-custom-prompts_Generate_table_of_contents_md_20260122_102308_20260127_052136.ajson",
+      "category": "05_Prompt分析文档",
+      "pattern": "*prompt*.ajson"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\02-知识管理系统\\技能追踪\\copilot_copilot-custom-prompts_Make_longer_md.ajson",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\05_Prompt分析文档\\copilot_copilot-custom-prompts_Make_longer_md_20260127_052136.ajson",
+      "category": "05_Prompt分析文档",
+      "pattern": "*prompt*.ajson"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\02-知识管理系统\\技能追踪\\copilot_copilot-custom-prompts_Make_longer_md_20260122_102308.ajson",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\05_Prompt分析文档\\copilot_copilot-custom-prompts_Make_longer_md_20260122_102308_20260127_052136.ajson",
+      "category": "05_Prompt分析文档",
+      "pattern": "*prompt*.ajson"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\02-知识管理系统\\技能追踪\\copilot_copilot-custom-prompts_Make_shorter_md.ajson",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\05_Prompt分析文档\\copilot_copilot-custom-prompts_Make_shorter_md_20260127_052137.ajson",
+      "category": "05_Prompt分析文档",
+      "pattern": "*prompt*.ajson"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\02-知识管理系统\\技能追踪\\copilot_copilot-custom-prompts_Make_shorter_md_20260122_102308.ajson",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\05_Prompt分析文档\\copilot_copilot-custom-prompts_Make_shorter_md_20260122_102308_20260127_052137.ajson",
+      "category": "05_Prompt分析文档",
+      "pattern": "*prompt*.ajson"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\02-知识管理系统\\技能追踪\\copilot_copilot-custom-prompts_Remove_URLs_md.ajson",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\05_Prompt分析文档\\copilot_copilot-custom-prompts_Remove_URLs_md_20260127_052137.ajson",
+      "category": "05_Prompt分析文档",
+      "pattern": "*prompt*.ajson"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\02-知识管理系统\\技能追踪\\copilot_copilot-custom-prompts_Remove_URLs_md_20260122_102308.ajson",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\05_Prompt分析文档\\copilot_copilot-custom-prompts_Remove_URLs_md_20260122_102308_20260127_052137.ajson",
+      "category": "05_Prompt分析文档",
+      "pattern": "*prompt*.ajson"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\02-知识管理系统\\技能追踪\\copilot_copilot-custom-prompts_Rewrite_as_tweet_md.ajson",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\05_Prompt分析文档\\copilot_copilot-custom-prompts_Rewrite_as_tweet_md_20260127_052137.ajson",
+      "category": "05_Prompt分析文档",
+      "pattern": "*prompt*.ajson"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\02-知识管理系统\\技能追踪\\copilot_copilot-custom-prompts_Rewrite_as_tweet_md_20260122_102308.ajson",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\05_Prompt分析文档\\copilot_copilot-custom-prompts_Rewrite_as_tweet_md_20260122_102308_20260127_052137.ajson",
+      "category": "05_Prompt分析文档",
+      "pattern": "*prompt*.ajson"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\02-知识管理系统\\技能追踪\\copilot_copilot-custom-prompts_Rewrite_as_tweet_thread_md.ajson",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\05_Prompt分析文档\\copilot_copilot-custom-prompts_Rewrite_as_tweet_thread_md_20260127_052137.ajson",
+      "category": "05_Prompt分析文档",
+      "pattern": "*prompt*.ajson"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\02-知识管理系统\\技能追踪\\copilot_copilot-custom-prompts_Rewrite_as_tweet_thread_md_20260122_102308.ajson",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\05_Prompt分析文档\\copilot_copilot-custom-prompts_Rewrite_as_tweet_thread_md_20260122_102308_20260127_052137.ajson",
+      "category": "05_Prompt分析文档",
+      "pattern": "*prompt*.ajson"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\02-知识管理系统\\技能追踪\\copilot_copilot-custom-prompts_Simplify_md.ajson",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\05_Prompt分析文档\\copilot_copilot-custom-prompts_Simplify_md_20260127_052137.ajson",
+      "category": "05_Prompt分析文档",
+      "pattern": "*prompt*.ajson"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\02-知识管理系统\\技能追踪\\copilot_copilot-custom-prompts_Simplify_md_20260122_102308.ajson",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\05_Prompt分析文档\\copilot_copilot-custom-prompts_Simplify_md_20260122_102308_20260127_052138.ajson",
+      "category": "05_Prompt分析文档",
+      "pattern": "*prompt*.ajson"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\02-知识管理系统\\技能追踪\\copilot_copilot-custom-prompts_Summarize_md.ajson",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\05_Prompt分析文档\\copilot_copilot-custom-prompts_Summarize_md_20260127_052138.ajson",
+      "category": "05_Prompt分析文档",
+      "pattern": "*prompt*.ajson"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\02-知识管理系统\\技能追踪\\copilot_copilot-custom-prompts_Summarize_md_20260122_102308.ajson",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\05_Prompt分析文档\\copilot_copilot-custom-prompts_Summarize_md_20260122_102308_20260127_052138.ajson",
+      "category": "05_Prompt分析文档",
+      "pattern": "*prompt*.ajson"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\02-知识管理系统\\技能追踪\\copilot_copilot-custom-prompts_Translate_to_Chinese_md.ajson",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\05_Prompt分析文档\\copilot_copilot-custom-prompts_Translate_to_Chinese_md_20260127_052138.ajson",
+      "category": "05_Prompt分析文档",
+      "pattern": "*prompt*.ajson"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\02-知识管理系统\\技能追踪\\copilot_copilot-custom-prompts_Translate_to_Chinese_md_20260122_102308.ajson",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\05_Prompt分析文档\\copilot_copilot-custom-prompts_Translate_to_Chinese_md_20260122_102308_20260127_052138.ajson",
+      "category": "05_Prompt分析文档",
+      "pattern": "*prompt*.ajson"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\02-知识管理系统\\科技与创新\\copilot_copilot-custom-prompts_Explain_like_I_am_5_md.ajson",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\05_Prompt分析文档\\copilot_copilot-custom-prompts_Explain_like_I_am_5_md_20260127_052138.ajson",
+      "category": "05_Prompt分析文档",
+      "pattern": "*prompt*.ajson"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\02-知识管理系统\\科技与创新\\copilot_copilot-custom-prompts_Explain_like_I_am_5_md_20260122_102308.ajson",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\05_Prompt分析文档\\copilot_copilot-custom-prompts_Explain_like_I_am_5_md_20260122_102308_20260127_052138.ajson",
+      "category": "05_Prompt分析文档",
+      "pattern": "*prompt*.ajson"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\02-知识管理系统\\科技与创新\\-亚马逊Rufus+Prompt解析：抢占AI对话流量红利指南.md.summary.json",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\05_Prompt分析文档\\-亚马逊Rufus+Prompt解析：抢占AI对话流量红利指南.md.summary_20260127_052139.json",
+      "category": "05_Prompt分析文档",
+      "pattern": "*prompt*.json"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\02-知识管理系统\\科技与创新\\-亚马逊Rufus+Prompt解析：抢占AI对话流量红利指南.md.summary_20260122_102346.json",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\05_Prompt分析文档\\-亚马逊Rufus+Prompt解析：抢占AI对话流量红利指南.md.summary_20260122_102346_20260127_052139.json",
+      "category": "05_Prompt分析文档",
+      "pattern": "*prompt*.json"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\02-知识管理系统\\科技与创新\\亚马逊Rufus+Prompt解析：抢占AI对话流量红利指南.md.summary.json",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\05_Prompt分析文档\\亚马逊Rufus+Prompt解析：抢占AI对话流量红利指南.md.summary_20260127_052139.json",
+      "category": "05_Prompt分析文档",
+      "pattern": "*prompt*.json"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\02-知识管理系统\\科技与创新\\亚马逊Rufus+Prompt解析：抢占AI对话流量红利指南.md.summary_20260122_102352.json",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\05_Prompt分析文档\\亚马逊Rufus+Prompt解析：抢占AI对话流量红利指南.md.summary_20260122_102352_20260127_052139.json",
+      "category": "05_Prompt分析文档",
+      "pattern": "*prompt*.json"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\02-知识管理系统\\技能追踪\\processes\\data\\Agent1_System_Prompt.md.summary.json",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\05_Prompt分析文档\\Agent1_System_Prompt.md.summary_20260127_052139.json",
+      "category": "05_Prompt分析文档",
+      "pattern": "*prompt*.json"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\02-知识管理系统\\技能追踪\\processes\\data\\Agent1_System_Prompt.md.summary_20260122_102348.json",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\05_Prompt分析文档\\Agent1_System_Prompt.md.summary_20260122_102348_20260127_052139.json",
+      "category": "05_Prompt分析文档",
+      "pattern": "*prompt*.json"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\02-知识管理系统\\技能追踪\\processes\\data\\Agent2_System_Prompt.md.summary.json",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\05_Prompt分析文档\\Agent2_System_Prompt.md.summary_20260127_052139.json",
+      "category": "05_Prompt分析文档",
+      "pattern": "*prompt*.json"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\02-知识管理系统\\技能追踪\\processes\\data\\Agent2_System_Prompt.md.summary_20260122_102348.json",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\05_Prompt分析文档\\Agent2_System_Prompt.md.summary_20260122_102348_20260127_052139.json",
+      "category": "05_Prompt分析文档",
+      "pattern": "*prompt*.json"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\02-知识管理系统\\技能追踪\\processes\\data\\Agent3_System_Prompt.md.summary.json",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\05_Prompt分析文档\\Agent3_System_Prompt.md.summary_20260127_052139.json",
+      "category": "05_Prompt分析文档",
+      "pattern": "*prompt*.json"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\02-知识管理系统\\技能追踪\\processes\\data\\Agent3_System_Prompt.md.summary_20260122_102348.json",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\05_Prompt分析文档\\Agent3_System_Prompt.md.summary_20260122_102348_20260127_052139.json",
+      "category": "05_Prompt分析文档",
+      "pattern": "*prompt*.json"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\02-知识管理系统\\技能追踪\\processes\\data\\auto_execution_prompt.md.summary.json",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\05_Prompt分析文档\\auto_execution_prompt.md.summary_20260127_052139.json",
+      "category": "05_Prompt分析文档",
+      "pattern": "*prompt*.json"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\02-知识管理系统\\技能追踪\\processes\\data\\auto_execution_prompt.md.summary_20260122_102348.json",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\05_Prompt分析文档\\auto_execution_prompt.md.summary_20260122_102348_20260127_052140.json",
+      "category": "05_Prompt分析文档",
+      "pattern": "*prompt*.json"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\02-知识管理系统\\技能追踪\\processes\\data\\inspiration_to_prompt_converter.md.summary.json",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\05_Prompt分析文档\\inspiration_to_prompt_converter.md.summary_20260127_052140.json",
+      "category": "05_Prompt分析文档",
+      "pattern": "*prompt*.json"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\02-知识管理系统\\技能追踪\\processes\\data\\inspiration_to_prompt_converter.md.summary_20260122_102350.json",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\05_Prompt分析文档\\inspiration_to_prompt_converter.md.summary_20260122_102350_20260127_052140.json",
+      "category": "05_Prompt分析文档",
+      "pattern": "*prompt*.json"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\02-知识管理系统\\技能追踪\\processes\\data\\更新Agent 3 System Prompt配置，添加自动化协作逻辑.md.summary.json",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\05_Prompt分析文档\\更新Agent 3 System Prompt配置，添加自动化协作逻辑.md.summary_20260127_052140.json",
+      "category": "05_Prompt分析文档",
+      "pattern": "*prompt*.json"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\02-知识管理系统\\技能追踪\\processes\\data\\更新Agent 3 System Prompt配置，添加自动化协作逻辑.md.summary_20260122_102353.json",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\05_Prompt分析文档\\更新Agent 3 System Prompt配置，添加自动化协作逻辑.md.summary_20260122_102353_20260127_052140.json",
+      "category": "05_Prompt分析文档",
+      "pattern": "*prompt*.json"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\02-数据处理\\06-技术与架构\\Agent1_System_Prompt.md.summary.json",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\05_Prompt分析文档\\Agent1_System_Prompt.md.summary_20260127_052140.json",
+      "category": "05_Prompt分析文档",
+      "pattern": "*prompt*.json"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\02-数据处理\\06-技术与架构\\Agent1_System_Prompt.md.summary_20260122_102348.json",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\05_Prompt分析文档\\Agent1_System_Prompt.md.summary_20260122_102348_20260127_052140.json",
+      "category": "05_Prompt分析文档",
+      "pattern": "*prompt*.json"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\02-数据处理\\06-技术与架构\\Agent2_System_Prompt.md.summary.json",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\05_Prompt分析文档\\Agent2_System_Prompt.md.summary_20260127_052141.json",
+      "category": "05_Prompt分析文档",
+      "pattern": "*prompt*.json"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\02-数据处理\\06-技术与架构\\Agent2_System_Prompt.md.summary_20260122_102348.json",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\05_Prompt分析文档\\Agent2_System_Prompt.md.summary_20260122_102348_20260127_052141.json",
+      "category": "05_Prompt分析文档",
+      "pattern": "*prompt*.json"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\02-数据处理\\06-技术与架构\\Agent3_System_Prompt.md.summary.json",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\05_Prompt分析文档\\Agent3_System_Prompt.md.summary_20260127_052141.json",
+      "category": "05_Prompt分析文档",
+      "pattern": "*prompt*.json"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\02-数据处理\\06-技术与架构\\Agent3_System_Prompt.md.summary_20260122_102348.json",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\05_Prompt分析文档\\Agent3_System_Prompt.md.summary_20260122_102348_20260127_052141.json",
+      "category": "05_Prompt分析文档",
+      "pattern": "*prompt*.json"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\02-数据处理\\06-技术与架构\\更新Agent 3 System Prompt配置，添加自动化协作逻辑.md.summary.json",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\05_Prompt分析文档\\更新Agent 3 System Prompt配置，添加自动化协作逻辑.md.summary_20260127_052141.json",
+      "category": "05_Prompt分析文档",
+      "pattern": "*prompt*.json"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\02-数据处理\\06-技术与架构\\更新Agent 3 System Prompt配置，添加自动化协作逻辑.md.summary_20260122_102353.json",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\05_Prompt分析文档\\更新Agent 3 System Prompt配置，添加自动化协作逻辑.md.summary_20260122_102353_20260127_052141.json",
+      "category": "05_Prompt分析文档",
+      "pattern": "*prompt*.json"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\02-数据处理\\07-其他文件\\数据文件\\-亚马逊Rufus+Prompt解析：抢占AI对话流量红利指南.md.summary.json",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\05_Prompt分析文档\\-亚马逊Rufus+Prompt解析：抢占AI对话流量红利指南.md.summary_20260127_052141.json",
+      "category": "05_Prompt分析文档",
+      "pattern": "*prompt*.json"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\02-数据处理\\07-其他文件\\数据文件\\-亚马逊Rufus+Prompt解析：抢占AI对话流量红利指南.md.summary_20260122_102346.json",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\05_Prompt分析文档\\-亚马逊Rufus+Prompt解析：抢占AI对话流量红利指南.md.summary_20260122_102346_20260127_052141.json",
+      "category": "05_Prompt分析文档",
+      "pattern": "*prompt*.json"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\02-数据处理\\07-其他文件\\数据文件\\auto_execution_prompt.md.summary.json",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\05_Prompt分析文档\\auto_execution_prompt.md.summary_20260127_052141.json",
+      "category": "05_Prompt分析文档",
+      "pattern": "*prompt*.json"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\02-数据处理\\07-其他文件\\数据文件\\auto_execution_prompt.md.summary_20260122_102348.json",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\05_Prompt分析文档\\auto_execution_prompt.md.summary_20260122_102348_20260127_052141.json",
+      "category": "05_Prompt分析文档",
+      "pattern": "*prompt*.json"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\02-数据处理\\07-其他文件\\数据文件\\inspiration_to_prompt_converter.md.summary.json",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\05_Prompt分析文档\\inspiration_to_prompt_converter.md.summary_20260127_052141.json",
+      "category": "05_Prompt分析文档",
+      "pattern": "*prompt*.json"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\02-数据处理\\07-其他文件\\数据文件\\inspiration_to_prompt_converter.md.summary_20260122_102350.json",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\05_Prompt分析文档\\inspiration_to_prompt_converter.md.summary_20260122_102350_20260127_052141.json",
+      "category": "05_Prompt分析文档",
+      "pattern": "*prompt*.json"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\02-数据处理\\07-其他文件\\数据文件\\亚马逊Rufus+Prompt解析：抢占AI对话流量红利指南.md.summary.json",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\05_Prompt分析文档\\亚马逊Rufus+Prompt解析：抢占AI对话流量红利指南.md.summary_20260127_052141.json",
+      "category": "05_Prompt分析文档",
+      "pattern": "*prompt*.json"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\02-数据处理\\07-其他文件\\数据文件\\亚马逊Rufus+Prompt解析：抢占AI对话流量红利指南.md.summary_20260122_102352.json",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\05_Prompt分析文档\\亚马逊Rufus+Prompt解析：抢占AI对话流量红利指南.md.summary_20260122_102352_20260127_052142.json",
+      "category": "05_Prompt分析文档",
+      "pattern": "*prompt*.json"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\02-知识管理系统\\色彩\\test_hello_world_prompt.prompt",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\06_Prompt配置管理\\test_hello_world_prompt_20260127_052142.prompt",
+      "category": "06_Prompt配置管理",
+      "pattern": "*prompt*.prompt"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\02-知识管理系统\\色彩\\test_hello_world_prompt_1.prompt",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\06_Prompt配置管理\\test_hello_world_prompt_1_20260127_052142.prompt",
+      "category": "06_Prompt配置管理",
+      "pattern": "*prompt*.prompt"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\02-知识管理系统\\色彩\\test_hello_world_prompt_2.prompt",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\06_Prompt配置管理\\test_hello_world_prompt_2_20260127_052142.prompt",
+      "category": "06_Prompt配置管理",
+      "pattern": "*prompt*.prompt"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\02-数据处理\\07-其他文件\\其他文件\\test_hello_world_prompt.prompt",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\06_Prompt配置管理\\test_hello_world_prompt_20260127_052142.prompt",
+      "category": "06_Prompt配置管理",
+      "pattern": "*prompt*.prompt"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\02-数据处理\\07-其他文件\\其他文件\\test_hello_world_prompt_1.prompt",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\06_Prompt配置管理\\test_hello_world_prompt_1_20260127_052142.prompt",
+      "category": "06_Prompt配置管理",
+      "pattern": "*prompt*.prompt"
+    },
+    {
+      "source": "f:\\软件开发\\OB批处理\\02-数据处理\\07-其他文件\\其他文件\\test_hello_world_prompt_2.prompt",
+      "target": "f:\\软件开发\\[02_Storage]\\Agent角色管理系统\\06_Prompt配置管理\\test_hello_world_prompt_2_20260127_052142.prompt",
+      "category": "06_Prompt配置管理",
+      "pattern": "*prompt*.prompt"
+    }
+  ],
+  "skipped_files": [],
+  "error_files": [],
+  "timestamp": "2026-01-27T05:21:48.803109"
+}

@@ -1,0 +1,37 @@
+{
+  "file": ".trae\\documents\\plan_20260109_202832.md",
+  "type": "document",
+  "headings": [
+    "实施计划：建立\"中转监听站\"解决数据源入口不统一问题",
+    "1. 创建\"00_Sync_Gateway\"目录结构",
+    "2. 扩展Agent 3监听功能",
+    "3. 实现文件处理流程",
+    "4. 集成Agent 1图谱关联",
+    "5. 添加配置和监控",
+    "6. 测试和优化",
+    "技术要点"
+  ],
+  "key_points": [
+    "在本地存储（PC端）创建`00_Sync_Gateway`文件夹",
+    "内部创建子目录：`wolai_exports`（存放Wolai导出的CSV）、`book_excerpts`（存放书摘）、`processed`（存放处理后的文件）",
+    "修改`agent3_listening.py`，添加对`00_Sync_Gateway`目录的定期扫描",
+    "实现文件变化检测逻辑，使用文件哈希或时间戳来识别新文件",
+    "添加`check_sync_gateway`函数，与现有的`check_completed_tasks`函数并行运行",
+    "当检测到新的CSV文件时：",
+    "唤醒Agent 2（批处理专家）进行数据清洗",
+    "使用现有的`BatchProcessor`类处理CSV文件",
+    "提取关键信息并转换为标准格式",
+    "当检测到新书摘文件时：",
+    "同样唤醒Agent 2进行处理",
+    "提取书摘内容并进行标准化",
+    "处理完成后，指派Agent 1（知识提取专家）进行图谱关联",
+    "将处理后的数据传递给Agent 1，生成知识图谱关联",
+    "更新Obsidian仓库中的相关卡片",
+    "在`wolai_obsidian_config.json`中添加`sync_gateway`配置部分",
+    "配置扫描间隔、文件处理规则等参数",
+    "添加详细的日志记录，便于问题排查",
+    "测试整个工作流，确保文件处理和同步正常",
+    "优化扫描频率和处理效率"
+  ],
+  "extracted_at": "2026-01-14T05:24:09.773986"
+}

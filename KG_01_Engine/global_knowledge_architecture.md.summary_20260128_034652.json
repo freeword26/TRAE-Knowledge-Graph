@@ -1,0 +1,39 @@
+{
+  "file": "docs\\feature_engineering_dictionaries\\vocabularies\\geography_history_climate\\global_knowledge_architecture.md",
+  "type": "document",
+  "headings": [
+    "全球历史地理气候知识体系架构",
+    "📋 项目概述",
+    "🏗️ 核心架构设计",
+    "1. 三维知识空间模型",
+    "2. 数据层次结构",
+    "📊 数据模型设计",
+    "1. 地理实体模型",
+    "实体唯一标识",
+    "名称",
+    "中文名称"
+  ],
+  "key_points": [
+    "亚洲 (Asia)",
+    "欧洲 (Europe) ",
+    "北美洲 (North America)",
+    "南美洲 (South America)",
+    "非洲 (Africa)",
+    "大洋洲 (Oceania)",
+    "南极洲 (Antarctica)",
+    "按发展水平：发达国家、发展中国家、最不发达国家",
+    "按地区：东亚、东南亚、南亚、西亚、欧洲、北美等",
+    "按政治体系：民主国家、专制国家、联邦制等",
+    "前寒武纪 (Precambrian)",
+    "古生代 (Paleozoic)",
+    "中生代 (Mesozoic)",
+    "新生代 (Cenozoic)",
+    "史前时代 (Prehistory)",
+    "古代文明 (Ancient Civilizations)",
+    "中世纪 (Middle Ages)",
+    "近世 (Early Modern Period)",
+    "近代 (Modern Period)",
+    "现代 (Contemporary Period)"
+  ],
+  "extracted_at": "2026-01-14T05:24:17.662027"
+}

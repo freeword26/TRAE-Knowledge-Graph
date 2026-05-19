@@ -1,0 +1,12 @@
+// 永久保留 [KEEP]
+{
+  "file": "venv\\Lib\\site-packages\\dash\\html\\Output.py",
+  "type": "python",
+  "functions": [
+    "__init__"
+  ],
+  "classes": [
+    "Output"
+  ],
+  "extracted_at": "2026-01-14T05:24:37.793697"
+}

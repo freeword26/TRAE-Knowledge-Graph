@@ -1,0 +1,31 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\Other\\例题\\九州過去問\\R05-B-問1.md",
+  "type": "document",
+  "headings": [
+    "問1",
+    "Information theory",
+    "中文翻译",
+    "解答",
+    "DeepSeekV3"
+  ],
+  "key_points": [
+    "tags:",
+    "数学",
+    "例题",
+    "過去問",
+    "\"[[R05ist]]\"",
+    "Cyletix",
+    "## 問1",
+    "\\frac{1}{2}",
+    "\\log a \\right) \\, dy $$",
+    "\\log a \\int_{0}^{1} y \\, dy \\right) $$",
+    "\\int \\frac{y^2}{2} \\cdot \\frac{1}{y} \\, dy $$",
+    "\\frac{1}{2} \\int y \\, dy $$",
+    "\\frac{y^2}{4} $$",
+    "\\frac{1}{4} \\right] - 0 = \\frac{\\log 2}{2} - \\frac{1}{4} $$",
+    "\\frac{1}{4} - \\log a \\cdot \\frac{1}{2} \\right) $$",
+    "\\frac{1}{4} - \\frac{\\log a}{2} \\right) $$",
+    "\\frac{1}{2} $$"
+  ],
+  "extracted_at": "2026-01-14T05:24:28.150169"
+}

@@ -1,0 +1,24 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\概率论\\随机变量函数\\矩生成函数.md",
+  "type": "document",
+  "headings": [
+    "定义",
+    "离散",
+    "连续",
+    "性质"
+  ],
+  "key_points": [
+    "tags:",
+    "数学",
+    "\"[[---随机变量函数---]]\"",
+    "Moment Generating Function",
+    "積率母関数",
+    "せきりつぼかんすう",
+    "MGF",
+    "Cyletix",
+    "顾名思义, 就是可以用来生成原点矩和中心距的函数",
+    "这是个定积分，上下限是x的定义域；",
+    "矩生成函数的计算结果是$t$的函数，与$x$无关"
+  ],
+  "extracted_at": "2026-01-14T05:24:30.942246"
+}

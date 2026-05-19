@@ -1,0 +1,78 @@
+// 永久保留 [KEEP]
+[
+    {
+        "file": "retail_simulator_data.json",
+        "classification": {
+            "domain": "business",
+            "domain_name": "商业领域",
+            "subcategory": "零售销售",
+            "tags": [
+                "毛利率计算",
+                "全球销售",
+                "数学公式",
+                "时区管理",
+                "数学模型",
+                "计算模型",
+                "零售"
+            ],
+            "confidence": 1.0,
+            "timestamp": "2026-01-11T07:41:09.404747"
+        },
+        "sync_result": {
+            "status": "SUCCESS",
+            "nodes_created": 9,
+            "edges_created": 8,
+            "domain": "business"
+        }
+    },
+    {
+        "file": "subsidy_game_data.json",
+        "classification": {
+            "domain": "business",
+            "domain_name": "商业领域",
+            "subcategory": "补贴博弈",
+            "tags": [
+                "补贴博弈",
+                "竞争策略",
+                "博弈论",
+                "市场份额",
+                "计算模型",
+                "价格弹性"
+            ],
+            "confidence": 1.0,
+            "timestamp": "2026-01-11T07:41:09.406785"
+        },
+        "sync_result": {
+            "status": "SUCCESS",
+            "nodes_created": 8,
+            "edges_created": 7,
+            "domain": "business"
+        }
+    },
+    {
+        "file": "math_probes_data.json",
+        "classification": {
+            "domain": "neuro",
+            "domain_name": "神经科学领域",
+            "subcategory": "数学探针",
+            "tags": [
+                "基尔霍夫定律",
+                "贝叶斯定理",
+                "数学探针",
+                "杰森不等式",
+                "数学公式",
+                "计算模型",
+                "认知失调",
+                "分析工具"
+            ],
+            "confidence": 1.0,
+            "timestamp": "2026-01-11T07:41:09.407792"
+        },
+        "sync_result": {
+            "status": "SUCCESS",
+            "nodes_created": 10,
+            "edges_created": 9,
+            "domain": "neuro"
+        }
+    }
+]

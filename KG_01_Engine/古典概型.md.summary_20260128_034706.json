@@ -1,0 +1,13 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\概率论\\概率论基础\\古典概型.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "tags:",
+    "数学",
+    "\"[[---概率论基础---]]\"",
+    "Cyletix",
+    "古典概型是概率论中的一种模型，假设所有基本事件（样本空间中的元素）是等可能发生的。在这种情况下，某事件 A 的概率 $P(A)$ 可以通过公式计算"
+  ],
+  "extracted_at": "2026-01-14T05:24:30.789602"
+}

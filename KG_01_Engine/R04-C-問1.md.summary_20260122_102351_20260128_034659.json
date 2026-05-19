@@ -1,0 +1,28 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\Other\\例题\\九州過去問\\R04-C-問1.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "tags:",
+    "数学",
+    "例题",
+    "過去問",
+    "\"[[R04ist]]\"",
+    "Cyletix",
+    "#Legacy_Draft: 問1 ",
+    "$K = \\{q_0, q_1, \\dots, q_6\\}$, 状態集合",
+    "$\\Sigma = \\{0\\}$,",
+    "$\\delta: K\\times\\Sigma\\to K$は遷移関数",
+    "$q_0$ は初期状態,",
+    "$F = \\{q_2\\}$ は最終状態集合.",
+    "72*\\i}:1.5cm) [circle, draw] {$q_{\\the\\numexpr\\i+2\\relax}$};",
+    "(q0);",
+    "$K = \\{q_0, q_1, \\dots, q_6\\}$，状态集合",
+    "$\\Sigma = \\{0\\}$，输入字母表",
+    "$\\delta: K \\times \\Sigma \\to K$ 为状态转移函数",
+    "$q_0$ 是初始状态",
+    "$F = \\{q_2\\}$ 是终态集合",
+    "72*\\i}:1.5cm) [circle, draw] {$q_{\\the\\numexpr\\i+2\\relax}$};"
+  ],
+  "extracted_at": "2026-01-14T10:57:17.236613"
+}

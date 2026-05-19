@@ -1,0 +1,48 @@
+{
+    "audit_id": "audit_20260113044440",
+    "timestamp": "2026-01-13T04:44:40.762971",
+    "theory_title": "测试理论 - low_quality",
+    "overall_score": 0.71,
+    "status": "APPROVED",
+    "analyses": {
+        "logical_consistency": {
+            "consistency_score": 1.0,
+            "cycles": [],
+            "contradictions": [],
+            "logical_graph_size": 3,
+            "status": "CONSISTENT"
+        },
+        "originality": {
+            "originality_score": 1.0,
+            "similarity_score": 0.0,
+            "status": "ORIGINAL"
+        },
+        "quality": {
+            "quality_score": 0.275,
+            "dimensions": {
+                "logical_completeness": 0.7,
+                "explanatory_power": 0.0,
+                "falsifiability": 0.0,
+                "practical_value": 0.0,
+                "cross_domain_value": 1.0
+            },
+            "status": "LOW_QUALITY"
+        },
+        "conflicts": {
+            "conflicts": [],
+            "conflict_count": 0,
+            "severity": "NONE",
+            "status": "CONFLICT_FREE"
+        }
+    },
+    "recommendations": [
+        "增强解释力，提供更详细的推理过程和依据",
+        "提高可证伪性，明确理论的验证方法和边界条件",
+        "增强实用性，说明理论在实际场景中的应用价值"
+    ],
+    "theory_summary": {
+        "argument_count": 3,
+        "anchor_count": 3,
+        "domain": "business"
+    }
+}

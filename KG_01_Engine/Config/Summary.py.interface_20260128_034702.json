@@ -1,0 +1,11 @@
+{
+  "file": "venv\\Lib\\site-packages\\dash\\html\\Summary.py",
+  "type": "python",
+  "functions": [
+    "__init__"
+  ],
+  "classes": [
+    "Summary"
+  ],
+  "extracted_at": "2026-01-14T05:24:37.861603"
+}

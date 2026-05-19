@@ -1,0 +1,27 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\Other\\例题\\東工過去問\\82-sc-r3 追試験 問題3 問3 (1).md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "tags:",
+    "数学",
+    "例题",
+    "\"[[82-sc-r3]]\"",
+    "Cyletix",
+    "以下内容为CPT-4生成，其中有错误步骤，请尝试找出",
+    "尤度函数是统计模型中用于表示在给定参数下观测到的数据的概率的函数. 对于线性模型 $y = a_1 x_1 + a_2 x_2 + e$, 其中 $e$ 是服从标准正态分布的误差项, 我们可以通过观测数据求尤度函数. ",
+    "(\\beta_1 x_{1i} + \\beta_2 x_{2i}))^2}{2}\\right)",
+    "\\beta_1)^2}{2}\\right) \\times \\frac{1}{\\sqrt{2\\pi}} \\exp\\left(-\\frac{(7 - \\beta_2)^2}{2}\\right) \\times \\frac{1}{\\sqrt{2\\pi}} \\exp\\left(-\\frac{(1 - (\\beta_1 + \\beta_2))^2}{2}\\right)",
+    "\\beta_1)^2 + (7 - \\beta_2)^2 + (1 - (\\beta_1 + \\beta_2))^2\\right]\\right)",
+    "\\frac{1}{2} \\left[(-5 - \\beta_1)^2 + (7 - \\beta_2)^2 + (1 - (\\beta_1 + \\beta_2))^2\\right]",
+    "\\beta_1)^2 + (1 - (\\beta_1 + \\beta_2))^2) \\right] = 0",
+    "\\beta_2)^2 + (1 - (\\beta_1 + \\beta_2))^2) \\right] = 0",
+    "\\beta_1) - (1 - (\\beta_1 + \\beta_2)) = 0",
+    "\\beta_1 + 1 - \\beta_1 - \\beta_2 = 0",
+    "\\beta_2 - 4 = 0",
+    "\\beta_2) - (1 - (\\beta_1 + \\beta_2)) = 0",
+    "\\beta_2 + 1 - \\beta_1 - \\beta_2 = 0",
+    "2\\beta_2 + 8 = 0"
+  ],
+  "extracted_at": "2026-01-14T05:24:28.338237"
+}

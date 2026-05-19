@@ -1,0 +1,28 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\Other\\例题\\高数1真题\\数一2024.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "tags:",
+    "数学",
+    "例题",
+    "真题",
+    "一、选择题:1 10 小题, 每小题 5 分, 共 50 分。下列每题给出的四个选项中, 只有一个选项是最符合题目要求的，请将所选项前的字母填在答题纸指定位置上。",
+    "读题:已知函数 $\\displaystyle \\underbrace{f(x)=\\int_0^x e^{\\cos t} d t, g(x)=\\int_0^{\\sin x} e^{t^2} d t}_{\\text{函数积分和求导后，奇偶性会发生改变}}$, 则 ( )",
+    "$\\displaystyle  e^{\\cos x}$ 是偶函数，$\\displaystyle  e^{\\cos (-x)} = e^{\\cos x}$",
+    "$\\displaystyle  f(x) = \\int_{0}^{x} e^{\\cos t} dt$是奇函数",
+    "$\\displaystyle  e^{t^2}$ 是偶函数",
+    "$\\displaystyle  h(x) = \\int_{0}^{x} e^{t^2} dt$是奇函数",
+    "$g(-x)=h(\\sin (-x))=h(-\\sin x)=-h(\\sin x)=-g(x)$",
+    "$\\displaystyle  h(\\sin x) = \\int_{0}^{\\sin x} e^{t^2} dt$是奇函数",
+    "若 $f(x)$ 是连续函数， $\\displaystyle \\underbrace{F(x) \\text{是} f(x) \\text{的一个原函数}}_{F(x)=\\int_0^x f(t) d t}$，",
+    "则当 $f(x)$ 是奇函数时， $F(x)$ 必是偶函数，",
+    "当 $f(x)$ 是偶函数时，当且仅当 $F(0)=0$ 时， $F(x)$ 是奇函数.",
+    "小结：判定奇偶及周期性",
+    "(1) 用定义，如，证明",
+    "$\\displaystyle  f(x) = \\int_x^{x+\\frac{\\pi}{2}} |\\sin t| dt$ 以 $\\displaystyle  \\pi$ 为周期",
+    "$\\displaystyle  F(x) = \\int_{-a}^a |x-a| f(t) dt$ 与 $\\displaystyle  f(x)$ 的奇偶性一致",
+    "(2) 用结论"
+  ],
+  "extracted_at": "2026-01-14T10:57:19.743643"
+}

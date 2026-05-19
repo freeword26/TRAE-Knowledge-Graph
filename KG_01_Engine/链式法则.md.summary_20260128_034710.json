@@ -1,0 +1,13 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\微积分\\导数\\链式法则.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "tags:",
+    "数学",
+    "\"[[---导数---]]\"",
+    "Cyletix",
+    "$$\\frac{d}{dx}\\left(f[g(x)]\\right) = f'[g(x)]g'(x)$$"
+  ],
+  "extracted_at": "2026-01-14T05:24:29.461209"
+}

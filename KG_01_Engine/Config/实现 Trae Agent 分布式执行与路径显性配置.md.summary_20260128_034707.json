@@ -1,0 +1,37 @@
+// 永久保留 [KEEP]
+{
+  "file": ".trae\\documents\\实现 Trae Agent 分布式执行与路径显性配置.md",
+  "type": "document",
+  "headings": [
+    "实施计划",
+    "1. 更新 .traerules 文件",
+    "2. 调整目录结构",
+    "3. 修改 T39 脚本",
+    "4. 更新其他脚本",
+    "5. 实现状态记录",
+    "6. 测试验证"
+  ],
+  "key_points": [
+    "添加\"角色与领地定义规则\"部分",
+    "明确隔离原则：严禁所有 Agent 直接在根目录产生临时文件",
+    "定义每个 Agent 的职责和权限范围",
+    "添加触发逻辑：当用户说\"处理新文档\"时启动管道模式",
+    "创建 `01_Ingestion/output/` 目录",
+    "创建 `02_Processing/mapping/` 目录",
+    "创建 `03_Storage/Obsidian_Vault/` 目录",
+    "创建 `logs/` 目录用于状态记录",
+    "更新 `t39_agent2_wash.py` 中的输出路径配置",
+    "确保 output_path 指向 `01_Ingestion/output/`",
+    "添加日志记录功能，在 `logs/status.md` 中记录断点",
+    "实现路径显性，避免使用相对路径 `.`",
+    "修改 `data_import.py` 确保输入源来自 `01_Ingestion/output/`",
+    "修改 `t38_hugegraph_bridge.py` 确保输出到正确位置",
+    "更新所有脚本的路径配置，实现路径显性",
+    "创建 `logs/status.md` 文件",
+    "在每个阶段完成后记录断点状态",
+    "实现 Agent 3 监控进度的功能",
+    "确保状态记录格式清晰易读",
+    "运行完整流水线测试"
+  ],
+  "extracted_at": "2026-01-14T05:24:10.727076"
+}

@@ -1,0 +1,1324 @@
+{
+    "timestamp": "2026-01-13T04:43:00.011202",
+    "total_scenarios": 20,
+    "scenario_results": {
+        "high_risk": [
+            {
+                "timestamp": "2026-01-13T04:43:00.012738",
+                "decision_info": {
+                    "scenario_type": "high_risk",
+                    "sample_id": 1
+                },
+                "entropy_analysis": {
+                    "pre_entropy": 0.7,
+                    "post_entropy": 0.35,
+                    "entropy_reduction": 0.35,
+                    "entropy_reduction_efficiency": 0.5,
+                    "decision_quality": "EXCELLENT",
+                    "information_gain": 3,
+                    "system_stability": 0.7427525512860841,
+                    "status": "ENTROPY_REDUCED"
+                },
+                "metabolism_analysis": {
+                    "pre_decision": {
+                        "metabolism_rate": 0.4186046511627906,
+                        "processing_speed": 6.0,
+                        "conversion_efficiency": 0.3,
+                        "energy_consumption": 3.3000000000000003,
+                        "altitude_change_rate": 0.24,
+                        "conflict_resolution_speed": 10.0,
+                        "metabolism_efficiency": 0.5454545454545453,
+                        "total_information": 6,
+                        "complexity": 3.3000000000000003
+                    },
+                    "post_decision": {
+                        "metabolism_rate": 0.7398373983739837,
+                        "processing_speed": 7.0,
+                        "conversion_efficiency": 0.65,
+                        "energy_consumption": 5.15,
+                        "altitude_change_rate": 0.52,
+                        "conflict_resolution_speed": 10.0,
+                        "metabolism_efficiency": 0.8834951456310679,
+                        "total_information": 7,
+                        "complexity": 5.15
+                    },
+                    "change": {
+                        "metabolism_rate_change": 0.32123274721119305,
+                        "efficiency_change": 0.3380406001765226,
+                        "processing_speed_change": 1.0,
+                        "energy_consumption_change": 1.85,
+                        "direction": "IMPROVED",
+                        "magnitude": 0.32123274721119305
+                    }
+                },
+                "overall_evaluation": {
+                    "overall_score": 51.28493098884477,
+                    "grade": "AVERAGE",
+                    "entropy_score": 50.0,
+                    "metabolism_score": 53.21232747211192,
+                    "strengths": [
+                        "熵减效果显著",
+                        "代谢效率提升",
+                        "系统稳定性高",
+                        "决策质量良好"
+                    ],
+                    "weaknesses": []
+                },
+                "recommendations": [
+                    "微调决策策略，提高熵减效果",
+                    "优化信息处理速度，减少能量消耗",
+                    "建立决策反馈机制，持续改进"
+                ]
+            },
+            {
+                "timestamp": "2026-01-13T04:43:00.017124",
+                "decision_info": {
+                    "scenario_type": "high_risk",
+                    "sample_id": 2
+                },
+                "entropy_analysis": {
+                    "pre_entropy": 0.7,
+                    "post_entropy": 0.35,
+                    "entropy_reduction": 0.35,
+                    "entropy_reduction_efficiency": 0.5,
+                    "decision_quality": "EXCELLENT",
+                    "information_gain": 3,
+                    "system_stability": 0.7427525512860841,
+                    "status": "ENTROPY_REDUCED"
+                },
+                "metabolism_analysis": {
+                    "pre_decision": {
+                        "metabolism_rate": 0.4186046511627906,
+                        "processing_speed": 6.0,
+                        "conversion_efficiency": 0.3,
+                        "energy_consumption": 3.3000000000000003,
+                        "altitude_change_rate": 0.24,
+                        "conflict_resolution_speed": 10.0,
+                        "metabolism_efficiency": 0.5454545454545453,
+                        "total_information": 6,
+                        "complexity": 3.3000000000000003
+                    },
+                    "post_decision": {
+                        "metabolism_rate": 0.7398373983739837,
+                        "processing_speed": 7.0,
+                        "conversion_efficiency": 0.65,
+                        "energy_consumption": 5.15,
+                        "altitude_change_rate": 0.52,
+                        "conflict_resolution_speed": 10.0,
+                        "metabolism_efficiency": 0.8834951456310679,
+                        "total_information": 7,
+                        "complexity": 5.15
+                    },
+                    "change": {
+                        "metabolism_rate_change": 0.32123274721119305,
+                        "efficiency_change": 0.3380406001765226,
+                        "processing_speed_change": 1.0,
+                        "energy_consumption_change": 1.85,
+                        "direction": "IMPROVED",
+                        "magnitude": 0.32123274721119305
+                    }
+                },
+                "overall_evaluation": {
+                    "overall_score": 51.28493098884477,
+                    "grade": "AVERAGE",
+                    "entropy_score": 50.0,
+                    "metabolism_score": 53.21232747211192,
+                    "strengths": [
+                        "熵减效果显著",
+                        "代谢效率提升",
+                        "系统稳定性高",
+                        "决策质量良好"
+                    ],
+                    "weaknesses": []
+                },
+                "recommendations": [
+                    "微调决策策略，提高熵减效果",
+                    "优化信息处理速度，减少能量消耗",
+                    "建立决策反馈机制，持续改进"
+                ]
+            },
+            {
+                "timestamp": "2026-01-13T04:43:00.019835",
+                "decision_info": {
+                    "scenario_type": "high_risk",
+                    "sample_id": 3
+                },
+                "entropy_analysis": {
+                    "pre_entropy": 0.7,
+                    "post_entropy": 0.35,
+                    "entropy_reduction": 0.35,
+                    "entropy_reduction_efficiency": 0.5,
+                    "decision_quality": "EXCELLENT",
+                    "information_gain": 3,
+                    "system_stability": 0.7427525512860841,
+                    "status": "ENTROPY_REDUCED"
+                },
+                "metabolism_analysis": {
+                    "pre_decision": {
+                        "metabolism_rate": 0.4186046511627906,
+                        "processing_speed": 6.0,
+                        "conversion_efficiency": 0.3,
+                        "energy_consumption": 3.3000000000000003,
+                        "altitude_change_rate": 0.24,
+                        "conflict_resolution_speed": 10.0,
+                        "metabolism_efficiency": 0.5454545454545453,
+                        "total_information": 6,
+                        "complexity": 3.3000000000000003
+                    },
+                    "post_decision": {
+                        "metabolism_rate": 0.7398373983739837,
+                        "processing_speed": 7.0,
+                        "conversion_efficiency": 0.65,
+                        "energy_consumption": 5.15,
+                        "altitude_change_rate": 0.52,
+                        "conflict_resolution_speed": 10.0,
+                        "metabolism_efficiency": 0.8834951456310679,
+                        "total_information": 7,
+                        "complexity": 5.15
+                    },
+                    "change": {
+                        "metabolism_rate_change": 0.32123274721119305,
+                        "efficiency_change": 0.3380406001765226,
+                        "processing_speed_change": 1.0,
+                        "energy_consumption_change": 1.85,
+                        "direction": "IMPROVED",
+                        "magnitude": 0.32123274721119305
+                    }
+                },
+                "overall_evaluation": {
+                    "overall_score": 51.28493098884477,
+                    "grade": "AVERAGE",
+                    "entropy_score": 50.0,
+                    "metabolism_score": 53.21232747211192,
+                    "strengths": [
+                        "熵减效果显著",
+                        "代谢效率提升",
+                        "系统稳定性高",
+                        "决策质量良好"
+                    ],
+                    "weaknesses": []
+                },
+                "recommendations": [
+                    "微调决策策略，提高熵减效果",
+                    "优化信息处理速度，减少能量消耗",
+                    "建立决策反馈机制，持续改进"
+                ]
+            },
+            {
+                "timestamp": "2026-01-13T04:43:00.022902",
+                "decision_info": {
+                    "scenario_type": "high_risk",
+                    "sample_id": 4
+                },
+                "entropy_analysis": {
+                    "pre_entropy": 0.7,
+                    "post_entropy": 0.35,
+                    "entropy_reduction": 0.35,
+                    "entropy_reduction_efficiency": 0.5,
+                    "decision_quality": "EXCELLENT",
+                    "information_gain": 3,
+                    "system_stability": 0.7427525512860841,
+                    "status": "ENTROPY_REDUCED"
+                },
+                "metabolism_analysis": {
+                    "pre_decision": {
+                        "metabolism_rate": 0.4186046511627906,
+                        "processing_speed": 6.0,
+                        "conversion_efficiency": 0.3,
+                        "energy_consumption": 3.3000000000000003,
+                        "altitude_change_rate": 0.24,
+                        "conflict_resolution_speed": 10.0,
+                        "metabolism_efficiency": 0.5454545454545453,
+                        "total_information": 6,
+                        "complexity": 3.3000000000000003
+                    },
+                    "post_decision": {
+                        "metabolism_rate": 0.7398373983739837,
+                        "processing_speed": 7.0,
+                        "conversion_efficiency": 0.65,
+                        "energy_consumption": 5.15,
+                        "altitude_change_rate": 0.52,
+                        "conflict_resolution_speed": 10.0,
+                        "metabolism_efficiency": 0.8834951456310679,
+                        "total_information": 7,
+                        "complexity": 5.15
+                    },
+                    "change": {
+                        "metabolism_rate_change": 0.32123274721119305,
+                        "efficiency_change": 0.3380406001765226,
+                        "processing_speed_change": 1.0,
+                        "energy_consumption_change": 1.85,
+                        "direction": "IMPROVED",
+                        "magnitude": 0.32123274721119305
+                    }
+                },
+                "overall_evaluation": {
+                    "overall_score": 51.28493098884477,
+                    "grade": "AVERAGE",
+                    "entropy_score": 50.0,
+                    "metabolism_score": 53.21232747211192,
+                    "strengths": [
+                        "熵减效果显著",
+                        "代谢效率提升",
+                        "系统稳定性高",
+                        "决策质量良好"
+                    ],
+                    "weaknesses": []
+                },
+                "recommendations": [
+                    "微调决策策略，提高熵减效果",
+                    "优化信息处理速度，减少能量消耗",
+                    "建立决策反馈机制，持续改进"
+                ]
+            },
+            {
+                "timestamp": "2026-01-13T04:43:00.024425",
+                "decision_info": {
+                    "scenario_type": "high_risk",
+                    "sample_id": 5
+                },
+                "entropy_analysis": {
+                    "pre_entropy": 0.7,
+                    "post_entropy": 0.35,
+                    "entropy_reduction": 0.35,
+                    "entropy_reduction_efficiency": 0.5,
+                    "decision_quality": "EXCELLENT",
+                    "information_gain": 3,
+                    "system_stability": 0.7427525512860841,
+                    "status": "ENTROPY_REDUCED"
+                },
+                "metabolism_analysis": {
+                    "pre_decision": {
+                        "metabolism_rate": 0.4186046511627906,
+                        "processing_speed": 6.0,
+                        "conversion_efficiency": 0.3,
+                        "energy_consumption": 3.3000000000000003,
+                        "altitude_change_rate": 0.24,
+                        "conflict_resolution_speed": 10.0,
+                        "metabolism_efficiency": 0.5454545454545453,
+                        "total_information": 6,
+                        "complexity": 3.3000000000000003
+                    },
+                    "post_decision": {
+                        "metabolism_rate": 0.7398373983739837,
+                        "processing_speed": 7.0,
+                        "conversion_efficiency": 0.65,
+                        "energy_consumption": 5.15,
+                        "altitude_change_rate": 0.52,
+                        "conflict_resolution_speed": 10.0,
+                        "metabolism_efficiency": 0.8834951456310679,
+                        "total_information": 7,
+                        "complexity": 5.15
+                    },
+                    "change": {
+                        "metabolism_rate_change": 0.32123274721119305,
+                        "efficiency_change": 0.3380406001765226,
+                        "processing_speed_change": 1.0,
+                        "energy_consumption_change": 1.85,
+                        "direction": "IMPROVED",
+                        "magnitude": 0.32123274721119305
+                    }
+                },
+                "overall_evaluation": {
+                    "overall_score": 51.28493098884477,
+                    "grade": "AVERAGE",
+                    "entropy_score": 50.0,
+                    "metabolism_score": 53.21232747211192,
+                    "strengths": [
+                        "熵减效果显著",
+                        "代谢效率提升",
+                        "系统稳定性高",
+                        "决策质量良好"
+                    ],
+                    "weaknesses": []
+                },
+                "recommendations": [
+                    "微调决策策略，提高熵减效果",
+                    "优化信息处理速度，减少能量消耗",
+                    "建立决策反馈机制，持续改进"
+                ]
+            }
+        ],
+        "high_value": [
+            {
+                "timestamp": "2026-01-13T04:43:00.027467",
+                "decision_info": {
+                    "scenario_type": "high_value",
+                    "sample_id": 1
+                },
+                "entropy_analysis": {
+                    "pre_entropy": 0.15000000000000002,
+                    "post_entropy": 0.09999999999999998,
+                    "entropy_reduction": 0.050000000000000044,
+                    "entropy_reduction_efficiency": 0.3333333333333336,
+                    "decision_quality": "AVERAGE",
+                    "information_gain": 3,
+                    "system_stability": 0.9177525512860841,
+                    "status": "ENTROPY_REDUCED"
+                },
+                "metabolism_analysis": {
+                    "pre_decision": {
+                        "metabolism_rate": 1.00990099009901,
+                        "processing_speed": 6.0,
+                        "conversion_efficiency": 0.85,
+                        "energy_consumption": 4.05,
+                        "altitude_change_rate": 0.425,
+                        "conflict_resolution_speed": 10.0,
+                        "metabolism_efficiency": 1.2592592592592593,
+                        "total_information": 6,
+                        "complexity": 4.05
+                    },
+                    "post_decision": {
+                        "metabolism_rate": 1.1052631578947367,
+                        "processing_speed": 7.0,
+                        "conversion_efficiency": 0.9,
+                        "energy_consumption": 4.7,
+                        "altitude_change_rate": 0.45,
+                        "conflict_resolution_speed": 10.0,
+                        "metabolism_efficiency": 1.3404255319148934,
+                        "total_information": 7,
+                        "complexity": 4.7
+                    },
+                    "change": {
+                        "metabolism_rate_change": 0.09536216779572682,
+                        "efficiency_change": 0.08116627265563414,
+                        "processing_speed_change": 1.0,
+                        "energy_consumption_change": 0.6500000000000004,
+                        "direction": "IMPROVED",
+                        "magnitude": 0.09536216779572682
+                    }
+                },
+                "overall_evaluation": {
+                    "overall_score": 40.38144867118292,
+                    "grade": "AVERAGE",
+                    "entropy_score": 33.33333333333336,
+                    "metabolism_score": 50.95362167795727,
+                    "strengths": [
+                        "代谢效率提升",
+                        "系统稳定性高"
+                    ],
+                    "weaknesses": []
+                },
+                "recommendations": [
+                    "微调决策策略，提高熵减效果",
+                    "优化信息处理速度，减少能量消耗",
+                    "建立决策反馈机制，持续改进"
+                ]
+            },
+            {
+                "timestamp": "2026-01-13T04:43:00.028997",
+                "decision_info": {
+                    "scenario_type": "high_value",
+                    "sample_id": 2
+                },
+                "entropy_analysis": {
+                    "pre_entropy": 0.15000000000000002,
+                    "post_entropy": 0.09999999999999998,
+                    "entropy_reduction": 0.050000000000000044,
+                    "entropy_reduction_efficiency": 0.3333333333333336,
+                    "decision_quality": "AVERAGE",
+                    "information_gain": 3,
+                    "system_stability": 0.9177525512860841,
+                    "status": "ENTROPY_REDUCED"
+                },
+                "metabolism_analysis": {
+                    "pre_decision": {
+                        "metabolism_rate": 1.00990099009901,
+                        "processing_speed": 6.0,
+                        "conversion_efficiency": 0.85,
+                        "energy_consumption": 4.05,
+                        "altitude_change_rate": 0.425,
+                        "conflict_resolution_speed": 10.0,
+                        "metabolism_efficiency": 1.2592592592592593,
+                        "total_information": 6,
+                        "complexity": 4.05
+                    },
+                    "post_decision": {
+                        "metabolism_rate": 1.1052631578947367,
+                        "processing_speed": 7.0,
+                        "conversion_efficiency": 0.9,
+                        "energy_consumption": 4.7,
+                        "altitude_change_rate": 0.45,
+                        "conflict_resolution_speed": 10.0,
+                        "metabolism_efficiency": 1.3404255319148934,
+                        "total_information": 7,
+                        "complexity": 4.7
+                    },
+                    "change": {
+                        "metabolism_rate_change": 0.09536216779572682,
+                        "efficiency_change": 0.08116627265563414,
+                        "processing_speed_change": 1.0,
+                        "energy_consumption_change": 0.6500000000000004,
+                        "direction": "IMPROVED",
+                        "magnitude": 0.09536216779572682
+                    }
+                },
+                "overall_evaluation": {
+                    "overall_score": 40.38144867118292,
+                    "grade": "AVERAGE",
+                    "entropy_score": 33.33333333333336,
+                    "metabolism_score": 50.95362167795727,
+                    "strengths": [
+                        "代谢效率提升",
+                        "系统稳定性高"
+                    ],
+                    "weaknesses": []
+                },
+                "recommendations": [
+                    "微调决策策略，提高熵减效果",
+                    "优化信息处理速度，减少能量消耗",
+                    "建立决策反馈机制，持续改进"
+                ]
+            },
+            {
+                "timestamp": "2026-01-13T04:43:00.033584",
+                "decision_info": {
+                    "scenario_type": "high_value",
+                    "sample_id": 3
+                },
+                "entropy_analysis": {
+                    "pre_entropy": 0.15000000000000002,
+                    "post_entropy": 0.09999999999999998,
+                    "entropy_reduction": 0.050000000000000044,
+                    "entropy_reduction_efficiency": 0.3333333333333336,
+                    "decision_quality": "AVERAGE",
+                    "information_gain": 3,
+                    "system_stability": 0.9177525512860841,
+                    "status": "ENTROPY_REDUCED"
+                },
+                "metabolism_analysis": {
+                    "pre_decision": {
+                        "metabolism_rate": 1.00990099009901,
+                        "processing_speed": 6.0,
+                        "conversion_efficiency": 0.85,
+                        "energy_consumption": 4.05,
+                        "altitude_change_rate": 0.425,
+                        "conflict_resolution_speed": 10.0,
+                        "metabolism_efficiency": 1.2592592592592593,
+                        "total_information": 6,
+                        "complexity": 4.05
+                    },
+                    "post_decision": {
+                        "metabolism_rate": 1.1052631578947367,
+                        "processing_speed": 7.0,
+                        "conversion_efficiency": 0.9,
+                        "energy_consumption": 4.7,
+                        "altitude_change_rate": 0.45,
+                        "conflict_resolution_speed": 10.0,
+                        "metabolism_efficiency": 1.3404255319148934,
+                        "total_information": 7,
+                        "complexity": 4.7
+                    },
+                    "change": {
+                        "metabolism_rate_change": 0.09536216779572682,
+                        "efficiency_change": 0.08116627265563414,
+                        "processing_speed_change": 1.0,
+                        "energy_consumption_change": 0.6500000000000004,
+                        "direction": "IMPROVED",
+                        "magnitude": 0.09536216779572682
+                    }
+                },
+                "overall_evaluation": {
+                    "overall_score": 40.38144867118292,
+                    "grade": "AVERAGE",
+                    "entropy_score": 33.33333333333336,
+                    "metabolism_score": 50.95362167795727,
+                    "strengths": [
+                        "代谢效率提升",
+                        "系统稳定性高"
+                    ],
+                    "weaknesses": []
+                },
+                "recommendations": [
+                    "微调决策策略，提高熵减效果",
+                    "优化信息处理速度，减少能量消耗",
+                    "建立决策反馈机制，持续改进"
+                ]
+            },
+            {
+                "timestamp": "2026-01-13T04:43:00.036722",
+                "decision_info": {
+                    "scenario_type": "high_value",
+                    "sample_id": 4
+                },
+                "entropy_analysis": {
+                    "pre_entropy": 0.15000000000000002,
+                    "post_entropy": 0.09999999999999998,
+                    "entropy_reduction": 0.050000000000000044,
+                    "entropy_reduction_efficiency": 0.3333333333333336,
+                    "decision_quality": "AVERAGE",
+                    "information_gain": 3,
+                    "system_stability": 0.9177525512860841,
+                    "status": "ENTROPY_REDUCED"
+                },
+                "metabolism_analysis": {
+                    "pre_decision": {
+                        "metabolism_rate": 1.00990099009901,
+                        "processing_speed": 6.0,
+                        "conversion_efficiency": 0.85,
+                        "energy_consumption": 4.05,
+                        "altitude_change_rate": 0.425,
+                        "conflict_resolution_speed": 10.0,
+                        "metabolism_efficiency": 1.2592592592592593,
+                        "total_information": 6,
+                        "complexity": 4.05
+                    },
+                    "post_decision": {
+                        "metabolism_rate": 1.1052631578947367,
+                        "processing_speed": 7.0,
+                        "conversion_efficiency": 0.9,
+                        "energy_consumption": 4.7,
+                        "altitude_change_rate": 0.45,
+                        "conflict_resolution_speed": 10.0,
+                        "metabolism_efficiency": 1.3404255319148934,
+                        "total_information": 7,
+                        "complexity": 4.7
+                    },
+                    "change": {
+                        "metabolism_rate_change": 0.09536216779572682,
+                        "efficiency_change": 0.08116627265563414,
+                        "processing_speed_change": 1.0,
+                        "energy_consumption_change": 0.6500000000000004,
+                        "direction": "IMPROVED",
+                        "magnitude": 0.09536216779572682
+                    }
+                },
+                "overall_evaluation": {
+                    "overall_score": 40.38144867118292,
+                    "grade": "AVERAGE",
+                    "entropy_score": 33.33333333333336,
+                    "metabolism_score": 50.95362167795727,
+                    "strengths": [
+                        "代谢效率提升",
+                        "系统稳定性高"
+                    ],
+                    "weaknesses": []
+                },
+                "recommendations": [
+                    "微调决策策略，提高熵减效果",
+                    "优化信息处理速度，减少能量消耗",
+                    "建立决策反馈机制，持续改进"
+                ]
+            },
+            {
+                "timestamp": "2026-01-13T04:43:00.039772",
+                "decision_info": {
+                    "scenario_type": "high_value",
+                    "sample_id": 5
+                },
+                "entropy_analysis": {
+                    "pre_entropy": 0.15000000000000002,
+                    "post_entropy": 0.09999999999999998,
+                    "entropy_reduction": 0.050000000000000044,
+                    "entropy_reduction_efficiency": 0.3333333333333336,
+                    "decision_quality": "AVERAGE",
+                    "information_gain": 3,
+                    "system_stability": 0.9177525512860841,
+                    "status": "ENTROPY_REDUCED"
+                },
+                "metabolism_analysis": {
+                    "pre_decision": {
+                        "metabolism_rate": 1.00990099009901,
+                        "processing_speed": 6.0,
+                        "conversion_efficiency": 0.85,
+                        "energy_consumption": 4.05,
+                        "altitude_change_rate": 0.425,
+                        "conflict_resolution_speed": 10.0,
+                        "metabolism_efficiency": 1.2592592592592593,
+                        "total_information": 6,
+                        "complexity": 4.05
+                    },
+                    "post_decision": {
+                        "metabolism_rate": 1.1052631578947367,
+                        "processing_speed": 7.0,
+                        "conversion_efficiency": 0.9,
+                        "energy_consumption": 4.7,
+                        "altitude_change_rate": 0.45,
+                        "conflict_resolution_speed": 10.0,
+                        "metabolism_efficiency": 1.3404255319148934,
+                        "total_information": 7,
+                        "complexity": 4.7
+                    },
+                    "change": {
+                        "metabolism_rate_change": 0.09536216779572682,
+                        "efficiency_change": 0.08116627265563414,
+                        "processing_speed_change": 1.0,
+                        "energy_consumption_change": 0.6500000000000004,
+                        "direction": "IMPROVED",
+                        "magnitude": 0.09536216779572682
+                    }
+                },
+                "overall_evaluation": {
+                    "overall_score": 40.38144867118292,
+                    "grade": "AVERAGE",
+                    "entropy_score": 33.33333333333336,
+                    "metabolism_score": 50.95362167795727,
+                    "strengths": [
+                        "代谢效率提升",
+                        "系统稳定性高"
+                    ],
+                    "weaknesses": []
+                },
+                "recommendations": [
+                    "微调决策策略，提高熵减效果",
+                    "优化信息处理速度，减少能量消耗",
+                    "建立决策反馈机制，持续改进"
+                ]
+            }
+        ],
+        "low_value": [
+            {
+                "timestamp": "2026-01-13T04:43:00.041301",
+                "decision_info": {
+                    "scenario_type": "low_value",
+                    "sample_id": 1
+                },
+                "entropy_analysis": {
+                    "pre_entropy": 0.5,
+                    "post_entropy": 0.4,
+                    "entropy_reduction": 0.09999999999999998,
+                    "entropy_reduction_efficiency": 0.19999999999999996,
+                    "decision_quality": "AVERAGE",
+                    "information_gain": 3,
+                    "system_stability": 0.72,
+                    "status": "ENTROPY_REDUCED"
+                },
+                "metabolism_analysis": {
+                    "pre_decision": {
+                        "metabolism_rate": 0.7142857142857143,
+                        "processing_speed": 5.0,
+                        "conversion_efficiency": 0.5,
+                        "energy_consumption": 2.5,
+                        "altitude_change_rate": 0.25,
+                        "conflict_resolution_speed": 10.0,
+                        "metabolism_efficiency": 1.0,
+                        "total_information": 5,
+                        "complexity": 2.5
+                    },
+                    "post_decision": {
+                        "metabolism_rate": 0.7894736842105263,
+                        "processing_speed": 5.0,
+                        "conversion_efficiency": 0.6,
+                        "energy_consumption": 2.8,
+                        "altitude_change_rate": 0.3,
+                        "conflict_resolution_speed": 10.0,
+                        "metabolism_efficiency": 1.0714285714285714,
+                        "total_information": 5,
+                        "complexity": 2.8
+                    },
+                    "change": {
+                        "metabolism_rate_change": 0.07518796992481203,
+                        "efficiency_change": 0.0714285714285714,
+                        "processing_speed_change": 0.0,
+                        "energy_consumption_change": 0.2999999999999998,
+                        "direction": "IMPROVED",
+                        "magnitude": 0.07518796992481203
+                    }
+                },
+                "overall_evaluation": {
+                    "overall_score": 32.30075187969925,
+                    "grade": "POOR",
+                    "entropy_score": 19.999999999999996,
+                    "metabolism_score": 50.75187969924812,
+                    "strengths": [
+                        "代谢效率提升",
+                        "系统稳定性高"
+                    ],
+                    "weaknesses": []
+                },
+                "recommendations": [
+                    "重新评估决策流程，识别熵增的具体原因",
+                    "优化信息处理流程，提高代谢效率",
+                    "增加决策前的信息收集和分析"
+                ]
+            },
+            {
+                "timestamp": "2026-01-13T04:43:00.044373",
+                "decision_info": {
+                    "scenario_type": "low_value",
+                    "sample_id": 2
+                },
+                "entropy_analysis": {
+                    "pre_entropy": 0.5,
+                    "post_entropy": 0.4,
+                    "entropy_reduction": 0.09999999999999998,
+                    "entropy_reduction_efficiency": 0.19999999999999996,
+                    "decision_quality": "AVERAGE",
+                    "information_gain": 3,
+                    "system_stability": 0.72,
+                    "status": "ENTROPY_REDUCED"
+                },
+                "metabolism_analysis": {
+                    "pre_decision": {
+                        "metabolism_rate": 0.7142857142857143,
+                        "processing_speed": 5.0,
+                        "conversion_efficiency": 0.5,
+                        "energy_consumption": 2.5,
+                        "altitude_change_rate": 0.25,
+                        "conflict_resolution_speed": 10.0,
+                        "metabolism_efficiency": 1.0,
+                        "total_information": 5,
+                        "complexity": 2.5
+                    },
+                    "post_decision": {
+                        "metabolism_rate": 0.7894736842105263,
+                        "processing_speed": 5.0,
+                        "conversion_efficiency": 0.6,
+                        "energy_consumption": 2.8,
+                        "altitude_change_rate": 0.3,
+                        "conflict_resolution_speed": 10.0,
+                        "metabolism_efficiency": 1.0714285714285714,
+                        "total_information": 5,
+                        "complexity": 2.8
+                    },
+                    "change": {
+                        "metabolism_rate_change": 0.07518796992481203,
+                        "efficiency_change": 0.0714285714285714,
+                        "processing_speed_change": 0.0,
+                        "energy_consumption_change": 0.2999999999999998,
+                        "direction": "IMPROVED",
+                        "magnitude": 0.07518796992481203
+                    }
+                },
+                "overall_evaluation": {
+                    "overall_score": 32.30075187969925,
+                    "grade": "POOR",
+                    "entropy_score": 19.999999999999996,
+                    "metabolism_score": 50.75187969924812,
+                    "strengths": [
+                        "代谢效率提升",
+                        "系统稳定性高"
+                    ],
+                    "weaknesses": []
+                },
+                "recommendations": [
+                    "重新评估决策流程，识别熵增的具体原因",
+                    "优化信息处理流程，提高代谢效率",
+                    "增加决策前的信息收集和分析"
+                ]
+            },
+            {
+                "timestamp": "2026-01-13T04:43:00.047404",
+                "decision_info": {
+                    "scenario_type": "low_value",
+                    "sample_id": 3
+                },
+                "entropy_analysis": {
+                    "pre_entropy": 0.5,
+                    "post_entropy": 0.4,
+                    "entropy_reduction": 0.09999999999999998,
+                    "entropy_reduction_efficiency": 0.19999999999999996,
+                    "decision_quality": "AVERAGE",
+                    "information_gain": 3,
+                    "system_stability": 0.72,
+                    "status": "ENTROPY_REDUCED"
+                },
+                "metabolism_analysis": {
+                    "pre_decision": {
+                        "metabolism_rate": 0.7142857142857143,
+                        "processing_speed": 5.0,
+                        "conversion_efficiency": 0.5,
+                        "energy_consumption": 2.5,
+                        "altitude_change_rate": 0.25,
+                        "conflict_resolution_speed": 10.0,
+                        "metabolism_efficiency": 1.0,
+                        "total_information": 5,
+                        "complexity": 2.5
+                    },
+                    "post_decision": {
+                        "metabolism_rate": 0.7894736842105263,
+                        "processing_speed": 5.0,
+                        "conversion_efficiency": 0.6,
+                        "energy_consumption": 2.8,
+                        "altitude_change_rate": 0.3,
+                        "conflict_resolution_speed": 10.0,
+                        "metabolism_efficiency": 1.0714285714285714,
+                        "total_information": 5,
+                        "complexity": 2.8
+                    },
+                    "change": {
+                        "metabolism_rate_change": 0.07518796992481203,
+                        "efficiency_change": 0.0714285714285714,
+                        "processing_speed_change": 0.0,
+                        "energy_consumption_change": 0.2999999999999998,
+                        "direction": "IMPROVED",
+                        "magnitude": 0.07518796992481203
+                    }
+                },
+                "overall_evaluation": {
+                    "overall_score": 32.30075187969925,
+                    "grade": "POOR",
+                    "entropy_score": 19.999999999999996,
+                    "metabolism_score": 50.75187969924812,
+                    "strengths": [
+                        "代谢效率提升",
+                        "系统稳定性高"
+                    ],
+                    "weaknesses": []
+                },
+                "recommendations": [
+                    "重新评估决策流程，识别熵增的具体原因",
+                    "优化信息处理流程，提高代谢效率",
+                    "增加决策前的信息收集和分析"
+                ]
+            },
+            {
+                "timestamp": "2026-01-13T04:43:00.050516",
+                "decision_info": {
+                    "scenario_type": "low_value",
+                    "sample_id": 4
+                },
+                "entropy_analysis": {
+                    "pre_entropy": 0.5,
+                    "post_entropy": 0.4,
+                    "entropy_reduction": 0.09999999999999998,
+                    "entropy_reduction_efficiency": 0.19999999999999996,
+                    "decision_quality": "AVERAGE",
+                    "information_gain": 3,
+                    "system_stability": 0.72,
+                    "status": "ENTROPY_REDUCED"
+                },
+                "metabolism_analysis": {
+                    "pre_decision": {
+                        "metabolism_rate": 0.7142857142857143,
+                        "processing_speed": 5.0,
+                        "conversion_efficiency": 0.5,
+                        "energy_consumption": 2.5,
+                        "altitude_change_rate": 0.25,
+                        "conflict_resolution_speed": 10.0,
+                        "metabolism_efficiency": 1.0,
+                        "total_information": 5,
+                        "complexity": 2.5
+                    },
+                    "post_decision": {
+                        "metabolism_rate": 0.7894736842105263,
+                        "processing_speed": 5.0,
+                        "conversion_efficiency": 0.6,
+                        "energy_consumption": 2.8,
+                        "altitude_change_rate": 0.3,
+                        "conflict_resolution_speed": 10.0,
+                        "metabolism_efficiency": 1.0714285714285714,
+                        "total_information": 5,
+                        "complexity": 2.8
+                    },
+                    "change": {
+                        "metabolism_rate_change": 0.07518796992481203,
+                        "efficiency_change": 0.0714285714285714,
+                        "processing_speed_change": 0.0,
+                        "energy_consumption_change": 0.2999999999999998,
+                        "direction": "IMPROVED",
+                        "magnitude": 0.07518796992481203
+                    }
+                },
+                "overall_evaluation": {
+                    "overall_score": 32.30075187969925,
+                    "grade": "POOR",
+                    "entropy_score": 19.999999999999996,
+                    "metabolism_score": 50.75187969924812,
+                    "strengths": [
+                        "代谢效率提升",
+                        "系统稳定性高"
+                    ],
+                    "weaknesses": []
+                },
+                "recommendations": [
+                    "重新评估决策流程，识别熵增的具体原因",
+                    "优化信息处理流程，提高代谢效率",
+                    "增加决策前的信息收集和分析"
+                ]
+            },
+            {
+                "timestamp": "2026-01-13T04:43:00.053558",
+                "decision_info": {
+                    "scenario_type": "low_value",
+                    "sample_id": 5
+                },
+                "entropy_analysis": {
+                    "pre_entropy": 0.5,
+                    "post_entropy": 0.4,
+                    "entropy_reduction": 0.09999999999999998,
+                    "entropy_reduction_efficiency": 0.19999999999999996,
+                    "decision_quality": "AVERAGE",
+                    "information_gain": 3,
+                    "system_stability": 0.72,
+                    "status": "ENTROPY_REDUCED"
+                },
+                "metabolism_analysis": {
+                    "pre_decision": {
+                        "metabolism_rate": 0.7142857142857143,
+                        "processing_speed": 5.0,
+                        "conversion_efficiency": 0.5,
+                        "energy_consumption": 2.5,
+                        "altitude_change_rate": 0.25,
+                        "conflict_resolution_speed": 10.0,
+                        "metabolism_efficiency": 1.0,
+                        "total_information": 5,
+                        "complexity": 2.5
+                    },
+                    "post_decision": {
+                        "metabolism_rate": 0.7894736842105263,
+                        "processing_speed": 5.0,
+                        "conversion_efficiency": 0.6,
+                        "energy_consumption": 2.8,
+                        "altitude_change_rate": 0.3,
+                        "conflict_resolution_speed": 10.0,
+                        "metabolism_efficiency": 1.0714285714285714,
+                        "total_information": 5,
+                        "complexity": 2.8
+                    },
+                    "change": {
+                        "metabolism_rate_change": 0.07518796992481203,
+                        "efficiency_change": 0.0714285714285714,
+                        "processing_speed_change": 0.0,
+                        "energy_consumption_change": 0.2999999999999998,
+                        "direction": "IMPROVED",
+                        "magnitude": 0.07518796992481203
+                    }
+                },
+                "overall_evaluation": {
+                    "overall_score": 32.30075187969925,
+                    "grade": "POOR",
+                    "entropy_score": 19.999999999999996,
+                    "metabolism_score": 50.75187969924812,
+                    "strengths": [
+                        "代谢效率提升",
+                        "系统稳定性高"
+                    ],
+                    "weaknesses": []
+                },
+                "recommendations": [
+                    "重新评估决策流程，识别熵增的具体原因",
+                    "优化信息处理流程，提高代谢效率",
+                    "增加决策前的信息收集和分析"
+                ]
+            }
+        ],
+        "normal": [
+            {
+                "timestamp": "2026-01-13T04:43:00.056602",
+                "decision_info": {
+                    "scenario_type": "normal",
+                    "sample_id": 1
+                },
+                "entropy_analysis": {
+                    "pre_entropy": 0.35,
+                    "post_entropy": 0.25,
+                    "entropy_reduction": 0.09999999999999998,
+                    "entropy_reduction_efficiency": 0.28571428571428564,
+                    "decision_quality": "AVERAGE",
+                    "information_gain": 3,
+                    "system_stability": 0.812752551286084,
+                    "status": "ENTROPY_REDUCED"
+                },
+                "metabolism_analysis": {
+                    "pre_decision": {
+                        "metabolism_rate": 0.8210526315789475,
+                        "processing_speed": 6.0,
+                        "conversion_efficiency": 0.65,
+                        "energy_consumption": 3.75,
+                        "altitude_change_rate": 0.39,
+                        "conflict_resolution_speed": 10.0,
+                        "metabolism_efficiency": 1.04,
+                        "total_information": 6,
+                        "complexity": 3.75
+                    },
+                    "post_decision": {
+                        "metabolism_rate": 0.9292035398230087,
+                        "processing_speed": 7.0,
+                        "conversion_efficiency": 0.75,
+                        "energy_consumption": 4.65,
+                        "altitude_change_rate": 0.44999999999999996,
+                        "conflict_resolution_speed": 10.0,
+                        "metabolism_efficiency": 1.129032258064516,
+                        "total_information": 7,
+                        "complexity": 4.65
+                    },
+                    "change": {
+                        "metabolism_rate_change": 0.10815090824406126,
+                        "efficiency_change": 0.08903225806451598,
+                        "processing_speed_change": 1.0,
+                        "energy_consumption_change": 0.9000000000000004,
+                        "direction": "IMPROVED",
+                        "magnitude": 0.10815090824406126
+                    }
+                },
+                "overall_evaluation": {
+                    "overall_score": 37.57546077583339,
+                    "grade": "POOR",
+                    "entropy_score": 28.571428571428566,
+                    "metabolism_score": 51.08150908244062,
+                    "strengths": [
+                        "代谢效率提升",
+                        "系统稳定性高"
+                    ],
+                    "weaknesses": []
+                },
+                "recommendations": [
+                    "重新评估决策流程，识别熵增的具体原因",
+                    "优化信息处理流程，提高代谢效率",
+                    "增加决策前的信息收集和分析"
+                ]
+            },
+            {
+                "timestamp": "2026-01-13T04:43:00.059655",
+                "decision_info": {
+                    "scenario_type": "normal",
+                    "sample_id": 2
+                },
+                "entropy_analysis": {
+                    "pre_entropy": 0.35,
+                    "post_entropy": 0.25,
+                    "entropy_reduction": 0.09999999999999998,
+                    "entropy_reduction_efficiency": 0.28571428571428564,
+                    "decision_quality": "AVERAGE",
+                    "information_gain": 3,
+                    "system_stability": 0.812752551286084,
+                    "status": "ENTROPY_REDUCED"
+                },
+                "metabolism_analysis": {
+                    "pre_decision": {
+                        "metabolism_rate": 0.8210526315789475,
+                        "processing_speed": 6.0,
+                        "conversion_efficiency": 0.65,
+                        "energy_consumption": 3.75,
+                        "altitude_change_rate": 0.39,
+                        "conflict_resolution_speed": 10.0,
+                        "metabolism_efficiency": 1.04,
+                        "total_information": 6,
+                        "complexity": 3.75
+                    },
+                    "post_decision": {
+                        "metabolism_rate": 0.9292035398230087,
+                        "processing_speed": 7.0,
+                        "conversion_efficiency": 0.75,
+                        "energy_consumption": 4.65,
+                        "altitude_change_rate": 0.44999999999999996,
+                        "conflict_resolution_speed": 10.0,
+                        "metabolism_efficiency": 1.129032258064516,
+                        "total_information": 7,
+                        "complexity": 4.65
+                    },
+                    "change": {
+                        "metabolism_rate_change": 0.10815090824406126,
+                        "efficiency_change": 0.08903225806451598,
+                        "processing_speed_change": 1.0,
+                        "energy_consumption_change": 0.9000000000000004,
+                        "direction": "IMPROVED",
+                        "magnitude": 0.10815090824406126
+                    }
+                },
+                "overall_evaluation": {
+                    "overall_score": 37.57546077583339,
+                    "grade": "POOR",
+                    "entropy_score": 28.571428571428566,
+                    "metabolism_score": 51.08150908244062,
+                    "strengths": [
+                        "代谢效率提升",
+                        "系统稳定性高"
+                    ],
+                    "weaknesses": []
+                },
+                "recommendations": [
+                    "重新评估决策流程，识别熵增的具体原因",
+                    "优化信息处理流程，提高代谢效率",
+                    "增加决策前的信息收集和分析"
+                ]
+            },
+            {
+                "timestamp": "2026-01-13T04:43:00.062719",
+                "decision_info": {
+                    "scenario_type": "normal",
+                    "sample_id": 3
+                },
+                "entropy_analysis": {
+                    "pre_entropy": 0.35,
+                    "post_entropy": 0.25,
+                    "entropy_reduction": 0.09999999999999998,
+                    "entropy_reduction_efficiency": 0.28571428571428564,
+                    "decision_quality": "AVERAGE",
+                    "information_gain": 3,
+                    "system_stability": 0.812752551286084,
+                    "status": "ENTROPY_REDUCED"
+                },
+                "metabolism_analysis": {
+                    "pre_decision": {
+                        "metabolism_rate": 0.8210526315789475,
+                        "processing_speed": 6.0,
+                        "conversion_efficiency": 0.65,
+                        "energy_consumption": 3.75,
+                        "altitude_change_rate": 0.39,
+                        "conflict_resolution_speed": 10.0,
+                        "metabolism_efficiency": 1.04,
+                        "total_information": 6,
+                        "complexity": 3.75
+                    },
+                    "post_decision": {
+                        "metabolism_rate": 0.9292035398230087,
+                        "processing_speed": 7.0,
+                        "conversion_efficiency": 0.75,
+                        "energy_consumption": 4.65,
+                        "altitude_change_rate": 0.44999999999999996,
+                        "conflict_resolution_speed": 10.0,
+                        "metabolism_efficiency": 1.129032258064516,
+                        "total_information": 7,
+                        "complexity": 4.65
+                    },
+                    "change": {
+                        "metabolism_rate_change": 0.10815090824406126,
+                        "efficiency_change": 0.08903225806451598,
+                        "processing_speed_change": 1.0,
+                        "energy_consumption_change": 0.9000000000000004,
+                        "direction": "IMPROVED",
+                        "magnitude": 0.10815090824406126
+                    }
+                },
+                "overall_evaluation": {
+                    "overall_score": 37.57546077583339,
+                    "grade": "POOR",
+                    "entropy_score": 28.571428571428566,
+                    "metabolism_score": 51.08150908244062,
+                    "strengths": [
+                        "代谢效率提升",
+                        "系统稳定性高"
+                    ],
+                    "weaknesses": []
+                },
+                "recommendations": [
+                    "重新评估决策流程，识别熵增的具体原因",
+                    "优化信息处理流程，提高代谢效率",
+                    "增加决策前的信息收集和分析"
+                ]
+            },
+            {
+                "timestamp": "2026-01-13T04:43:00.067329",
+                "decision_info": {
+                    "scenario_type": "normal",
+                    "sample_id": 4
+                },
+                "entropy_analysis": {
+                    "pre_entropy": 0.35,
+                    "post_entropy": 0.25,
+                    "entropy_reduction": 0.09999999999999998,
+                    "entropy_reduction_efficiency": 0.28571428571428564,
+                    "decision_quality": "AVERAGE",
+                    "information_gain": 3,
+                    "system_stability": 0.812752551286084,
+                    "status": "ENTROPY_REDUCED"
+                },
+                "metabolism_analysis": {
+                    "pre_decision": {
+                        "metabolism_rate": 0.8210526315789475,
+                        "processing_speed": 6.0,
+                        "conversion_efficiency": 0.65,
+                        "energy_consumption": 3.75,
+                        "altitude_change_rate": 0.39,
+                        "conflict_resolution_speed": 10.0,
+                        "metabolism_efficiency": 1.04,
+                        "total_information": 6,
+                        "complexity": 3.75
+                    },
+                    "post_decision": {
+                        "metabolism_rate": 0.9292035398230087,
+                        "processing_speed": 7.0,
+                        "conversion_efficiency": 0.75,
+                        "energy_consumption": 4.65,
+                        "altitude_change_rate": 0.44999999999999996,
+                        "conflict_resolution_speed": 10.0,
+                        "metabolism_efficiency": 1.129032258064516,
+                        "total_information": 7,
+                        "complexity": 4.65
+                    },
+                    "change": {
+                        "metabolism_rate_change": 0.10815090824406126,
+                        "efficiency_change": 0.08903225806451598,
+                        "processing_speed_change": 1.0,
+                        "energy_consumption_change": 0.9000000000000004,
+                        "direction": "IMPROVED",
+                        "magnitude": 0.10815090824406126
+                    }
+                },
+                "overall_evaluation": {
+                    "overall_score": 37.57546077583339,
+                    "grade": "POOR",
+                    "entropy_score": 28.571428571428566,
+                    "metabolism_score": 51.08150908244062,
+                    "strengths": [
+                        "代谢效率提升",
+                        "系统稳定性高"
+                    ],
+                    "weaknesses": []
+                },
+                "recommendations": [
+                    "重新评估决策流程，识别熵增的具体原因",
+                    "优化信息处理流程，提高代谢效率",
+                    "增加决策前的信息收集和分析"
+                ]
+            },
+            {
+                "timestamp": "2026-01-13T04:43:00.070383",
+                "decision_info": {
+                    "scenario_type": "normal",
+                    "sample_id": 5
+                },
+                "entropy_analysis": {
+                    "pre_entropy": 0.35,
+                    "post_entropy": 0.25,
+                    "entropy_reduction": 0.09999999999999998,
+                    "entropy_reduction_efficiency": 0.28571428571428564,
+                    "decision_quality": "AVERAGE",
+                    "information_gain": 3,
+                    "system_stability": 0.812752551286084,
+                    "status": "ENTROPY_REDUCED"
+                },
+                "metabolism_analysis": {
+                    "pre_decision": {
+                        "metabolism_rate": 0.8210526315789475,
+                        "processing_speed": 6.0,
+                        "conversion_efficiency": 0.65,
+                        "energy_consumption": 3.75,
+                        "altitude_change_rate": 0.39,
+                        "conflict_resolution_speed": 10.0,
+                        "metabolism_efficiency": 1.04,
+                        "total_information": 6,
+                        "complexity": 3.75
+                    },
+                    "post_decision": {
+                        "metabolism_rate": 0.9292035398230087,
+                        "processing_speed": 7.0,
+                        "conversion_efficiency": 0.75,
+                        "energy_consumption": 4.65,
+                        "altitude_change_rate": 0.44999999999999996,
+                        "conflict_resolution_speed": 10.0,
+                        "metabolism_efficiency": 1.129032258064516,
+                        "total_information": 7,
+                        "complexity": 4.65
+                    },
+                    "change": {
+                        "metabolism_rate_change": 0.10815090824406126,
+                        "efficiency_change": 0.08903225806451598,
+                        "processing_speed_change": 1.0,
+                        "energy_consumption_change": 0.9000000000000004,
+                        "direction": "IMPROVED",
+                        "magnitude": 0.10815090824406126
+                    }
+                },
+                "overall_evaluation": {
+                    "overall_score": 37.57546077583339,
+                    "grade": "POOR",
+                    "entropy_score": 28.571428571428566,
+                    "metabolism_score": 51.08150908244062,
+                    "strengths": [
+                        "代谢效率提升",
+                        "系统稳定性高"
+                    ],
+                    "weaknesses": []
+                },
+                "recommendations": [
+                    "重新评估决策流程，识别熵增的具体原因",
+                    "优化信息处理流程，提高代谢效率",
+                    "增加决策前的信息收集和分析"
+                ]
+            }
+        ]
+    }
+}

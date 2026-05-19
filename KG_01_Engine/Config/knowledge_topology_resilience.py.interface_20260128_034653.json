@@ -1,0 +1,15 @@
+{
+  "file": "core\\analysis\\knowledge_topology_resilience.py",
+  "type": "python",
+  "functions": [
+    "__init__",
+    "build_knowledge_graph",
+    "analyze_topology",
+    "identify_vulnerable_points",
+    "simulate_global_pressure",
+    "calculate_resilience",
+    "design_resilience_strategy"
+  ],
+  "classes": [],
+  "extracted_at": "2026-01-14T05:24:12.644335"
+}

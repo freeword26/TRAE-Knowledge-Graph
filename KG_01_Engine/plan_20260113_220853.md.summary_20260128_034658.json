@@ -1,0 +1,28 @@
+{
+  "file": ".trae\\documents\\plan_20260113_220853.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "`daily_reconstruction.py` - 主协调脚本",
+    "`logic_ingestor.py` - 逻辑吞噬模块",
+    "`fine_iterator.py` - 精细迭代模块",
+    "`hotspot_preloader.py` - 热点预加载模块",
+    "`circuit_breaker.py` - 熔断机制模块",
+    "边界探测，寻找\"不接地气\"的概念并在具体场景下生成伪代码",
+    "递归剪枝，将有名无实的空壳标题转化为 #Legacy_Draft",
+    "逻辑对撞，拒绝润色，列出 3 个逻辑执行盲区",
+    "创建 `horizon_expansion.py` - 实现边界探测功能",
+    "创建 `legacy_cleanup.py` - 实现递归剪枝功能",
+    "创建 `action_over_redaction.py` - 实现逻辑对撞功能",
+    "扫描代码库中的抽象概念和术语",
+    "识别\"不接地气\"的概念（缺乏具体实现的抽象）",
+    "为每个识别出的概念生成具体场景下的伪代码",
+    "保存边界探测结果和伪代码示例",
+    "扫描 Markdown 和文档文件",
+    "识别有名无实的空壳标题（只有标题没有内容的章节）",
+    "将这些标题转化为 #Legacy_Draft 标签",
+    "生成清理报告，记录被处理的内容",
+    "分析代码和文档中的逻辑流程"
+  ],
+  "extracted_at": "2026-01-14T10:57:10.345216"
+}

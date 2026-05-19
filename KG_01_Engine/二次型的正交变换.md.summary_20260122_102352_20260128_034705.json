@@ -1,0 +1,24 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\Other\\例题\\東工過去問\\二次型的正交变换.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "tags:",
+    "数学",
+    "例题",
+    "\"[[---相似变换---]]\"",
+    "\"[[---线性空间---]]\"",
+    "GPT-4",
+    "#Legacy_Draft: 问题",
+    "$P$ 是 $A$ 的特征向量矩阵；",
+    "$D$ 是对角矩阵，由 $A$ 的特征值构成。",
+    "\\lambda I) = 0.",
+    "\\lambda & 1 \\\\",
+    "\\lambda",
+    "\\lambda)^2 - 1 = 0.",
+    "6\\lambda + 8 = 0.",
+    "4I)\\mathbf{v} = 0$：",
+    "2I)\\mathbf{v} = 0$："
+  ],
+  "extracted_at": "2026-01-14T10:57:18.825812"
+}

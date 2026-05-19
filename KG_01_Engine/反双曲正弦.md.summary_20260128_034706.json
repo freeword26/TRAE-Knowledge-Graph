@@ -1,0 +1,13 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\微积分\\积分\\反双曲正弦.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "tags:",
+    "数学",
+    "\"[[双曲正弦]]\"",
+    "\"[[双曲函数]]\"",
+    "$$y=arsh(x)=\\ln(x+\\sqrt{ x^{2}+1 })$$"
+  ],
+  "extracted_at": "2026-01-14T05:24:29.985873"
+}

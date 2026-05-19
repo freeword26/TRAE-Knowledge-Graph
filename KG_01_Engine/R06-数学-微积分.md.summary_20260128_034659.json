@@ -1,0 +1,23 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\Other\\例题\\九州過去問\\R06-数学-微积分.md",
+  "type": "document",
+  "headings": [
+    "解析学・微積分 (Analysis and Calculus)",
+    "DeepSeekV3"
+  ],
+  "key_points": [
+    "tags:",
+    "数学",
+    "例题",
+    "過去問",
+    "\"[[R06ist]]\"",
+    "Cyletix",
+    "## 解析学・微積分 (Analysis and Calculus)",
+    "# DeepSeekV3",
+    "e^{-x}}{2}$ を代入し、  ",
+    "1) dx",
+    "\\frac{1}{4} e^{2x} - \\frac{x^2}{2} \\right) + C \\right)",
+    "\\dfrac{1}{8} \\right) e^x + \\left( C - \\dfrac{x^2}{4} \\right) e^{-x}}"
+  ],
+  "extracted_at": "2026-01-14T05:24:28.295205"
+}

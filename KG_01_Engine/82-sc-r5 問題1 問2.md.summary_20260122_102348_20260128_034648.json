@@ -1,0 +1,28 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\Other\\例题\\東工過去問\\82-sc-r5 問題1 問2.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "tags:",
+    "数学",
+    "例题",
+    "\"[[82-sc-r5#問題2#問1]]\"",
+    "Cyletix",
+    "#Legacy_Draft: 问题 2",
+    "计算$P$的特征值$\\lambda$，通过解特征方程$\\det(P - \\lambda I) = 0$。",
+    "对于每个特征值$\\lambda$，计算对应的特征向量$\\mathbf{v}$，使得$(P - \\lambda I)\\mathbf{v} = 0$。",
+    "将特征向量归一化为单位向量。",
+    "计算特征值：",
+    "\\lambda & \\sqrt{3} \\\\",
+    "\\lambda",
+    "\\lambda)(5 - \\lambda) - (\\sqrt{3})^2 = \\lambda^2 - 12\\lambda + 32",
+    "12\\lambda + 32 = 0$，解得$\\lambda_1 = 8$和$\\lambda_2 = 4$。",
+    "计算特征向量：",
+    "8I) = \\begin{pmatrix}",
+    "8I)\\mathbf{v} = 0$，得特征向量$\\mathbf{v}_1 = \\begin{pmatrix} \\frac{1}{\\sqrt{2}} \\\\ \\frac{1}{\\sqrt{2}} \\end{pmatrix}$，归一化后$\\mathbf{v}_1 = \\begin{pmatrix} \\frac{1}{\\sqrt{2}} \\\\ \\frac{1}{\\sqrt{2}} \\end{pmatrix}$。",
+    "4I) = \\begin{pmatrix}",
+    "4I)\\mathbf{v} = 0$，得特征向量$\\mathbf{v}_2 = \\begin{pmatrix} \\frac{-\\sqrt{3}}{2} \\\\ \\frac{1}{2} \\end{pmatrix}$，归一化后$\\mathbf{v}_2 = \\begin{pmatrix} \\frac{-\\sqrt{3}}{2} \\\\ \\frac{1}{2} \\end{pmatrix}$。",
+    "可以用图形工具绘制椭圆，并在图上标出特征向量$\\mathbf{v}_1$和$\\mathbf{v}_2$。"
+  ],
+  "extracted_at": "2026-01-14T10:57:18.756613"
+}

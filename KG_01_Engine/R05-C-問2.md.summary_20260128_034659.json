@@ -1,0 +1,37 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\Other\\例题\\九州過去問\\R05-C-問2.md",
+  "type": "document",
+  "headings": [
+    "問2",
+    "中文翻译",
+    "解答",
+    "DeepSeekV3",
+    "(1) Grammar for $L_1 = \\{a^i b^j \\mid 0 \\leq i < j\\}$",
+    "(2) Grammar for $L_2$",
+    "(3) Grammar for $L_3 = \\Sigma^* \\setminus \\{a^i b^i \\mid i \\geq 0\\}$",
+    "(4) Grammar for $L_4 = \\Sigma^* \\setminus L(M)$"
+  ],
+  "key_points": [
+    "tags:",
+    "数学",
+    "例题",
+    "過去問",
+    "\"[[R05ist]]\"",
+    "Cyletix",
+    "## 問2",
+    "$L_2 \\cup \\{a^i b^j | 0 \\leq i < j\\} \\cup \\{a^i b^j | i > j \\geq 0\\} = \\Sigma^* \\setminus \\{a^i b^i | i \\geq 0\\}$",
+    "$L_2 \\cap \\{a^i b^j | 0 \\leq i < j\\} = L_2 \\cap \\{a^i b^j | i > j \\geq 0\\} = \\emptyset$",
+    "$L_2 \\cup \\{a^i b^j | 0 \\leq i < j\\} \\cup \\{a^i b^j | i > j \\geq 0\\} = \\Sigma^* \\setminus \\{a^i b^i | i \\geq 0\\}$",
+    "$L_2 \\cap \\{a^i b^j | 0 \\leq i < j\\} = L_2 \\cap \\{a^i b^j | i > j \\geq 0\\} = \\emptyset$",
+    "# DeepSeekV3",
+    "**Non-terminals:** $N_1 = \\{S\\}$",
+    "**Terminals:** $\\Sigma = \\{a, b\\}$",
+    "**Start symbol:** $S$",
+    "**Production rules:**",
+    "**Non-terminals:** $N_2 = \\{S, A\\}$",
+    "**Terminals:** $\\Sigma = \\{a, b\\}$",
+    "**Start symbol:** $S$",
+    "**Production rules:**"
+  ],
+  "extracted_at": "2026-01-14T05:24:28.221989"
+}

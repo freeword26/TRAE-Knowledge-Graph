@@ -1,0 +1,22 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\微积分\\积分\\积分表.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "tags:",
+    "数学",
+    "公式",
+    "\"[[---积分---]]\"",
+    "Cyletix",
+    "#Legacy_Draft: 幂指函数",
+    "\\cot x| + C$$",
+    "\\sin x} dx = -\\ln|1 - \\sin x - \\cos x| + C$$",
+    "x^2}} dx = \\arcsin \\frac{x}{a} + C \\quad (a > 0)$$",
+    "a^2}} \\, dx = \\ln|x + \\sqrt{x^2 - a^2}| + C = \\text{arccosh}\\left(\\frac{x}{a}\\right) + C",
+    "x^2} \\, dx = \\frac{1}{2} \\ln\\left|\\frac{1 + x}{1 - x}\\right| + C = \\text{arctanh}(x) + C \\quad (|x| < 1)",
+    "1} \\, dx = \\frac{1}{2} \\ln\\left|\\frac{x - 1}{x + 1}\\right| + C = \\text{arccoth}(x) + C \\quad (|x| > 1)",
+    "x^2}} \\, dx = -\\ln\\left|x + \\sqrt{x^2 - 1}\\right| + C = \\text{arcsech}(x) + C \\quad (0 < x < 1)",
+    "反圆锥曲线函数与对数函数的统一"
+  ],
+  "extracted_at": "2026-01-14T10:57:23.274388"
+}

@@ -1,0 +1,28 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\Other\\例题\\齐次微分方程例题.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "tags:",
+    "数学",
+    "#Legacy_Draft: 齐次微分方程例题",
+    "v",
+    "v(2 + 3v)}{2 + 3v} = \\frac{1 + 2v - 2v - 3v^2}{2 + 3v} = \\frac{1 - 3v^2}{2 + 3v}",
+    "3v^2}{x}dx",
+    "3v^2} dv = \\int \\frac{1}{x} dx",
+    "3v^2} = \\frac{A}{1 - 3v^2} + B",
+    "3v^2} - 2 \\right) dv = \\ln|x| + C",
+    "3v^2} dv - \\int 2 dv = \\ln|x| + C",
+    "\\frac{1}{3} \\ln|1 - 3v^2| - 2v = \\ln|x| + C",
+    "\\frac{1}{3} \\ln|1 - 3(\\frac{y}{x})^2| - 2 \\frac{y}{x} = \\ln|x| + C",
+    "y}{x + y}$。",
+    "vx}{x + vx}",
+    "v}{1 + v}",
+    "v}{1 + v} - v",
+    "v - v(1 + v)}{1 + v} = \\frac{2 - v - v - v^2}{1 + v} = \\frac{2 - 2v - v^2}{1 + v}",
+    "2v - v^2}{x}dx",
+    "2v - v^2} dv = \\int \\frac{1}{x} dx",
+    "2v - v^2} = \\frac{A}{2 - 2v - v^2} + B"
+  ],
+  "extracted_at": "2026-01-14T10:57:16.830076"
+}

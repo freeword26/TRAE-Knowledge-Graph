@@ -1,0 +1,39 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\Other\\例题\\高数1真题\\数一2023.md",
+  "type": "document",
+  "headings": [
+    "一、选择题: 1 10 小题, 每小题 5 分, 共 50 分. 下列每题给出的四个选项中, 只有一个选项是最符合题目要求的",
+    "(1)",
+    "2025版",
+    "gpt版",
+    "(2)",
+    "(3)",
+    "(4)",
+    "(5)",
+    "(6)",
+    "(7)"
+  ],
+  "key_points": [
+    "tags:",
+    "数学",
+    "例题",
+    "真题",
+    "# 一、选择题: 1 10 小题, 每小题 5 分, 共 50 分. 下列每题给出的四个选项中, 只有一个选项是最符合题目要求的",
+    "#### 2025版",
+    "求斜渐近线的方法:$\\displaystyle  y = kx + b$",
+    "$\\displaystyle  \\lim_{x \\to \\infty} \\left(\\frac{y}{x}\\right) = k$",
+    "$\\displaystyle  \\lim_{x \\to \\infty} (y - kx) = b$",
+    "$\\displaystyle  k = \\lim_{x \\to \\infty} \\frac{y}{x} \\xlongequal[]{\\text{代入}y} \\lim_{x \\to \\infty} \\frac{x \\ln\\left(e + \\frac{1}{x-1}\\right)}{x}$",
+    "$\\displaystyle  \\xlongequal[]{\\text{消去}x}\\lim_{x \\to \\infty} \\ln\\left(e + \\frac{1}{x-1}\\right) \\xrightarrow{\\frac{1}{x-1} \\to 0} \\lim_{x \\to \\infty} \\ln e = 1$",
+    "$\\displaystyle  b \\xlongequal[]{} \\lim_{x \\to \\infty} (y - kx) \\xlongequal[]{\\text{代入}y\\text{和}k}\\lim_{x \\to \\infty} x \\ln\\left(e + \\frac{1}{x-1}\\right) - x$",
+    "$\\displaystyle  \\xlongequal[]{\\text{提取系数}x}\\lim_{x \\to \\infty} x \\left[\\ln\\left(e + \\frac{1}{x-1}\\right) - 1\\right] \\xrightarrow{1 = \\ln e} \\lim_{x \\to \\infty} x \\cdot \\left[\\ln\\frac{e + \\frac{1}{x-1}}{e}\\right]$",
+    "$\\displaystyle  \\xlongequal[]{ln\\text{里面做除法}} \\lim_{x \\to \\infty} x \\cdot \\ln\\left[1 + \\frac{1}{e(x-1)}\\right]$",
+    "$\\displaystyle  \\xrightarrow{\\ln(1+x) \\sim x} \\lim_{x \\to \\infty} x \\cdot \\frac{1}{e(x-1)} = \\frac{1}{e}$",
+    "结合斜率 $k$ 和截距 $b$，得$y = kx + b= x + \\frac{1}{e}$",
+    "确定斜率 $k$",
+    "$\\displaystyle k = \\lim_{x \\rightarrow \\infty} \\frac{y}{x} ==\\lim _{x \\rightarrow \\infty} \\frac{x \\ln \\left(e+\\frac{1}{x-1}\\right)}{x}= \\lim_{x \\rightarrow \\infty} \\ln\\left(e + \\frac{1}{x-1}\\right) = \\ln e = 1$",
+    "确定截距 $b$",
+    "截距 $b$ 的定义"
+  ],
+  "extracted_at": "2026-01-14T05:24:28.465997"
+}

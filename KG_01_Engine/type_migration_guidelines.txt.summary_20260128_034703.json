@@ -1,0 +1,16 @@
+{
+  "file": "venv\\Lib\\site-packages\\sqlalchemy\\dialects\\type_migration_guidelines.txt",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "1. the TypeEngine classes are used for:",
+    "in this case, ",
+    "no ---> UPPERCASE type in types.py ?",
+    "yes --- behavior or arguments ?",
+    "no ------- name in types.py ?",
+    "reflect to the types.py",
+    "if visit_TIMESTAMP is called, the DDL should render as TIMESTAMP in",
+    "it should always"
+  ],
+  "extracted_at": "2026-01-14T05:25:24.158809"
+}

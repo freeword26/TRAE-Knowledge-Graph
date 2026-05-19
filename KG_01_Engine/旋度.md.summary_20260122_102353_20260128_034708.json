@@ -1,0 +1,22 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\微积分\\曲线曲面积分\\旋度.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "tags:",
+    "数学",
+    "\"[[---曲线曲面积分---]]\"",
+    "Vorticity",
+    "curl",
+    "Cyletix",
+    "GPT-5",
+    "#Legacy_Draft: 定义",
+    "$\\text{curl}\\, \\mathbf{v}$是旋度。",
+    "$\\nabla$是向量微分算子",
+    "#Legacy_Draft: 二维",
+    "\\frac{\\partial P}{\\partial y}$$",
+    "\\frac{\\partial P}{\\partial y}\\right)",
+    "\\frac{\\partial F_y}{\\partial z}, \\frac{\\partial F_x}{\\partial z} - \\frac{\\partial F_z}{\\partial x}, \\frac{\\partial F_y}{\\partial x} - \\frac{\\partial F_x}{\\partial y} \\right)$$"
+  ],
+  "extracted_at": "2026-01-14T10:57:23.161293"
+}

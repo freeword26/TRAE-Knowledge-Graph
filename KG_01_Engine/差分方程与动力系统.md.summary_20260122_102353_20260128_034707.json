@@ -1,0 +1,15 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\Other\\差分方程\\差分方程与动力系统.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "tags:",
+    "数学",
+    "\"[[--差分方程--]]\"",
+    "#Legacy_Draft: **5. 差分方程与动力系统**  ",
+    "**不动点**：满足 $a_{n+1} = a_n$ 的点。  ",
+    "**周期点**：经过若干次迭代回到自身的点。  ",
+    "**分岔**：系统参数变化导致解的稳定性或周期性改变。"
+  ],
+  "extracted_at": "2026-01-14T10:57:21.358140"
+}

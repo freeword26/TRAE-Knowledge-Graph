@@ -1,0 +1,22 @@
+// 永久保留 [KEEP]
+{
+  "file": "venv\\Lib\\site-packages\\plotly\\matplotlylib\\mplexporter\\exporter.py",
+  "type": "python",
+  "functions": [
+    "__init__",
+    "run",
+    "process_transform",
+    "crawl_fig",
+    "crawl_ax",
+    "crawl_legend",
+    "draw_line",
+    "draw_text",
+    "draw_patch",
+    "draw_collection",
+    "draw_image"
+  ],
+  "classes": [
+    "Exporter"
+  ],
+  "extracted_at": "2026-01-14T05:25:16.796384"
+}

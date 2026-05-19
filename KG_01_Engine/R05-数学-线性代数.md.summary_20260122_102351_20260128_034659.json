@@ -1,0 +1,24 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\Other\\例题\\九州過去問\\R05-数学-线性代数.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "tags:",
+    "数学",
+    "例题",
+    "過去問",
+    "\"[[R05ist]]\"",
+    "Cyletix",
+    "#Legacy_Draft: 線形代数 (Linear algebra)",
+    "A$ と定義する。以下の各問いに答えよ。",
+    "A$ を求めよ。",
+    "A$。请回答以下问题。",
+    "A$。",
+    "A$ 为：",
+    "\\lambda I) = 0$：",
+    "\\lambda & -1 & -1 & 0 \\\\",
+    "\\lambda & -1 & 0 \\\\",
+    "\\lambda & 0 \\\\"
+  ],
+  "extracted_at": "2026-01-14T10:57:17.527105"
+}

@@ -1,0 +1,38 @@
+{
+  "file": ".trae\\documents\\plan_20260109_205424.md",
+  "type": "document",
+  "headings": [
+    "实施计划：24小时协作的最终闭环",
+    "1. 更新Agent 3系统提示",
+    "2. 增强01_Inbox监控",
+    "3. 实现智能去重功能",
+    "4. 优化24小时格式化输出",
+    "5. 集成任务激活机制",
+    "6. 添加状态管理",
+    "技术要点",
+    "预期效果"
+  ],
+  "key_points": [
+    "修改`Agent3_System_Prompt.md`，在元指令中追加用户要求的逻辑：",
+    "全平台捕获：检测01_Inbox中的简悦MD和Wolai CSV文件",
+    "智能去重：处理Gemini和Super Magic的重复灵感",
+    "格式化输出：确保24小时内转化为[论点/论证]模板的Obsidian卡片",
+    "在`agent3_listening.py`中添加`check_inbox`函数：",
+    "监控`obsidian_vault/01_Inbox`目录",
+    "检测来自简悦的MD文件和来自Wolai的CSV文件",
+    "当检测到新文件时，立即激活任务01-15",
+    "修改`ai_assistant_processor.py`，添加`detect_duplicate_inspiration`函数：",
+    "检测Gemini和Super Magic产生的重复灵感",
+    "调用Agent 1进行去重合并",
+    "保留最优论证，生成唯一的知识卡片",
+    "修改`sync_gateway_processor.py`，添加时间戳和处理状态跟踪：",
+    "为每个新采集的网页和灵感添加时间戳",
+    "确保24小时内转化为符合[论点/论证]模板的Obsidian卡片",
+    "添加处理超时提醒机制",
+    "在`agent3_listening.py`中添加`activate_tasks`函数：",
+    "当检测到符合条件的文件时，激活任务01-15",
+    "记录任务激活时间和原因",
+    "确保任务执行的可追踪性"
+  ],
+  "extracted_at": "2026-01-14T05:24:09.779438"
+}

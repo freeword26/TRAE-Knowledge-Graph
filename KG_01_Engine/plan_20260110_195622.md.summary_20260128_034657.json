@@ -1,0 +1,39 @@
+{
+  "file": ".trae\\documents\\plan_20260110_195622.md",
+  "type": "document",
+  "headings": [
+    "Trae 分布式 Agent 架构实现计划",
+    "1. 项目结构重构",
+    "1.1 创建新的 Agent 专用目录结构",
+    "2. 三种具体操作手段实现",
+    "2.1 规则声明",
+    "2.2 流水线脚本",
+    "2.3 标签化存储",
+    "3. 现有代码迁移与集成",
+    "3.1 Agent 1 (洗涤员)",
+    "3.2 Agent 2 (建模师)"
+  ],
+  "key_points": [
+    "**01_Ingestion_Agent/**",
+    "`raw/` - 原始文档存放",
+    "`processed/` - 处理后的内容",
+    "`scripts/` - 专用洗涤脚本",
+    "`.traecontext` - Agent 1 上下文配置",
+    "**02_Processing_Agent/**",
+    "`mapping_configs/` - 映射逻辑",
+    "`graph_stats/` - 图谱统计数据",
+    "`scripts/` - 图谱处理脚本",
+    "`.traecontext` - Agent 2 上下文配置",
+    "**03_Storage_Agent/**",
+    "`templates/` - 导出模板",
+    "`obsidian_sync/` - Obsidian 同步脚本",
+    "`storage/` - 存储目录",
+    "`.traecontext` - Agent 3 上下文配置",
+    "**shared_resources/**",
+    "`lexicons/` - 词库",
+    "`schemas/` - Schema 定义",
+    "`config/` - 配置文件",
+    "**创建 .cursorrules 文件**：在项目根目录"
+  ],
+  "extracted_at": "2026-01-14T05:24:09.881905"
+}

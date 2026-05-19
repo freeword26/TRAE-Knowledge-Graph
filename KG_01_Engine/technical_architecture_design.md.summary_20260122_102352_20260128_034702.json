@@ -1,0 +1,35 @@
+{
+  "file": "expert_learning_system\\threat_intel_miner\\technical_architecture_design.md",
+  "type": "document",
+  "headings": [
+    "避免/dev/shm空间不足",
+    "无头模式下不需要GPU",
+    "设置合理的窗口大小",
+    "隐藏自动化特征",
+    "单进程模式，减少内存使用",
+    "只显示严重错误"
+  ],
+  "key_points": [
+    "技术架构设计",
+    "`python:3.11-slim` - 轻量级Python环境，适合低内存设备",
+    "Python 3.11",
+    "Selenium 4.x",
+    "Chrome Headless",
+    "ChromeDriver",
+    "Python NLP库 (spaCy或nltk)",
+    "Monero Python库 (monero-python)",
+    "DoH客户端 (dnscrypt-proxy)",
+    "https://dl-ssl.google.com/linux/linux_signing_key.pub | apt-key add - \\",
+    "-C /opt \\",
+    "|",
+    "`dperson/torproxy` - 轻量级Tor代理容器",
+    "`alpine:latest` - 轻量级Linux环境",
+    "`prom/prometheus:latest` - 轻量级监控工具",
+    "./data:/data",
+    "./logs:/logs",
+    "PROXY=socks5://tor-proxy:9050",
+    "OUTDIR=/DATA/output",
+    "CHROME_ARGS=--headless --no-sandbox --disable-dev-shm-usage --disable-gpu --window-size=1920,1080"
+  ],
+  "extracted_at": "2026-01-14T10:57:15.580837"
+}

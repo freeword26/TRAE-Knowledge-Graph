@@ -1,0 +1,28 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\Other\\例题\\九州過去問\\R06-数学-线性代数.md",
+  "type": "document",
+  "headings": [
+    "線形代数 (Linear Algebra)",
+    "DeepSeekV3"
+  ],
+  "key_points": [
+    "tags:",
+    "数学",
+    "例题",
+    "過去問",
+    "\"[[R06ist]]\"",
+    "Cyletix",
+    "## 線形代数 (Linear Algebra)",
+    "ベクトル空間 $V$ の部分空間 $W \\subseteq V$ である条件は次の通りである：",
+    "$C1: 0 \\in W$",
+    "$C2: u, v \\in W \\implies u + v \\in W$",
+    "$C3: u \\in W, c \\in \\mathbb{R} \\implies cu \\in W$",
+    "# DeepSeekV3",
+    "2 = 2$。",
+    "3x_4",
+    "C1: $0 \\in \\text{Ker}(f)$，因为 $A0 = 0$。",
+    "C2: 若 $u, v \\in \\text{Ker}(f)$，则 $A(u + v) = Au + Av = 0 + 0 = 0$，故 $u + v \\in \\text{Ker}(f)$。",
+    "C3: 若 $u \\in \\text{Ker}(f)$，则 $A(cu) = c(Au) = c0 = 0$，故 $cu \\in \\text{Ker}(f)$。"
+  ],
+  "extracted_at": "2026-01-14T05:24:28.299076"
+}

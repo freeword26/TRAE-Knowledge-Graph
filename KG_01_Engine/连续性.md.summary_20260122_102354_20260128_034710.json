@@ -1,0 +1,20 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\微积分\\极限\\连续性.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "tags:",
+    "数学",
+    "\"[[---极限与连续---]]\"",
+    "Continuity",
+    "一致连续",
+    "连续",
+    "Cyletix",
+    "Gemini",
+    "#Legacy_Draft: 连续性",
+    "f(x_0)] = 0",
+    "x_0| < \\delta$ 时，恒有 $|f(x) - f(x_0)| < \\epsilon$。",
+    "x_2| < \\delta$，就有 $|f(x_1) - f(x_2)| < \\epsilon$。"
+  ],
+  "extracted_at": "2026-01-14T10:57:23.227662"
+}

@@ -1,0 +1,39 @@
+{
+  "file": "docs\\feature_engineering_dictionaries\\vocabularies\\color_terms\\cloud_storage_guide.md",
+  "type": "document",
+  "headings": [
+    "色彩词汇云盘知识库使用指南",
+    "📁 文件组织结构",
+    "云盘推荐结构",
+    "🌐 在线协作版本",
+    "推荐平台特点对比",
+    "在线平台集成步骤",
+    "Notion集成方案",
+    "语雀集成方案",
+    "💻 本地优先方案",
+    "Obsidian配置建议"
+  ],
+  "key_points": [
+    "字段：色彩名称、中文名称、分类、定义、相关术语、HEX值",
+    "视图：表格视图、看板视图、图谱视图",
+    "筛选：按分类、关系类型筛选",
+    "目录分类：基础色彩、标准色卡、传统色彩、色彩应用",
+    "模板复用：色彩卡片模板、关系分析模板",
+    "团队协作：评论、建议、版本管理",
+    "graph-view: 图谱视图",
+    "backlinks: 双向链接",
+    "tag-pane: 标签面板",
+    "dataview: 数据视图查询",
+    "obsidian-mermaid: Mermaid图表",
+    "colorful-tag: 彩色标签",
+    "advanced-tables: 高级表格",
+    "make-md: Markdown增强",
+    "\".obsidian/workspace\"",
+    "\".obsidian/cache\"",
+    "\".DS_Store\"",
+    "\"*.tmp\"",
+    "离线阅读支持",
+    "快速搜索功能"
+  ],
+  "extracted_at": "2026-01-14T05:24:17.163051"
+}

@@ -1,0 +1,24 @@
+{
+  "file": "obsidian_templates\\knowledge_network\\book_note.md",
+  "type": "document",
+  "headings": [
+    "总结与评价"
+  ],
+  "key_points": [
+    "标签: 读书笔记",
+    "#Legacy_Draft: {{book_title}} - {{title}}",
+    "**书名**: {{book_title}}",
+    "**作者**: {{book_author}}",
+    "**阅读日期**: {{date:YYYY-MM-DD}}",
+    "**阅读进度**: {{progress:0-100}}%",
+    "在此记录本次阅读的目标 -->",
+    "在此记录书中的重要观点 -->",
+    "在此记录书中的关键概念 -->",
+    "在此记录个人的思考和感悟 -->",
+    "在此记录如何将书中的知识应用到实践中 -->",
+    "在此总结整本书的要点和评价 -->",
+    "目录 -->",
+    "自动生成的标签 -->"
+  ],
+  "extracted_at": "2026-01-14T10:57:24.265117"
+}

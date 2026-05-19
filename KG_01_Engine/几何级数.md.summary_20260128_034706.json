@@ -1,0 +1,39 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\微积分\\级数\\几何级数.md",
+  "type": "document",
+  "headings": [
+    "定义",
+    "性质",
+    "收敛公式",
+    "与等比数列的关系",
+    "与泰勒公式的关系",
+    "推论",
+    "推导",
+    "级数展开",
+    "示例",
+    "示例 1：计算几何级数的和"
+  ],
+  "key_points": [
+    "tags:",
+    "数学",
+    "\"[[---级数---]]\"",
+    "Cyletix",
+    "DeepSeekV3",
+    "GPT-4o",
+    "Wikipedia",
+    "## 定义",
+    "$a$ 是首项，",
+    "$r$ 是公比（common ratio）",
+    "r}$。",
+    "r}.",
+    "r^n}{1 - r} \\quad (r \\neq 1)",
+    "r}",
+    "x}$ 在 $x = 0$ 处的泰勒展开为：",
+    "x} = 1 + x + x^2 + x^3 + \\cdots \\quad (|x| < 1)",
+    "x}$ 下的特例。",
+    "r^n}{1 - r} \\quad (r \\neq 1)",
+    "r}",
+    "rS = a \\implies S(1 - r) = a."
+  ],
+  "extracted_at": "2026-01-14T05:24:30.060112"
+}

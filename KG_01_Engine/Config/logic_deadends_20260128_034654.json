@@ -1,0 +1,962 @@
+[
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\api_testing_plan.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\asset_scanner.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\asset_scanner.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\auto_classify_obsidian.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\auto_classify_obsidian.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\auto_classify_obsidian.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\chaos_detector.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\check_db_indexes.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\create_historical_database_fixed.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\create_research_tasks.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\intelligent_archive.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\intelligent_archive.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\knowledge_graph_builder.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\knowledge_graph_builder.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "infinite_loop",
+    "file": "f:\\软件开发\\launcher.py",
+    "description": "潜在的无限循环",
+    "severity": "medium"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\launcher.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\launcher.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\main.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\main_dispatcher.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\nightly_sort.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\obsidian_integration.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\obsidian_integration.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\open_notebook_integration.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\open_notebook_integration.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\pilot_tester.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\replace_solo_to_trae.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\safe_cleanup.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\safe_cleanup.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\safe_cleanup.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\simple_language_sorter.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\simple_language_sorter.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\sku_decision_engine.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\sqlite_query_examples.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\t35_knowledge_graph_visualizer.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\t35_knowledge_graph_visualizer.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\test_cross_domain_template.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\test_inspiration_to_prompt.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\test_social_research_workflow.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "infinite_loop",
+    "file": "f:\\软件开发\\trae_pipeline.py",
+    "description": "潜在的无限循环",
+    "severity": "medium"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\trae_pipeline.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\value_evaluator.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\verify_solo_replacement.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\web_scraper.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\web_scraper.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "infinite_loop",
+    "file": "f:\\软件开发\\workflow_automation.py",
+    "description": "潜在的无限循环",
+    "severity": "medium"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\workflow_automation.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "infinite_loop",
+    "file": "f:\\软件开发\\.trae\\agent3_listening.py",
+    "description": "潜在的无限循环",
+    "severity": "medium"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\.trae\\agent3_listening.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\.trae\\agent3_listening.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\.trae\\ai_assistant_processor.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\.trae\\ai_assistant_processor.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\.trae\\book_page_processing_test.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\.trae\\data_visualization.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\.trae\\data_visualization.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\.trae\\deepseek_summary_processor.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\.trae\\deepseek_summary_processor.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\.trae\\efficiency_audit.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\.trae\\knowledge_extractor.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\.trae\\knowledge_extractor.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\.trae\\local_storage_sync.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\.trae\\nlp_sync_report.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\.trae\\obsidian_code_cleaner.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\.trae\\obsidian_code_cleaner.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\.trae\\obsidian_formatter.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\.trae\\obsidian_formatter.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\.trae\\obsidian_formatter.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\.trae\\obsidian_syncer.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\.trae\\obsidian_syncer.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\.trae\\patrol_report_generator.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\.trae\\simpread_processor.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\.trae\\simpread_processor.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\.trae\\sync_gateway_processor.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\.trae\\sync_gateway_processor.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\.trae\\sync_status_manager.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\.trae\\system_integration_test.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\.trae\\t33_visualization.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\.trae\\wolai_header_processor.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\.trae\\wolai_header_processor.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "infinite_loop",
+    "file": "f:\\软件开发\\.trae\\wolai_obsidian_sync.py",
+    "description": "潜在的无限循环",
+    "severity": "medium"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\.trae\\wolai_obsidian_sync.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\.trae\\wolai_obsidian_sync.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "infinite_loop",
+    "file": "f:\\软件开发\\.trae\\wolai_polling_script.py",
+    "description": "潜在的无限循环",
+    "severity": "medium"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\.trae\\wolai_polling_script.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\.venv\\Lib\\site-packages\\decorator.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\.venv\\Lib\\site-packages\\decorator.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "empty_exception_handler",
+    "file": "f:\\软件开发\\.venv\\Lib\\site-packages\\decorator.py",
+    "description": "空异常处理",
+    "severity": "medium"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\.venv\\Lib\\site-packages\\isympy.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\.venv\\Lib\\site-packages\\jsonpatch.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\.venv\\Lib\\site-packages\\jsonpatch.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\.venv\\Lib\\site-packages\\jsonpointer.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\.venv\\Lib\\site-packages\\jsonpointer.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "infinite_loop",
+    "file": "f:\\软件开发\\.venv\\Lib\\site-packages\\nest_asyncio.py",
+    "description": "潜在的无限循环",
+    "severity": "medium"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\.venv\\Lib\\site-packages\\nest_asyncio.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\.venv\\Lib\\site-packages\\nest_asyncio.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\.venv\\Lib\\site-packages\\pytimeparse2.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\.venv\\Lib\\site-packages\\pytimeparse2.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\.venv\\Lib\\site-packages\\readline.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "infinite_loop",
+    "file": "f:\\软件开发\\.venv\\Lib\\site-packages\\retrying.py",
+    "description": "潜在的无限循环",
+    "severity": "medium"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\.venv\\Lib\\site-packages\\retrying.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\.venv\\Lib\\site-packages\\sgmllib.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\.venv\\Lib\\site-packages\\sgmllib.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\.venv\\Lib\\site-packages\\sgmllib.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\.venv\\Lib\\site-packages\\six.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\.venv\\Lib\\site-packages\\six.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\.venv\\Lib\\site-packages\\six.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "empty_exception_handler",
+    "file": "f:\\软件开发\\.venv\\Lib\\site-packages\\six.py",
+    "description": "空异常处理",
+    "severity": "medium"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\.venv\\Lib\\site-packages\\socks.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\.venv\\Lib\\site-packages\\socks.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "empty_exception_handler",
+    "file": "f:\\软件开发\\.venv\\Lib\\site-packages\\socks.py",
+    "description": "空异常处理",
+    "severity": "medium"
+  },
+  {
+    "type": "infinite_loop",
+    "file": "f:\\软件开发\\.venv\\Lib\\site-packages\\sockshandler.py",
+    "description": "潜在的无限循环",
+    "severity": "medium"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\.venv\\Lib\\site-packages\\sockshandler.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\.venv\\Lib\\site-packages\\sockshandler.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "infinite_loop",
+    "file": "f:\\软件开发\\.venv\\Lib\\site-packages\\threadpoolctl.py",
+    "description": "潜在的无限循环",
+    "severity": "medium"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\.venv\\Lib\\site-packages\\threadpoolctl.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\.venv\\Lib\\site-packages\\threadpoolctl.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\.venv\\Lib\\site-packages\\threadpoolctl.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "infinite_loop",
+    "file": "f:\\软件开发\\.venv\\Lib\\site-packages\\typing_extensions.py",
+    "description": "潜在的无限循环",
+    "severity": "medium"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\.venv\\Lib\\site-packages\\typing_extensions.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\.venv\\Lib\\site-packages\\typing_extensions.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\.venv\\Lib\\site-packages\\typing_extensions.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "empty_exception_handler",
+    "file": "f:\\软件开发\\.venv\\Lib\\site-packages\\typing_extensions.py",
+    "description": "空异常处理",
+    "severity": "medium"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\.venv\\Lib\\site-packages\\absl\\app.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\.venv\\Lib\\site-packages\\absl\\command_name.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\.venv\\Lib\\site-packages\\absl\\flags\\argparse_flags.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\.venv\\Lib\\site-packages\\absl\\flags\\argparse_flags.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\.venv\\Lib\\site-packages\\absl\\flags\\_argument_parser.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\.venv\\Lib\\site-packages\\absl\\flags\\_defines.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\.venv\\Lib\\site-packages\\absl\\flags\\_exceptions.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\.venv\\Lib\\site-packages\\absl\\flags\\_flag.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\.venv\\Lib\\site-packages\\absl\\flags\\_flagvalues.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\.venv\\Lib\\site-packages\\absl\\flags\\_flagvalues.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\.venv\\Lib\\site-packages\\absl\\flags\\_flagvalues.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\.venv\\Lib\\site-packages\\absl\\flags\\_helpers.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\.venv\\Lib\\site-packages\\absl\\flags\\_helpers.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\.venv\\Lib\\site-packages\\absl\\flags\\_validators.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\.venv\\Lib\\site-packages\\absl\\flags\\_validators_classes.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\.venv\\Lib\\site-packages\\absl\\logging\\converter.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\.venv\\Lib\\site-packages\\absl\\logging\\__init__.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\.venv\\Lib\\site-packages\\absl\\logging\\__init__.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "empty_exception_handler",
+    "file": "f:\\软件开发\\.venv\\Lib\\site-packages\\absl\\logging\\__init__.py",
+    "description": "空异常处理",
+    "severity": "medium"
+  },
+  {
+    "type": "infinite_loop",
+    "file": "f:\\软件开发\\.venv\\Lib\\site-packages\\absl\\testing\\absltest.py",
+    "description": "潜在的无限循环",
+    "severity": "medium"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\.venv\\Lib\\site-packages\\absl\\testing\\absltest.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\.venv\\Lib\\site-packages\\absl\\testing\\absltest.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\.venv\\Lib\\site-packages\\absl\\testing\\absltest.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "empty_exception_handler",
+    "file": "f:\\软件开发\\.venv\\Lib\\site-packages\\absl\\testing\\absltest.py",
+    "description": "空异常处理",
+    "severity": "medium"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\.venv\\Lib\\site-packages\\absl\\testing\\flagsaver.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\.venv\\Lib\\site-packages\\absl\\testing\\flagsaver.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\.venv\\Lib\\site-packages\\absl\\testing\\parameterized.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\.venv\\Lib\\site-packages\\absl\\testing\\xml_reporter.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\.venv\\Lib\\site-packages\\absl\\testing\\xml_reporter.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\.venv\\Lib\\site-packages\\absl\\testing\\_bazelize_command.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\.venv\\Lib\\site-packages\\absl\\testing\\_bazelize_command.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\.venv\\Lib\\site-packages\\absl\\testing\\_pretty_print_reporter.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\.venv\\Lib\\site-packages\\aiohappyeyeballs\\impl.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\.venv\\Lib\\site-packages\\aiohappyeyeballs\\impl.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\.venv\\Lib\\site-packages\\aiohappyeyeballs\\impl.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\.venv\\Lib\\site-packages\\aiohappyeyeballs\\utils.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "infinite_loop",
+    "file": "f:\\软件开发\\.venv\\Lib\\site-packages\\aiohappyeyeballs\\_staggered.py",
+    "description": "潜在的无限循环",
+    "severity": "medium"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\.venv\\Lib\\site-packages\\aiohappyeyeballs\\_staggered.py",
+    "description": "不可达代码",
+    "severity": "low"
+  },
+  {
+    "type": "unreachable_code",
+    "file": "f:\\软件开发\\.venv\\Lib\\site-packages\\aiohappyeyeballs\\_staggered.py",
+    "description": "不可达代码",
+    "severity": "low"
+  }
+]

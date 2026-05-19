@@ -1,0 +1,31 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\Other\\例题\\九州過去問\\R03-数学-概率统计.md",
+  "type": "document",
+  "headings": [
+    "確率・統計",
+    "DeepSeekV3"
+  ],
+  "key_points": [
+    "datetime: 2025-01-10 21:09:58",
+    "\"[[R03ist]]\"",
+    "例题",
+    "過去問",
+    "Cyletix",
+    "## 確率・統計",
+    "p & (k = -1)",
+    "E[X])(Z - E[Z])]$ を求めよ。",
+    "# DeepSeekV3",
+    "p & \\text{if } k = -1",
+    "p) = 2p - 1",
+    "1",
+    "1)^2 = 4p^2 - 4p + 1",
+    "e[x]e[z]",
+    "1",
+    "1) - (2p - 1)(4p^2 - 4p + 1)",
+    "1 - (8p^3 - 12p^2 + 6p - 1)",
+    "4p",
+    "3p + 1)",
+    "2p^2 + p"
+  ],
+  "extracted_at": "2026-01-14T05:24:27.922711"
+}

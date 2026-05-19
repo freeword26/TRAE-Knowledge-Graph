@@ -1,0 +1,31 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\Other\\初等数学\\三倍角公式推导.md",
+  "type": "document",
+  "headings": [
+    "1. 推导 $\\sin(3\\theta)$",
+    "2. 推导 $\\cos(3\\theta)$"
+  ],
+  "key_points": [
+    "tags:",
+    "数学",
+    "公式",
+    "三倍角公式是用于表示三倍角的正弦和余弦函数的公式。具体来说，三倍角公式如下：",
+    "4\\sin^3(\\theta)",
+    "3\\cos(\\theta)",
+    "\\sin^2(\\theta)$，代入上式：",
+    "\\sin^2(\\theta))\\sin(\\theta)",
+    "\\sin^3(\\theta)",
+    "\\sin^3(\\theta)",
+    "\\sin^2(\\theta)$，代入化简：",
+    "\\sin^2(\\theta)) - \\sin^3(\\theta)",
+    "3\\sin^3(\\theta) - \\sin^3(\\theta)",
+    "4\\sin^3(\\theta)",
+    "4\\sin^3(\\theta)",
+    "\\sin(a)\\sin(b)",
+    "\\sin(2\\theta)\\sin(\\theta)",
+    "\\sin^2(\\theta)$，代入上式：",
+    "\\sin^2(\\theta))\\cos(\\theta) - (2\\sin(\\theta)\\cos(\\theta))\\sin(\\theta)",
+    "\\cos(\\theta)\\sin^2(\\theta) - 2\\sin^2(\\theta)\\cos(\\theta)"
+  ],
+  "extracted_at": "2026-01-14T05:24:28.488658"
+}

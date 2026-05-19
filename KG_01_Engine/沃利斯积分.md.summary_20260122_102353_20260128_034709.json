@@ -1,0 +1,27 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\微积分\\积分\\沃利斯积分.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "tags:",
+    "公式",
+    "数学",
+    "\"[[---积分---]]\"",
+    "\"[[分部积分法]]\"",
+    "\"[[沃利斯乘积]]\"",
+    "点火公式",
+    "华里士公式",
+    "瓦里斯积分",
+    "Wallis Formula",
+    "Wallis Integrals",
+    "Cyletix",
+    "Gemini",
+    "Wikipedia",
+    "#Legacy_Draft: 简介",
+    "\\int_0^{\\pi/2} (-\\cos x) \\cdot (n-1)\\sin^{n-2}x \\cos x \\, dx \\\\",
+    "\\int_0^{\\pi/2} \\sin^n x \\, dx \\right) \\\\",
+    "I_n)",
+    "(n-1)I_n$，可得："
+  ],
+  "extracted_at": "2026-01-14T10:57:23.259082"
+}

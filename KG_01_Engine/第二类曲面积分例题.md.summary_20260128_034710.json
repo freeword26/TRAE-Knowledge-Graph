@@ -1,0 +1,33 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\Other\\例题\\東工過去問\\第二类曲面积分例题.md",
+  "type": "document",
+  "headings": [
+    "圆柱体侧面的参数化",
+    "计算偏导数",
+    "计算叉积",
+    "面积元素",
+    "最终表达式",
+    "圆柱侧面的参数化",
+    "计算偏导数",
+    "计算叉积",
+    "面积元素",
+    "总结"
+  ],
+  "key_points": [
+    "tags:",
+    "数学",
+    "例题",
+    "過去問",
+    "\"[[82-sc-r5]]\"",
+    "在柱面坐标系下，计算圆柱侧面上的面积元素 $d\\mathbf{S}$ 是通过表面的参数化和叉积来完成的。下面我们详细讲解计算的每一步。",
+    "$\\theta$ 是围绕圆柱轴的角度，取值范围是 $0 \\leq \\theta \\leq 2\\pi$。",
+    "$z$ 是圆柱的高度，取值范围是 $0 \\leq z \\leq H$。",
+    "$\\frac{\\partial \\mathbf{r}}{\\partial \\theta}$ 和 $\\frac{\\partial \\mathbf{r}}{\\partial z}$ 是向量。先对向量计算偏导数，再通过叉积得到法向量。",
+    "$\\theta$ 是围绕圆柱轴的角度，取值范围是 $0 \\leq \\theta \\leq 2\\pi$。",
+    "$z$ 是圆柱的高度，取值范围是 $0 \\leq z \\leq H$。",
+    "0 \\cdot 0) - ",
+    "0 \\cdot 0) + ",
+    "R \\cos \\theta \\cdot 0)"
+  ],
+  "extracted_at": "2026-01-14T05:24:28.415967"
+}

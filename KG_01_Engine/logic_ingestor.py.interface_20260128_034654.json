@@ -1,0 +1,26 @@
+// 永久保留 [KEEP]
+{
+  "file": "01_Engine\\logic_ingestor.py",
+  "type": "python",
+  "functions": [
+    "__init__",
+    "_load_state",
+    "_save_state",
+    "_calculate_file_hash",
+    "_should_process_file",
+    "scan_directory",
+    "build_knowledge_extraction_path",
+    "ingest_file",
+    "_process_python_file",
+    "_process_document_file",
+    "_process_json_file",
+    "_analyze_json_structure",
+    "generate_report",
+    "_generate_html_report",
+    "_generate_errors_table",
+    "run",
+    "main"
+  ],
+  "classes": [],
+  "extracted_at": "2026-01-14T05:24:11.282961"
+}

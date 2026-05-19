@@ -1,0 +1,39 @@
+{
+  "file": ".trae\\documents\\plan_20260109_221338.md",
+  "type": "document",
+  "headings": [
+    "自动化仪表盘实现计划（基于用户具体需求）",
+    "一、三种可视化方案实现",
+    "方案1：极简型 - 自动生成图表图片",
+    "方案2：交互型 - 自动化HTML仪表盘",
+    "方案3：集成型 - Obsidian Dataview Charts",
+    "二、Wolai表头规范实现",
+    "表头识别与处理",
+    "三、Agent系统集成",
+    "T33自动化可视化脚本",
+    "任务管理与调度"
+  ],
+  "key_points": [
+    "自动生成图表图片",
+    "实现基于pandas和matplotlib的图表生成",
+    "支持柱状图、折线图等常见图表类型",
+    "自动生成sales_report.png等图片文件",
+    "引用生成的图表图片",
+    "每次数据同步后自动更新",
+    "适合快速巡视和查看",
+    "自动化HTML仪表盘",
+    "使用pandas和plotly.express生成交互式图表",
+    "导出为HTML文件，供TRAE预览",
+    "支持鼠标悬停查看详情和多维度筛选",
+    "单页面report.html设计",
+    "支持动态效果和交互功能",
+    "利用TRAE的\"Open Preview\"功能查看",
+    "Obsidian Dataview Charts",
+    "为财务/销售数据生成适当的元数据",
+    "确保与Obsidian Charts或Tracker插件兼容",
+    "支持在Obsidian中直接查看原生图表",
+    "识别用户指定的Wolai表头规范（日期、项目、金额、状态）",
+    "自动处理不同语言和格式的表头"
+  ],
+  "extracted_at": "2026-01-14T05:24:09.782942"
+}

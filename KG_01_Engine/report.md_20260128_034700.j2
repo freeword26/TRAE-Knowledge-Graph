@@ -1,0 +1,125 @@
+# 今日高价值知识增量报告
+## 知识图谱领域分析专版
+
+## 报告信息
+- **生成时间**: {{ report_time }}
+- **报告日期**: {{ report_date }}
+- **报告版本**: {{ report_version }}
+
+## 知识增量统计
+### 采集数据
+- **总采集文档数**: {{ statistics.harvest.total_documents }}
+- **来源分布**:
+{% for source, count in statistics.harvest.sources.items() %}
+  - {{ source }}: {{ count }} 篇
+{% endfor %}
+
+### 知识蒸馏
+- **实体提取数**: {{ statistics.distillation.entities_extracted }}
+- **关系提取数**: {{ statistics.distillation.relationships_extracted }}
+- **知识图谱节点数**: {{ statistics.graph.nodes }}
+- **知识图谱边数**: {{ statistics.graph.edges }}
+
+### 价值密度
+- **知识增量率**: {{ "%.2f"|format(statistics.value.knowledge_increment_rate * 100) }}%
+- **计算效率**: {{ "%.2f"|format(statistics.value.computation_efficiency * 100) }}%
+
+## 知识图谱领域分析
+### 技术演化分析
+{% if statistics.evolution.tech_evolution_patterns|length > 0 %}
+#### 主要演化模式
+{% for pattern, data in statistics.evolution.tech_evolution_patterns.items() %}
+- **{{ pattern }}**: 重要性 {{ "%.2f"|format(data.significance * 100) }}%
+  - 时间周期: {{ data.time_period }}
+  - 影响技术: {{ data.technologies|join(", ") }}
+{% endfor %}
+{% else %}
+- 暂无技术演化数据
+{% endif %}
+
+### 领域热点分析
+#### 热门技术
+{% for tech, score in statistics.hotspot.top_technologies[:10] %}
+- **{{ tech }}**: 热度评分 {{ "%.2f"|format(score) }}
+{% endfor %}
+
+#### 热门研究方向
+{% for direction, score in statistics.hotspot.top_research_directions[:10] %}
+- **{{ direction }}**: 热度评分 {{ "%.2f"|format(score) }}
+{% endfor %}
+
+### 开源项目分析
+- **总分析项目数**: {{ statistics.open_source.total_projects }}
+- **活跃度排名**:
+{% for project, activity in statistics.open_source.most_active[:5] %}
+  - {{ project }}: {{ "%.2f"|format(activity) }}
+{% endfor %}
+- **星标排名**:
+{% for project, stars in statistics.open_source.most_starred[:5] %}
+  - {{ project }}: {{ stars }}
+{% endfor %}
+
+## 重要发现
+{% if highlights|length > 0 %}
+{% for highlight in highlights %}
+### {{ loop.index }}. {{ highlight.title }}
+{{ highlight.content }}
+{% endfor %}
+{% else %}
+- 暂无重要发现
+{% endif %}
+
+## 关系网络分析
+### 实体类型分布
+{% for entity_type, count in statistics.graph.entity_types.items() %}
+- {{ entity_type }}: {{ count }} 个
+{% endfor %}
+
+### 关系类型分布
+{% for relation_type, count in statistics.graph.relation_types.items() %}
+- {{ relation_type }}: {{ count }} 个
+{% endfor %}
+
+### 重要节点
+{% if statistics.graph.important_nodes|length > 0 %}
+{% for node, degree in statistics.graph.important_nodes[:10] %}
+- {{ node }} (度数: {{ degree }})
+{% endfor %}
+{% else %}
+- 暂无重要节点数据
+{% endif %}
+
+## 系统状态
+### 环境状态
+- **系统状态**: {{ system.status }}
+- **运行时间**: {{ system.uptime }} 小时
+- **错误率**: {{ "%.2f"|format(system.error_rate * 100) }}%
+
+### 自动化测试
+- **测试覆盖率**: {{ "%.2f"|format(system.test_coverage * 100) }}%
+- **通过测试数**: {{ system.tests_passed }}
+- **失败测试数**: {{ system.tests_failed }}
+
+## 明日计划
+### 优先任务
+{% if plans|length > 0 %}
+{% for plan in plans %}
+- {{ plan }}
+{% endfor %}
+{% else %}
+- 暂无明日计划
+{% endif %}
+
+## 结论与建议
+- **总体评估**: {{ conclusion.overall_evaluation }}
+- **关键建议**:
+{% if conclusion.recommendations|length > 0 %}
+{% for recommendation in conclusion.recommendations %}
+  - {{ recommendation }}
+{% endfor %}
+{% else %}
+  - 暂无关键建议
+{% endif %}
+
+---
+*本报告由 Agent3 自动生成，体现"电费换知识"的价值理念*

@@ -1,0 +1,19 @@
+// 永久保留 [KEEP]
+{
+  "file": "venv\\Lib\\site-packages\\trio\\_core\\_generated_run.py",
+  "type": "python",
+  "functions": [
+    "current_statistics",
+    "current_time",
+    "current_clock",
+    "current_root_task",
+    "reschedule",
+    "spawn_system_task",
+    "current_trio_token",
+    "wait_all_tasks_blocked",
+    "lock_taker",
+    "test_lock_fairness"
+  ],
+  "classes": [],
+  "extracted_at": "2026-01-14T05:25:26.499232"
+}

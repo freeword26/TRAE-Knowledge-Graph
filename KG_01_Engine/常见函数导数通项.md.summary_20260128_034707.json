@@ -1,0 +1,22 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\微积分\\导数\\常见函数导数通项.md",
+  "type": "document",
+  "headings": [
+    "多项式函数 $f(x) = x^m$",
+    "指数函数 $f(x) = e^{ax}$",
+    "正弦函数 $f(x) = \\sin(ax)$",
+    "余弦函数 $f(x) = \\cos(ax)$",
+    "对数函数 $f(x) = \\ln(x)$",
+    "幂函数 $f(x) = x^k$",
+    "双曲正弦函数 $f(x) = \\sinh(ax)$",
+    "双曲余弦函数 $f(x) = \\cosh(ax)$"
+  ],
+  "key_points": [
+    "tags:",
+    "数学",
+    "\"[[-高等数学-]]\"",
+    "Cyletix",
+    "### 多项式函数 $f(x) = x^m$"
+  ],
+  "extracted_at": "2026-01-14T05:24:29.454599"
+}

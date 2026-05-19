@@ -1,0 +1,13 @@
+// 永久保留 [KEEP]
+{
+  "file": "venv\\Lib\\site-packages\\sqlalchemy\\util\\topological.py",
+  "type": "python",
+  "functions": [
+    "sort_as_subsets",
+    "sort",
+    "find_cycles",
+    "_gen_edges"
+  ],
+  "classes": [],
+  "extracted_at": "2026-01-14T05:25:26.147486"
+}

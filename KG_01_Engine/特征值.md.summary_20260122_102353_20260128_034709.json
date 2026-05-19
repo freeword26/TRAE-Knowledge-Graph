@@ -1,0 +1,28 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\线性代数\\相似变换\\特征值.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "tags:",
+    "数学",
+    "\"[[---相似变换---]]\"",
+    "本征值",
+    "特征根",
+    "eigenvalues",
+    "characteristic root",
+    "固有値",
+    "こゆうち",
+    "Cyletix",
+    "特征值和特征向量描述了线性变换中的不变量. ",
+    "\\lambda I) = 0$$",
+    "> 矩阵 $A$：",
+    "\\lambda I) = \\begin{vmatrix} 4 - \\lambda & 1 \\\\ 2 & 3 - \\lambda \\end{vmatrix} = 0$$",
+    "\\lambda)(3 - \\lambda) - 2 =0$$",
+    "\\lambda I) = \\det\\begin{bmatrix}",
+    "对于 $\\lambda = 3$，解方程 $(A - 3I){v} = {0}$ 得到：",
+    "对于 $\\lambda = 2$，解方程 $(A - 2I){v} = {0}$ 得到：",
+    "i\\beta$，对应的特征向量为复向量 $v$ 和 $\\bar{v}$。",
+    "\\sin(\\beta t) w]"
+  ],
+  "extracted_at": "2026-01-14T10:57:23.907855"
+}

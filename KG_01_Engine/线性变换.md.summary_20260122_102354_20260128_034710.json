@@ -1,0 +1,18 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\线性代数\\线性空间\\线性变换.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "tags:",
+    "数学",
+    "\"[[--线性代数--]]\"",
+    "\"[[---线性空间---]]\"",
+    "线性映射",
+    "linear transformation",
+    "Cyletix",
+    "线性变换是满足[[线性]]性质的变换. 也是从一个向量空间到另一个向量空间的函数.",
+    "$T(u+v) = T(u) + T(v)$，",
+    "$T(cu) = cT(u)$。"
+  ],
+  "extracted_at": "2026-01-14T10:57:24.158716"
+}

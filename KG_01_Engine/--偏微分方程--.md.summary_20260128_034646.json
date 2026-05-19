@@ -1,0 +1,39 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\Other\\偏微分方程\\--偏微分方程--.md",
+  "type": "document",
+  "headings": [
+    "目录",
+    "推荐教材",
+    "简介",
+    "解法",
+    "分类",
+    "1. **[[拉普拉斯方程]] (Laplace's Equation)**",
+    "2. **泊松方程 (Poisson's Equation)**:",
+    "3. **热传导方程 (Heat Equation)**:",
+    "4. **[[波动方程]] (Wave Equation)**:",
+    "5. **[[纳维-斯托克斯方程]] (Navier-Stokes Equations)**:"
+  ],
+  "key_points": [
+    "tags:",
+    "数学",
+    "目录",
+    "\"[[---微分方程---]]\"",
+    "\"[[---多元函数微分---]]\"",
+    "Partial Differential Equations",
+    "PDE",
+    "Cyletix",
+    "GPT-4",
+    "# 目录",
+    "偏微分方程的定义",
+    "一阶和二阶偏微分方程的区别",
+    "初值问题和边值问题",
+    "[[拉普拉斯方程]]",
+    "[[热方程]]",
+    "[[波动方程]]",
+    "[[泊松方程]]",
+    "[[分离变量法]]",
+    "特征线法",
+    "傅里叶级数法"
+  ],
+  "extracted_at": "2026-01-14T05:24:28.471787"
+}

@@ -1,0 +1,15 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\线性代数\\相似变换\\对角矩阵.md",
+  "type": "document",
+  "headings": [
+    "性质"
+  ],
+  "key_points": [
+    "tags:",
+    "数学",
+    "\"[[---相似变换---]]\"",
+    "Cyletix",
+    "对角矩阵是一个主对角线之外的元素均为零的矩阵。通过[[相似变换]]$P^{-1}AP = D$得到对角矩阵$D$. 其一般形式可以表示为："
+  ],
+  "extracted_at": "2026-01-14T05:24:31.188671"
+}

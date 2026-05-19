@@ -1,0 +1,20 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\微积分\\微分\\常见麦克劳林公式.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "tags:",
+    "数学",
+    "公式",
+    "\"[[---微分---]]\"",
+    "\"[[麦克劳林公式]]\"",
+    "Cyletix",
+    "GPT-4",
+    "$$",
+    "\\frac{x^3}{3!} + \\frac{x^5}{5!} - \\frac{x^7}{7!} + \\cdots + (-1)^n \\frac{x^{2n+1}}{(2n+1)!} + \\cdots",
+    "\\frac{x^2}{2!} + \\frac{x^4}{4!} - \\frac{x^6}{6!} + \\cdots + (-1)^n \\frac{x^{2n}}{(2n)!} + \\cdots",
+    "\\frac{x^2}{2} + \\frac{x^3}{3} - \\frac{x^4}{4} + \\cdots + (-1)^{n+1} \\frac{x^n}{n} + \\cdots",
+    "\\frac{x^3}{3} + \\frac{x^5}{5} - \\frac{x^7}{7} + \\cdots + (-1)^n \\frac{x^{2n+1}}{2n+1} + \\cdots"
+  ],
+  "extracted_at": "2026-01-14T05:24:29.496225"
+}

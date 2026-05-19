@@ -1,0 +1,39 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\Other\\例题\\高数1真题\\数一2016.md",
+  "type": "document",
+  "headings": [
+    "一、选择题",
+    "(1)",
+    "(1)",
+    "(2)",
+    "(2)",
+    "(3)",
+    "(3)",
+    "(4)",
+    "(4)",
+    "(5)"
+  ],
+  "key_points": [
+    "tags:",
+    "数学",
+    "例题",
+    "真题",
+    "# 一、选择题",
+    "数一2016 答 应选(C).",
+    "三件事",
+    "找关键点:",
+    "0是无界点，\\infty是无穷",
+    "点1不研究，因为这个点是定积分",
+    "看无穷小，无穷大",
+    "==无穷小用等价==",
+    "==无穷大用提马法==",
+    "比较",
+    "如果一个函数比收敛的小，肯定收敛",
+    "如果一个函数比发散的大，肯定发散",
+    "将原积分分解为两部分，以便分别考虑在 $x$ 接近 0 和 $x$ 接近 $\\infty$ 时的行为。",
+    "分解为 $\\displaystyle \\int_0^1 \\frac{1}{x^a(1+x)^b} \\, \\mathrm{d} x + \\int_1^{+\\infty} \\frac{1}{x^a(1+x)^b} \\, \\mathrm{d} x$。",
+    "$\\displaystyle \\int_0^{1} \\frac{1}{x^a(1+x)^b} \\, \\mathrm{d} x\\xrightarrow[\\text{等价}]{\\lim _{x \\rightarrow 0}(1+x)^b=1} \\frac{1}{x^a}\\xrightarrow[]{x\\to0\\text{，}a<1}\\text{收敛}$",
+    "结论：由$\\displaystyle \\int_0^1 \\frac{1}{x^p} d x=\\left\\{\\begin{array}{l}p<1,\\text{收敛}\\\\ p \\geqslant 1,\\text{发散}\\end{array}\\right.$,得$\\displaystyle \\int_0^1 \\frac{1}{x^a} \\, \\mathrm{d} x$ 收敛,则 $a<1$ ，<br>所以原积分的这一部分在 $a<1$ 时收敛。"
+  ],
+  "extracted_at": "2026-01-14T05:24:28.445648"
+}

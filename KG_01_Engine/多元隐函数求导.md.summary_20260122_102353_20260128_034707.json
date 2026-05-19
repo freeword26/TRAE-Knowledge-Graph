@@ -1,0 +1,31 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\微积分\\多元函数微分\\多元隐函数求导.md",
+  "type": "document",
+  "headings": [
+    "1. 定义雅可比行列式 (条件)",
+    "2. 计算偏导数 (使用克拉默法则)"
+  ],
+  "key_points": [
+    "tags:",
+    "数学",
+    "\"[[---多元函数微分---]]\"",
+    "\"[[隐函数求导]]\"",
+    "\"[[雅可比行列式]]\"",
+    "Cyletix",
+    "Gemini2.5Pro",
+    "Implicit Function Theorem",
+    "> [!NOTE] 学习导语",
+    "#Legacy_Draft: 背景",
+    "#Legacy_Draft: 二维情形",
+    "示例: 二维情形",
+    "1=0$，我们想找到 $y$ 关于 $x$ 的导数 $\\frac{dy}{dx}$。",
+    "1) = 2x",
+    "1) = 2y",
+    "#Legacy_Draft: 三维情形",
+    "#Legacy_Draft: 多方程组情形",
+    "示例: 方程组情形",
+    "x^2 - y^2 = 0",
+    "xy = 0"
+  ],
+  "extracted_at": "2026-01-14T10:57:22.958764"
+}

@@ -1,0 +1,19 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\概率论\\随机过程\\平稳随机过程的功率谱密度.md",
+  "type": "document",
+  "headings": [
+    "功率谱密度函数的获得",
+    "性质",
+    "性质 1",
+    "性质 2",
+    "性质 3"
+  ],
+  "key_points": [
+    "tags:",
+    "数学",
+    "\"[[---随机过程---]]\"",
+    "PaulSun",
+    "考虑宽平稳随机过程 $X\\left(t\\right)$ 的 Fourier 展开"
+  ],
+  "extracted_at": "2026-01-14T05:24:30.972268"
+}

@@ -1,0 +1,20 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\线性代数\\相似变换\\施密特正交化.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "tags:",
+    "数学",
+    "\"[[二次型]]\"",
+    "格拉姆-施密特正交化",
+    "Schmidt orthogonalization",
+    "Gram-Schmidt orthogonalization",
+    "Cyletix",
+    "GPT-4",
+    "施密特正交化在[[线性空间|向量空间]]中将一组线性无关的向量转化为一组正交向量",
+    "\\sum_{j=1}^{k-1} \\frac{\\langle v_k, u_j \\rangle}{\\langle u_j, u_j \\rangle} u_j",
+    "\\frac{\\langle v_2, u_1 \\rangle}{\\langle u_1, u_1 \\rangle} u_1",
+    "\\frac{1}{2} \\begin{bmatrix} 1 \\\\ 1 \\end{bmatrix} = \\begin{bmatrix} 1 \\\\ 0 \\end{bmatrix} - \\begin{bmatrix} 0.5 \\\\ 0.5 \\end{bmatrix} = \\begin{bmatrix} 0.5 \\\\ -0.5 \\end{bmatrix}"
+  ],
+  "extracted_at": "2026-01-14T10:57:23.860315"
+}

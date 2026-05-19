@@ -1,0 +1,22 @@
+{
+  "file": "obsidian_toolkit\\dataview\\trae_queries\\ob_preprocessing\\01_文档处理状态跟踪.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "7*24*60*60*1000);",
+    "i*24*60*60*1000);",
+    "dur(1 day * (date(now) - file.cday).days), \"dd\")) as \"等待天数\"",
+    "file.cday).days > 3",
+    "file.cday).days DESC",
+    "本查询需要文档包含特定的前置元数据字段：",
+    "`status`: 处理状态（待处理、处理中、已完成、异常等）",
+    "`processing_stage`: 处理阶段（分类、模板应用、质量检查等）",
+    "`priority`: 优先级（普通、高、紧急等）",
+    "`category`: 文档类别",
+    "`processing_time`: 处理时间（分钟）",
+    "`error_message`: 错误信息",
+    "如需跟踪特定类别的文档，可在查询中添加 `WHERE file.frontmatter.category = \"类别名称\"` 条件",
+    "这些查询结果会根据Obsidian中的文档变化实时更新"
+  ],
+  "extracted_at": "2026-01-14T10:57:24.514244"
+}

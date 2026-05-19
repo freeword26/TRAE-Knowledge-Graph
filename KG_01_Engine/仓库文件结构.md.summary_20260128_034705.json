@@ -1,0 +1,24 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\Other\\说明\\仓库文件结构.md",
+  "type": "document",
+  "headings": [
+    "配置文件目录树",
+    "GitHub Actions 自动化配置目录",
+    "CI/CD 工作流（自动构建与发布网站）",
+    "Obsidian 的主配置文件夹",
+    "所用插件目录（dataview / templater / quickadd / tikzjax 等）",
+    "CSS 代码片段，控制排版风格",
+    "主题目录（当前使用 GitHub Theme / Vanilla AMOLED）",
+    "VS Code 环境配置，用于本地开发与 Markdown 预览",
+    "内部资源与模板配置文件夹",
+    "Callout 风格模板（信息块格式定义）"
+  ],
+  "key_points": [
+    "tags:",
+    "规则",
+    "本文描述仓库文件树的物理结构",
+    "## 配置文件目录树",
+    "| ---------------------------- |"
+  ],
+  "extracted_at": "2026-01-14T05:24:29.004829"
+}

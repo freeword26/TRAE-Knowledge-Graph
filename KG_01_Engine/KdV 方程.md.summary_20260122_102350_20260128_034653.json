@@ -1,0 +1,26 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\Other\\偏微分方程\\KdV 方程.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "tags:",
+    "数学",
+    "\"[[--偏微分方程--]]\"",
+    "GPT-4",
+    "Korteweg-de Vries (KdV) 方程是一个非线性偏微分方程，用于描述浅水波的传播，特别是孤立子（soliton）现象。KdV 方程在流体力学、光学和等离子体物理等领域具有重要的应用。下面详细介绍 KdV 方程。",
+    "$u(x,t)$ 是波的振幅，取决于空间位置 $x$ 和时间 $t$。",
+    "第一项 $\\frac{\\partial u}{\\partial t}$ 表示波的时间变化。",
+    "第二项 $6u \\frac{\\partial u}{\\partial x}$ 表示非线性项，反映波幅对波速的影响。",
+    "第三项 $\\frac{\\partial^3 u}{\\partial x^3}$ 表示色散项，反映波的色散效应。",
+    "vt)}{L} \\right)",
+    "$A$ 是波的振幅。",
+    "$\\text{sech}$ 是双曲正割函数。",
+    "$B$ 和 $L$ 是常数，与波的形状和宽度有关。",
+    "$v$ 是波的速度，与波的振幅成正比。",
+    "质量守恒：$\\int_{-\\infty}^{\\infty} u(x,t) \\, dx$ 保持不变。",
+    "动量守恒：$\\int_{-\\infty}^{\\infty} u(x,t) \\frac{\\partial u}{\\partial x} \\, dx$ 保持不变。",
+    "能量守恒：$\\int_{-\\infty}^{\\infty} \\left( u^2 + \\left( \\frac{\\partial u}{\\partial x} \\right)^2 \\right) \\, dx$ 保持不变。",
+    "#Legacy_Draft: 为什么标准形式会出现常数6"
+  ],
+  "extracted_at": "2026-01-14T10:57:19.904265"
+}

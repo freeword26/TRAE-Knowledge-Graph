@@ -1,0 +1,22 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\微积分\\--微积分--.md",
+  "type": "document",
+  "headings": [
+    "目录",
+    "Wikipedia"
+  ],
+  "key_points": [
+    "tags:",
+    "数学",
+    "目录",
+    "\"[[-高等数学-]]\"",
+    "Cyletix",
+    "Calculus",
+    "> [!quote] 核心思想  ",
+    "# Wikipedia",
+    "```tikz",
+    "(4.2,0) node[right] {$x$};",
+    "(0,4.2) node[above] {$f(x)$};"
+  ],
+  "extracted_at": "2026-01-14T05:24:29.205529"
+}

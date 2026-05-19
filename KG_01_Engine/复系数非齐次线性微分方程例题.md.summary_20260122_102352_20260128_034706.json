@@ -1,0 +1,15 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\Other\\例题\\東工過去問\\复系数非齐次线性微分方程例题.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "tags:",
+    "数学",
+    "例题",
+    "\"[[82-sc-r3 問題4]]\"",
+    "给定一个具有特定非齐次项 $g(z) = R(s) \\sin(wx)$ 的复系数非齐次线性微分方程，其中 $R(s) = -\\frac{\\pi}{s^2 + \\pi^2}$ 并且 $s = a + bi$，我们可以采用待定系数法来寻找特解。这种方法适用于非齐次项是周期函数（如正弦或余弦）的情况。",
+    "w^2B \\sin(wx)",
+    "w^2B \\sin(wx)) + b(z)(-wA \\sin(wx) + wB \\cos(wx)) + c(z)(A \\cos(wx) + B \\sin(wx)) = R(s) \\sin(wx)"
+  ],
+  "extracted_at": "2026-01-14T10:57:18.970076"
+}

@@ -1,0 +1,27 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\Other\\李群李代数\\特殊酉矩阵.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "tags:",
+    "数学",
+    "线性代数",
+    "群论",
+    "\"[[--线性代数--]]\"",
+    "\"[[--李群李代数--]]\"",
+    "Cyletix",
+    "Gemini2.5Pro",
+    "Special Unitary Matrix",
+    "SU(n)",
+    "> [!quote] 简介",
+    "#Legacy_Draft: 定义",
+    "$SU(n)$ 并不仅仅是一个矩阵的集合，它在[[矩阵乘法]]下构成了一个**群 (Group)**。",
+    "1$。",
+    "1 = 3$。",
+    "1 = 8$。",
+    "#Legacy_Draft: 示例",
+    "#Legacy_Draft: 相关概念",
+    "> [!Quote] 纪念"
+  ],
+  "extracted_at": "2026-01-14T10:57:22.375037"
+}

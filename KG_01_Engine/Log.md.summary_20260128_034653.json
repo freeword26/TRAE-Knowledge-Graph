@@ -1,0 +1,21 @@
+{
+  "file": "01_Engine\\Scripts\\Log.md",
+  "type": "document",
+  "headings": [
+    "夜间维护任务日志 (Log.md)",
+    "日志说明",
+    "日志格式",
+    "执行记录",
+    "系统初始化",
+    "任务执行流程",
+    "历史记录"
+  ],
+  "key_points": [
+    "任务清单：Nightly_Maintenance_Task.md",
+    "规则文件：rules.py",
+    "执行模式：批处理模式",
+    "资源限制：逐个处理任务，避免高并发",
+    "执行记录将自动添加到此处 -->"
+  ],
+  "extracted_at": "2026-01-14T05:24:11.812520"
+}

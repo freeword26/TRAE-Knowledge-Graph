@@ -1,0 +1,22 @@
+// 永久保留 [KEEP]
+{
+  "file": "venv\\Lib\\site-packages\\websocket\\_logging.py",
+  "type": "python",
+  "functions": [
+    "emit",
+    "enableTrace",
+    "dump",
+    "error",
+    "warning",
+    "debug",
+    "info",
+    "trace",
+    "isEnabledForError",
+    "isEnabledForDebug",
+    "isEnabledForTrace"
+  ],
+  "classes": [
+    "NullHandler"
+  ],
+  "extracted_at": "2026-01-14T05:25:27.697501"
+}

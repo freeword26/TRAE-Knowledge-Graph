@@ -1,0 +1,39 @@
+{
+  "file": "docs\\feature_engineering_dictionaries\\vocabularies\\western_history\\western_historical_periods.md",
+  "type": "document",
+  "headings": [
+    "西方历史时期",
+    "古典时期 (Classical Antiquity)",
+    "早期中世纪 (Early Middle Ages)",
+    "盛期中世纪 (High Middle Ages)",
+    "晚期中世纪 (Late Middle Ages)",
+    "文艺复兴时期 (Renaissance)",
+    "启蒙时代 (Enlightenment)",
+    "近代早期 (Early Modern Period)",
+    "工业革命时期 (Industrial Revolution)",
+    "现代时期 (Modern Era)"
+  ],
+  "key_points": [
+    "时间范围: 公元前800年 - 公元500年",
+    "时期类型: 古典时期 (Antiquity)",
+    "地区: 地中海世界 (Mediterranean World)",
+    "特征: 古希腊罗马文明、民主制度起源、哲学思想繁荣、法律体系建立",
+    "代表人物: 苏格拉底、柏拉图、亚里士多德、凯撒、奥古斯都",
+    "关键事件: 雅典民主制、亚历山大东征、罗马共和国、基督教兴起",
+    "文化特色: 人文主义、理性思辨、法治精神、艺术成就",
+    "科技成就: 几何学、物理学基础、建筑工程、医学发展",
+    "历史意义: 西方文明的奠基时期，形成了基本的政治、哲学、法律传统",
+    "关键词: 古典时期、古希腊、罗马、民主、哲学",
+    "时间范围: 公元前323年 - 公元前30年",
+    "时期类型: 古典时期 (Antiquity)",
+    "地区: 地中海东部、中东 (Eastern Mediterranean, Middle East)",
+    "特征: 希腊文化传播、多元文化融合、科学研究繁荣",
+    "代表人物: 欧几里得、阿基米德、希波克拉底、托勒密",
+    "关键事件: 亚历山大东征、托勒密王朝、塞琉古王朝、罗马征服",
+    "文化特色: 东西方文化交流、科学研究、哲学发展",
+    "科技成就: 几何学原理、杠杆定律、医学体系、天文学",
+    "历史意义: 希腊文化向东方传播，为罗马文明奠定基础",
+    "关键词: 希腊化、科学、欧几里得、阿基米得"
+  ],
+  "extracted_at": "2026-01-14T05:24:17.731006"
+}

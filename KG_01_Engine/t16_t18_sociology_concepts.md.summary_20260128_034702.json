@@ -1,0 +1,39 @@
+{
+  "file": "02_Processing_Agent\\t16_t18_sociology_concepts.md",
+  "type": "document",
+  "headings": [
+    "社会学概念提取与实体定义 (T16-T18)",
+    "任务概述",
+    "任务目标",
+    "理论输入",
+    "核心社会学理论",
+    "核心概念提取",
+    "实体类型定义 (T16)",
+    "1. 资本类实体",
+    "2. 社会结构类实体",
+    "3. 个体类实体"
+  ],
+  "key_points": [
+    "| ----------- | ---------------------------- | ---------------------------- | ---------------------------- |",
+    "**SymbolicCapital** (符号资本)",
+    "属性: id, name, value, recognition, conversion_capacity, source, creation_time, last_update",
+    "示例: 学术声誉、社会地位、文化名望",
+    "**CulturalCapital** (文化资本)",
+    "属性: id, name, type, accumulation, inheritance, source, creation_time, last_update",
+    "类型: 具体化 (embodied)、客观化 (objectified)、体制化 (institutionalized)",
+    "**SocialCapital** (社会资本)",
+    "属性: id, name, network_size, relationship_strength, trust_level, source, creation_time, last_update",
+    "示例: 人际关系网络、社会信任、互惠规范",
+    "**SocialClass** (社会阶层)",
+    "属性: id, name, status, resources, power, size, creation_time, last_update",
+    "示例: 上层阶级、中产阶级、下层阶级",
+    "**Field** (场域)",
+    "属性: id, name, rules, capital_types, power_structure, creation_time, last_update",
+    "示例: 学术场域、经济场域、政治场域",
+    "**Institution** (制度)",
+    "属性: id, name, type, rules, power, influence, creation_time, last_update",
+    "示例: 教育制度、经济制度、政治制度",
+    "**Individual** (个体)"
+  ],
+  "extracted_at": "2026-01-14T05:24:11.900055"
+}

@@ -1,0 +1,18 @@
+{
+  "file": "obsidian_toolkit\\scripts\\requirements_smart_connections.txt",
+  "type": "document",
+  "headings": [
+    "Smart Connections 替代方案依赖包",
+    "======================================",
+    "核心机器学习和数据处理",
+    "语义向量模型",
+    "中文文本处理",
+    "知识图谱和可视化",
+    "可选依赖 (用于增强功能)",
+    "pip install umap-learn  # 用于降维可视化",
+    "pip install plotly      # 用于交互式可视化",
+    "pip install graphviz    # 用于图谱可视化"
+  ],
+  "key_points": [],
+  "extracted_at": "2026-01-14T05:24:32.473547"
+}

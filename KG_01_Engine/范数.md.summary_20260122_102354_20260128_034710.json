@@ -1,0 +1,18 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\线性代数\\线性空间\\范数.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "tags:",
+    "数学",
+    "Norm",
+    "norm",
+    "模长",
+    "Cyletix",
+    "向量的**大小**也称**模长**、**长度**(Magnitude)表示[[线性空间]]中从原点到该向量所指向的点的直线距离. ",
+    "非负性: 仅当$x\\neq0$时",
+    "齐次性",
+    "三角不等式:"
+  ],
+  "extracted_at": "2026-01-14T10:57:24.185762"
+}

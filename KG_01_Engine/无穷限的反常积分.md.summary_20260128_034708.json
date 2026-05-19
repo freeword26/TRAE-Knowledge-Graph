@@ -1,0 +1,14 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\微积分\\积分\\无穷限的反常积分.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "tags:",
+    "数学",
+    "\"[[---积分---]]\"",
+    "\"[[反常积分]]\"",
+    "Cyletix",
+    "$$\\lim_{ t \\to \\infty }\\int_{a}^{t}f(x)\\, dx  $$"
+  ],
+  "extracted_at": "2026-01-14T05:24:30.004313"
+}

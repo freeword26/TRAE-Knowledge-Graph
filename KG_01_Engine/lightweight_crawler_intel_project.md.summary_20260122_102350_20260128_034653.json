@@ -1,0 +1,28 @@
+{
+  "file": "expert_learning_system\\lightweight_crawler_intel_project.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "轻量级爬虫系统（Headless Chrome + Selenium）",
+    "匿名化技术（DoH、Tor代理、User-Agent伪装）",
+    "情报摘要生成（NLP技术）",
+    "Monero加密货币结算系统",
+    "Docker容器化部署",
+    "异常监控和自动恢复机制",
+    "**爬虫框架**：Python + Selenium + Headless Chrome",
+    "**NLP处理**：基于现有NLPProcessor扩展",
+    "**匿名化**：DoH客户端、Tor代理、User-Agent随机化",
+    "**数据存储**：SQLite",
+    "**容器化**：Docker",
+    "**加密货币**：Monero钱包API",
+    "Headless      │ - 摘要生成      │ - DoH DNS解析               │",
+    "实体识别      │ - Tor代理池                 │",
+    "Selenium      │ - 关系抽取      │ - User-Agent伪装            │",
+    "定时任务       │ - 关键词提取    │ - 请求频率控制              │",
+    "SQLite        │ - Monero钱包    │ - 异常监控                  │",
+    "数据压缩      │ - 自动提币      │ - 自动恢复                  │",
+    "历史记录      │ - 结算记录      │ - 日志系统                  │",
+    "需求细化与技术选型<br>- 开发环境搭建<br>- 架构设计评审 | 完成项目技术文档和架构设计 |"
+  ],
+  "extracted_at": "2026-01-14T10:57:15.034164"
+}

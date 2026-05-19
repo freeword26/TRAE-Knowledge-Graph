@@ -1,0 +1,38 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\Other\\初等数学\\函数.md",
+  "type": "document",
+  "headings": [
+    "简介",
+    "定义",
+    "函数表示",
+    "解析表示法",
+    "特殊函数类型",
+    "基本特性",
+    "函数构造",
+    "定义域确定原则",
+    "函数等价判定"
+  ],
+  "key_points": [
+    "tags:",
+    "数学",
+    "\"[[-初等数学-]]\"",
+    "\"[[-高等数学-]]\"",
+    "Cyletix",
+    "DeepSeekR1",
+    ">[!info] 定义",
+    ">关系(Relation): $x^{2}+y^{2}=R^{2}$ ",
+    "**显函数**：$y = \\sqrt{R^2 - x^2}$",
+    "**隐函数**：$F(x,y) = 0$",
+    "**参数方程**：$\\begin{cases}x = \\cos t \\\\ y = \\sin t\\end{cases}$",
+    "| ----------------- | ----- |",
+    "\\dfrac{\\alpha}{V^2}, & \\beta < V < V_0 \\\\",
+    "严格递增：$x_1 < x_2 \\Rightarrow f(x_1) < f(x_2)$",
+    "严格递减：$x_1 < x_2 \\Rightarrow f(x_1) > f(x_2)$",
+    "偶函数：$f(-x) = f(x)$",
+    "奇函数：$f(-x) = -f(x)$",
+    "$\\arcsin x$：$x \\in [-1,1]$",
+    "$\\arccos x$：$x \\in [-1,1]$",
+    "$f(x) = \\ln(x^2)$ 与 $g(x) = 2\\ln|x|$（定义域均为 $\\mathbb{R}\\setminus\\{0\\}$）"
+  ],
+  "extracted_at": "2026-01-14T05:24:28.502298"
+}

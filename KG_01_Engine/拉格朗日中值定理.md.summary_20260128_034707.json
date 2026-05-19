@@ -1,0 +1,14 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\微积分\\微分\\拉格朗日中值定理.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "tags:",
+    "数学",
+    "\"[[---微分---]]\"",
+    "Cyletix",
+    "在某些条件下，函数在某个区间内的平均变化率等于在该区间内某一点的瞬时变化率。",
+    "f ( a ) } { b - a }$$"
+  ],
+  "extracted_at": "2026-01-14T05:24:29.509908"
+}

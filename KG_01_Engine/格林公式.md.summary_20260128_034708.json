@@ -1,0 +1,27 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\微积分\\曲线曲面积分\\格林公式.md",
+  "type": "document",
+  "headings": [
+    "连通域",
+    "复连通域",
+    "保守场",
+    "二元函数的全微分",
+    "示例"
+  ],
+  "key_points": [
+    "tags:",
+    "数学",
+    "公式",
+    "\"[[---曲线曲面积分---]]\"",
+    "Green's theorem",
+    "Greens theorem",
+    "格林定理",
+    "将闭曲线上的线积分转化为由该闭曲线围成的区域上的双重积分，广泛应用于场论与流体力学。",
+    "\\frac{\\partial P}{\\partial y} \\right) \\, dA $$",
+    "\\frac{\\partial P}{\\partial y} \\right)$ 即为二维[[旋度]]。",
+    "## 示例",
+    "\\frac{\\partial P}{\\partial y} \\right) \\, dA $$",
+    "\\frac{\\partial P}{\\partial y} = 1 - (-1) = 2 $$"
+  ],
+  "extracted_at": "2026-01-14T05:24:29.761603"
+}

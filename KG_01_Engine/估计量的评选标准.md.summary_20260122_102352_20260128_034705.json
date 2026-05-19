@@ -1,0 +1,13 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\概率论\\参数估计\\估计量的评选标准.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "tags:",
+    "数学",
+    "\"[[---参数估计---]]\"",
+    "Cyletix",
+    "对同一参数, 不同的估计方式求出的估计量可能不相同, 我们自然会问, 采用哪个估计量更好? 以下是几个衡量标准"
+  ],
+  "extracted_at": "2026-01-14T10:57:23.532909"
+}

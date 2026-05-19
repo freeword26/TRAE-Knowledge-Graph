@@ -1,0 +1,15 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\概率论\\随机变量\\条件分布.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "tags:",
+    "数学",
+    "\"[[---随机变量---]]\"",
+    "条件概率分布",
+    "Conditional Probability Distribution",
+    "Cyletix",
+    "设(X,Y)是二维离散随机变量, 随机变量Y 在条件{X =x}下的条件概率分布是指当已知X 的取值为某个特定值x之时，Y 的概率分布。 "
+  ],
+  "extracted_at": "2026-01-14T05:24:30.854753"
+}

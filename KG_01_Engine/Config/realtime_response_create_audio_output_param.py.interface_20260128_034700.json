@@ -1,0 +1,10 @@
+{
+  "file": "venv\\Lib\\site-packages\\openai\\types\\realtime\\realtime_response_create_audio_output_param.py",
+  "type": "python",
+  "functions": [],
+  "classes": [
+    "Output",
+    "RealtimeResponseCreateAudioOutputParam"
+  ],
+  "extracted_at": "2026-01-14T05:24:48.276257"
+}

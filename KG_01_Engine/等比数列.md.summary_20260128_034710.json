@@ -1,0 +1,20 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\Other\\初等数学\\等比数列.md",
+  "type": "document",
+  "headings": [
+    "性质",
+    "等比数列的前n项和"
+  ],
+  "key_points": [
+    "tags:",
+    "数学",
+    "公式",
+    "\"[[-初等数学-]]\"",
+    "Cyletix",
+    "GPT-4",
+    "等比数列每一项与其前一项之比为常数，这个常数称为公比。",
+    "当公比 $r \\neq 1$ 时：$$S_n = a \\frac{1 - r^n}{1 - r}$$",
+    "当公比 $r = 1$ 时，所有项都等于首项 $a$，因此：$S_n = n \\cdot a$"
+  ],
+  "extracted_at": "2026-01-14T05:24:28.530504"
+}

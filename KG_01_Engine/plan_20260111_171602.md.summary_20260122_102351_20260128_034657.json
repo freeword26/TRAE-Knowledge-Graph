@@ -1,0 +1,18 @@
+{
+  "file": ".trae\\documents\\plan_20260111_171602.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "将用户提供的Markdown文档保存到`./storage/obsidian/arguments/business/`目录",
+    "文件名：`math_formula_guide.md`",
+    "确保文档格式符合Obsidian标准",
+    "检查并更新`./storage/obsidian/.index.json`文件",
+    "添加新文档的索引信息，包括标题、路径和标签",
+    "确认文档已成功存储到正确位置",
+    "验证文件格式和内容完整性",
+    "直接创建Markdown文件，使用用户提供的完整内容",
+    "确保文件路径符合系统的Obsidian存储结构",
+    "不修改文档内容，保持用户提供的完整格式"
+  ],
+  "extracted_at": "2026-01-14T10:57:09.698762"
+}

@@ -1,0 +1,15 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\_assets_\\todo\\格式问题.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "tags:",
+    "todo",
+    "- [ ] 文件内部标题等级整理",
+    "[ ] 标题格式统一",
+    "[x] 目录链接层级整理",
+    "[ ] 旧版文章类内容拆解为词条",
+    "[x] 使用块引用重构文章"
+  ],
+  "extracted_at": "2026-01-14T05:24:29.203471"
+}

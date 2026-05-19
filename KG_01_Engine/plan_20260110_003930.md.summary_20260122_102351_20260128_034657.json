@@ -1,0 +1,28 @@
+{
+  "file": ".trae\\documents\\plan_20260110_003930.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "**领域特定顶点标签**：",
+    "创建 `Aesthetic_Concept`（美学概念）顶点标签",
+    "创建 `Business_Entity`（商业实体）顶点标签",
+    "创建 `Neuro_Node`（神经科学节点）顶点标签",
+    "保留通用 `Concept` 标签作为基础",
+    "**关系性质分类**：",
+    "创建 `is_derived_from`（逻辑衍生）边标签",
+    "创建 `perceived_by`（神经感知）边标签",
+    "创建 `applied_in`（商业应用）边标签",
+    "增强现有 `RELATED_TO` 边标签，添加 `relationship_type` 属性",
+    "**Secondary Index**：",
+    "为所有顶点标签的 `id`、`name`、`domain` 字段创建范围索引",
+    "为关系标签的 `strength`、`confidence` 字段创建排序索引",
+    "**Search Index**：",
+    "为需要模糊搜索的文本字段（如 `name`、`description`）创建全文索引",
+    "集成 ElasticSearch 实现高级文本搜索功能",
+    "**统一属性结构**：确保所有领域特定标签共享核心属性结构",
+    "**扩展机制**：为每个领域标签添加领域特定的扩展属性",
+    "**兼容性**：保持与现有代码的向后兼容性",
+    "**查询方法优化**："
+  ],
+  "extracted_at": "2026-01-14T10:57:09.633373"
+}

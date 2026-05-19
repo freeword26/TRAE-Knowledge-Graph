@@ -1,0 +1,16 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\概率论\\概率论基础\\条件概率.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "tags:",
+    "数学",
+    "\"[[---概率论基础---]]\"",
+    "Cyletix",
+    "在事件B发生的条件下, 发生事件A的概率, 通过A和B的概率计算, 可以使用集合概念来理解. ",
+    "$P(A|B)$为条件概率",
+    "$P(A\\cap B)$为$A$, $B$同时发生的概率, 也就是$AB$的交集",
+    "$P(B)$为独立于$A$的事件$B$ "
+  ],
+  "extracted_at": "2026-01-14T10:57:23.658367"
+}

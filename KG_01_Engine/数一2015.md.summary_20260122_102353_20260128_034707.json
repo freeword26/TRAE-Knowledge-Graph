@@ -1,0 +1,28 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\Other\\例题\\高数1真题\\数一2015.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "tags:",
+    "数学",
+    "例题",
+    "真题",
+    "#Legacy_Draft: 一、选择题 ",
+    "答 应选 (C).",
+    "$f^{\\prime \\prime}(x)$ 的零点有 2 个",
+    "$A$ 点两侧 $f^{\\prime \\prime}(x)$ 恒正, 所对应的点不是 $y=f(x)$ 的拐点. ",
+    "$B$ 点两侧 $f^{\\prime \\prime}(x)$ 异号, 所对应的点是 $y=f(x)$ 的拐点.",
+    "虽然 $f^{\\prime \\prime}(0)$ 不存在, 但点 $x=0$ 两侧 $f^{\\prime \\prime}(x)$ 异号, 因而 $(0, f(0))$ 是 $y=f(x)$ 的拐点.",
+    "因此共有 2 个拐点.",
+    "答 应选(A).",
+    "本题主要考查微分方程的解的概念.",
+    "已知微分方程的一个特解，要求原方程的系数。",
+    "可以直接将解代入原方程，然后比较等式两端的系数求出未知参数。",
+    "$\\displaystyle y =\\frac{1}{2} e^{2 x}+\\left(x-\\frac{1}{3}\\right) e^x$",
+    "$\\displaystyle  y^{\\prime}=\\frac{1}{2} \\cdot 2 \\cdot e^{2 x}+e^x+\\left(x-\\frac{1}{3}\\right) \\cdot e^x =e^{2 x}+\\left(x+\\frac{2}{3}\\right) e^x$",
+    "$\\displaystyle   y^{\\prime \\prime}  =2 e^{2 x}+e^x+\\left(x+\\frac{2}{3}\\right) e^x=2 e^{2 x}+\\left(x+\\frac{5}{3}\\right) e^x$",
+    "将上面求的$y\\text{，}y'\\text{，}y''$代入 $y^{\\prime \\prime}+a y^{\\prime}+b y=c \\mathrm{e}^x$ 中",
+    "$\\displaystyle 2 e^{2 x}+\\left(x+\\frac{5}{3}\\right) e^x+a e^{2 x}+a\\left(x+\\frac{2}{3}\\right) e^x+\\frac{b}{2} e^{2 x}+b\\left(x-\\frac{1}{3}\\right) e^x=ce^x$"
+  ],
+  "extracted_at": "2026-01-14T10:57:19.406583"
+}

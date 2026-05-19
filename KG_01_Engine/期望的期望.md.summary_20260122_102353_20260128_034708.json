@@ -1,0 +1,13 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\概率论\\随机变量函数\\期望的期望.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "tags:",
+    "数学",
+    "\"[[---随机变量函数---]]\"",
+    "计算 $E[E[X]]$ 时，首先需要理解两个概念：条件期望和全概率期望。设 $X$ 是一个随机变量，$E[X]$ 是 $X$ 的期望。",
+    "#Legacy_Draft: 1. 证明 $E[E[X]] = E[X]$"
+  ],
+  "extracted_at": "2026-01-14T10:57:23.713027"
+}

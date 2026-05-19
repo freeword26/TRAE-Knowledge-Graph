@@ -1,0 +1,11 @@
+// 永久保留 [KEEP]
+{
+  "file": "venv\\Lib\\site-packages\\openai\\types\\beta\\threads\\runs\\code_interpreter_output_image.py",
+  "type": "python",
+  "functions": [],
+  "classes": [
+    "Image",
+    "CodeInterpreterOutputImage"
+  ],
+  "extracted_at": "2026-01-14T05:24:46.102994"
+}

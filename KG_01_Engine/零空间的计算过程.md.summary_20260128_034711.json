@@ -1,0 +1,20 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\线性代数\\线性空间\\零空间的计算过程.md",
+  "type": "document",
+  "headings": [
+    "问题描述",
+    "过程分析",
+    "结论"
+  ],
+  "key_points": [
+    "tags:",
+    "数学",
+    "计算",
+    "\"[[---线性空间---]]\"",
+    "## 问题描述",
+    "3x_3",
+    "3t",
+    "3t \\\\ s \\\\ t \\end{bmatrix} = s \\begin{bmatrix} -2 \\\\ 1 \\\\ 0 \\end{bmatrix} + t \\begin{bmatrix} -3 \\\\ 0 \\\\ 1 \\end{bmatrix}"
+  ],
+  "extracted_at": "2026-01-14T05:24:31.661643"
+}

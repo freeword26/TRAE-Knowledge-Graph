@@ -1,0 +1,11 @@
+// 永久保留 [KEEP]
+{
+  "file": "venv\\Lib\\site-packages\\trio\\_core\\_generated_instrumentation.py",
+  "type": "python",
+  "functions": [
+    "add_instrument",
+    "remove_instrument"
+  ],
+  "classes": [],
+  "extracted_at": "2026-01-14T05:25:26.491809"
+}

@@ -1,0 +1,9 @@
+// 永久保留 [KEEP]
+{
+  "graph_search": {
+    "max_depth": 3,
+    "max_results": 20,
+    "timeout": 2000,
+    "cache_size": 1000
+  }
+}

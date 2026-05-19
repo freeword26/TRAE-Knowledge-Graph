@@ -1,0 +1,24 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\Other\\例题\\九州過去問\\R06-C-問2.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "tags:",
+    "数学",
+    "例题",
+    "過去問",
+    "\"[[R06ist]]\"",
+    "Cyletix",
+    "#Legacy_Draft: 問2",
+    "(1, 0) & \\text{if } a[i] = \\leftarrow \\\\",
+    "(0, 1) & \\text{if } a[i] = \\downarrow",
+    "1]$ が成り立つことと定義する。すなわち，往復的な文字列 $a$ に おいては，後進ステップ i による $p[i − 1]$ から $p[i]$ への遷移は，i に対応する前進ステッ プ $i_0$ による $p[i_0 − 1]$ から $p[i_0]$ への遷移を逆にたどるものとなっている．往復的で $f(a)$ の最後の要素が原点であるような文字列 a からなる言語",
+    "$a_1 = \\uparrow \\uparrow \\downarrow \\rightarrow \\downarrow \\uparrow \\leftarrow \\downarrow$  ",
+    "$a_2 = \\rightarrow \\rightarrow \\leftarrow \\leftarrow \\leftarrow \\uparrow \\downarrow \\rightarrow$  ",
+    "$a_3 = \\downarrow \\leftarrow \\uparrow \\rightarrow$  ",
+    "$a_4 = \\leftarrow \\uparrow \\uparrow \\downarrow \\leftarrow \\rightarrow \\downarrow \\leftarrow \\downarrow \\uparrow$  ",
+    "(s0);",
+    "(s0);"
+  ],
+  "extracted_at": "2026-01-14T10:57:17.641514"
+}

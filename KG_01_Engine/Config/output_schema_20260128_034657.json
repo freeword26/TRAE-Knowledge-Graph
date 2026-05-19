@@ -1,0 +1,121 @@
+{
+  "version": "1.0",
+  "project": "Project_A",
+  "agent": "Agent3",
+  "domain": "软件开发",
+  
+  "role_output_schemas": {
+    "system_manager": {
+      "required_fields": ["project_id", "phase", "resource_allocation", "dependency_graph", "status"],
+      "validation_rules": [
+        "resource_allocation.total_budget > 0",
+        "phase in ['需求分析', '架构设计', '实施监控', '测试验证', '部署上线', '维护优化']",
+        "status in ['planning', 'in_progress', 'completed', 'delayed']"
+      ],
+      "output_formats": ["JSON", "Markdown", "CSV"],
+      "example": {
+        "project_id": "PROJ-A-001",
+        "phase": "需求分析",
+        "resource_allocation": {
+          "total_budget": 100000,
+          "team_size": 5,
+          "duration": 30
+        },
+        "dependency_graph": "<graphviz code>",
+        "status": "in_progress"
+      }
+    },
+    
+    "mentor": {
+      "required_fields": ["team_id", "cognitive_blindspots", "learning_curve", "output_rhythm"],
+      "validation_rules": [
+        "len(cognitive_blindspots) > 0",
+        "learning_curve.improvement_rate > 0",
+        "output_rhythm.frequency > 0"
+      ],
+      "output_formats": ["JSON", "Markdown"],
+      "example": {
+        "team_id": "TEAM-A-001",
+        "cognitive_blindspots": ["微服务架构", "容器编排"],
+        "learning_curve": {
+          "improvement_rate": 0.85,
+          "projected_mastery_date": "2026-03-31"
+        },
+        "output_rhythm": {
+          "frequency": "daily",
+          "batch_size": 5
+        }
+      }
+    },
+    
+    "business_expert": {
+      "required_fields": ["module_id", "roi_estimate", "tech_debt_risk", "investment_return_period"],
+      "validation_rules": [
+        "roi_estimate > 0",
+        "tech_debt_risk in ['low', 'medium', 'high']",
+        "investment_return_period > 0"
+      ],
+      "output_formats": ["JSON", "Excel", "Markdown"],
+      "example": {
+        "module_id": "MOD-A-001",
+        "roi_estimate": 1.85,
+        "tech_debt_risk": "medium",
+        "investment_return_period": 12
+      }
+    },
+    
+    "math_professor": {
+      "required_fields": ["model_id", "logic_consistency", "mathematical_model", "boundary_conditions"],
+      "validation_rules": [
+        "logic_consistency in ['valid', 'invalid', 'partial']",
+        "len(mathematical_model) > 0",
+        "len(boundary_conditions) > 0"
+      ],
+      "output_formats": ["JSON", "LaTeX", "Markdown"],
+      "example": {
+        "model_id": "MATH-A-001",
+        "logic_consistency": "valid",
+        "mathematical_model": "<LaTeX formula>",
+        "boundary_conditions": ["n > 0", "time < 1000"]
+      }
+    },
+    
+    "learning_hacker": {
+      "required_fields": ["script_id", "automation_level", "skill_path", "reduction_strategy"],
+      "validation_rules": [
+        "automation_level in ['low', 'medium', 'high']",
+        "len(skill_path) > 0",
+        "len(reduction_strategy) > 0"
+      ],
+      "output_formats": ["JSON", "Python", "Markdown"],
+      "example": {
+        "script_id": "SCRIPT-A-001",
+        "automation_level": "high",
+        "skill_path": ["Python基础", "自动化脚本", "测试驱动开发"],
+        "reduction_strategy": "使用模板生成脚本框架"
+      }
+    },
+    
+    "humanities_scholar": {
+      "required_fields": ["term_id", "standardized_term", "philosophical_framework", "ethical_considerations"],
+      "validation_rules": [
+        "len(standardized_term) > 0",
+        "len(philosophical_framework) > 0",
+        "len(ethical_considerations) > 0"
+      ],
+      "output_formats": ["JSON", "Markdown", "CSV"],
+      "example": {
+        "term_id": "TERM-A-001",
+        "standardized_term": "微服务架构",
+        "philosophical_framework": "模块化设计哲学",
+        "ethical_considerations": ["数据隐私保护", "系统可靠性"]
+      }
+    }
+  },
+  
+  "global_validation_rules": [
+    "所有输出必须包含创建时间和创建者",
+    "所有输出必须遵循公司风格指南",
+    "禁止使用绝对化用语（如'最佳'、'第一'）"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\Other\\例题\\九州過去問\\R05-B-問1.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "tags:",
+    "数学",
+    "例题",
+    "過去問",
+    "\"[[R05ist]]\"",
+    "Cyletix",
+    "#Legacy_Draft: 問1",
+    "\\frac{1}{2}",
+    "\\log a \\right) \\, dy $$",
+    "\\log a \\int_{0}^{1} y \\, dy \\right) $$",
+    "\\int \\frac{y^2}{2} \\cdot \\frac{1}{y} \\, dy $$",
+    "\\frac{1}{2} \\int y \\, dy $$",
+    "\\frac{y^2}{4} $$",
+    "\\frac{1}{4} \\right] - 0 = \\frac{\\log 2}{2} - \\frac{1}{4} $$",
+    "\\frac{1}{4} - \\log a \\cdot \\frac{1}{2} \\right) $$",
+    "\\frac{1}{4} - \\frac{\\log a}{2} \\right) $$",
+    "\\frac{1}{2} $$"
+  ],
+  "extracted_at": "2026-01-14T10:57:17.383681"
+}

@@ -1,0 +1,12 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\微积分\\积分\\第二类换元法.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "tags: ",
+    "数学",
+    "\"[[---积分---]]\"",
+    "第二类换元法的主要思路是将 $dx$ 换元后里面的内容提取到外面, 得到容易求得的积分后再将变量换回$x$. "
+  ],
+  "extracted_at": "2026-01-14T10:57:23.284369"
+}

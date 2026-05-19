@@ -1,0 +1,16 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\微积分\\导数\\乘法定则.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "tags:",
+    "数学",
+    "\"[[---导数---]]\"",
+    "积定则",
+    "莱布尼兹法则",
+    "乘积法则",
+    "Cyletix",
+    "$$\\frac{d}{dx}\\left[f(x)g(x)\\right] = f'(x)g(x) + f(x)g'(x)$$"
+  ],
+  "extracted_at": "2026-01-14T05:24:29.425749"
+}

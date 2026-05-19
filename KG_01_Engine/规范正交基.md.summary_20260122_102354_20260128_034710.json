@@ -1,0 +1,17 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\线性代数\\向量组\\规范正交基.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "tags:",
+    "数学",
+    "\"[[---向量组---]]\"",
+    "Orthonormal Basis",
+    "Cyletix",
+    "GPT-4",
+    "规范正交基是指在一个内积空间中，由一组规范正交向量构成的基。这组向量不仅两两正交，而且每个向量的[[范数]]均为1。规范正交基使得向量的表示、投影和变换都变得更加简洁和易于计算。",
+    "计算$u_k = v_k - \\sum_{j=1}^{k-1} \\text{proj}_{u_j} v_k$，其中$\\text{proj}_{u_j} v_k$表示$v_k$在$u_j$方向上的投影。",
+    "归一化$u_k$得到$e_k = \\frac{u_k}{\\| u_k \\|}$。"
+  ],
+  "extracted_at": "2026-01-14T10:57:23.806895"
+}

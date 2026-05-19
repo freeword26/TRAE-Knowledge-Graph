@@ -1,0 +1,9 @@
+{
+  "file": "venv\\Lib\\site-packages\\openai\\types\\beta\\threads\\runs\\code_interpreter_logs.py",
+  "type": "python",
+  "functions": [],
+  "classes": [
+    "CodeInterpreterLogs"
+  ],
+  "extracted_at": "2026-01-14T05:24:46.100248"
+}

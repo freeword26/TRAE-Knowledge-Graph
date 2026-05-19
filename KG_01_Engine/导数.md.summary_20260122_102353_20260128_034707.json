@@ -1,0 +1,28 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\微积分\\导数\\导数.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "tags:",
+    "数学",
+    "\"[[---微分---]]\"",
+    "Derivative",
+    "Derivative Function",
+    "导函数",
+    "微商",
+    "Cyletix",
+    "Gemini",
+    "#Legacy_Draft: 简介",
+    "| :--- | :--- |",
+    "f(x)}{h}",
+    "f(x_0)}{\\Delta x}",
+    "f(x_0)}{x - x_0}",
+    "**左导数**: $\\displaystyle f'_{-}(x_0) = \\lim_{x \\to x_0^-} \\frac{f(x) - f(x_0)}{x - x_0}$",
+    "**右导数**: $\\displaystyle f'_{+}(x_0) = \\lim_{x \\to x_0^+} \\frac{f(x) - f(x_0)}{x - x_0}$",
+    "**在一点的导数** $f'(x_0)$ 是函数曲线 $y=f(x)$ 在点 $(x_0, f(x_0))$ 处**切线的斜率**。",
+    "**导函数** $f'(x)$ 描述了曲线上每一点切线斜率的变化情况。",
+    "**瞬时速度**是位移对时间的导数。",
+    "**瞬时加速度**是速度对时间的导数。"
+  ],
+  "extracted_at": "2026-01-14T10:57:23.025867"
+}

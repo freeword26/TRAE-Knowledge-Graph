@@ -1,0 +1,21 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\_assets_\\Callouts\\Callouts语法.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    ">[!abstract] Abstract",
+    ">[!info] Info",
+    ">[!todo] Todo",
+    ">[!tip] Tip",
+    ">[!success] Success",
+    ">[!question] Question",
+    ">[!warning] Warning",
+    ">[!failure] Failure",
+    ">[!danger] Danger",
+    ">[!bug] Bug",
+    ">[!example] Example",
+    ">[!quote]",
+    "#Legacy_Draft: 更多"
+  ],
+  "extracted_at": "2026-01-14T10:57:22.827328"
+}

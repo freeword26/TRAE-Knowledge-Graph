@@ -1,0 +1,28 @@
+{
+  "file": "open-notebook\\auto_execution_prompt.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "构建一个功能完整的在线笔记本应用",
+    "实现富文本编辑、Markdown支持、AI辅助功能",
+    "优化系统性能和用户体验",
+    "确保项目可以通过Docker容器化部署",
+    "**后端**：FastAPI、Python、SQLite（带连接池）",
+    "**前端**：HTML、CSS、JavaScript、TinyMCE富文本编辑器",
+    "**AI集成**：OpenAI API",
+    "**部署**：Docker、Docker Compose",
+    "确保数据库连接池正常工作",
+    "优化API响应时间",
+    "实现完善的错误处理",
+    "确保AI功能稳定运行",
+    "确保TinyMCE富文本编辑器正常工作",
+    "实现响应式设计",
+    "优化前端资源加载速度",
+    "确保Markdown支持完整",
+    "优化AI模型调用",
+    "实现合理的错误处理和 fallback 机制",
+    "确保AI响应速度和质量",
+    "优化Dockerfile和docker-compose配置"
+  ],
+  "extracted_at": "2026-01-14T10:57:25.128966"
+}

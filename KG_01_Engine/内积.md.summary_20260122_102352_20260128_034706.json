@@ -1,0 +1,21 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\微积分\\解析几何\\内积.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "tags:",
+    "数学",
+    "\"[[向量运算]]\"",
+    "点积",
+    "数量积",
+    "标量积",
+    "Dot Product",
+    "Scalar Product",
+    "Cyletix",
+    "#Legacy_Draft: 内积",
+    "交换律: $[x,y]=[y,x]$",
+    "与实数的结合律: $[\\lambda x,y]=\\lambda[x,y]$ ",
+    "与向量加法的分配律: $[x+y,z]=[x,z]+[y,z]$"
+  ],
+  "extracted_at": "2026-01-14T10:57:23.353435"
+}

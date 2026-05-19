@@ -1,0 +1,86 @@
+{
+  "export_result": {
+    "success": false,
+    "exported_assets": 0,
+    "failed_assets": 19,
+    "errors": [
+      {
+        "asset_id": null,
+        "error": "write() argument must be str, not bytes"
+      },
+      {
+        "asset_id": null,
+        "error": "write() argument must be str, not bytes"
+      },
+      {
+        "asset_id": null,
+        "error": "write() argument must be str, not bytes"
+      },
+      {
+        "asset_id": null,
+        "error": "write() argument must be str, not bytes"
+      },
+      {
+        "asset_id": null,
+        "error": "write() argument must be str, not bytes"
+      },
+      {
+        "asset_id": null,
+        "error": "write() argument must be str, not bytes"
+      },
+      {
+        "asset_id": null,
+        "error": "write() argument must be str, not bytes"
+      },
+      {
+        "asset_id": null,
+        "error": "write() argument must be str, not bytes"
+      },
+      {
+        "asset_id": null,
+        "error": "write() argument must be str, not bytes"
+      },
+      {
+        "asset_id": null,
+        "error": "write() argument must be str, not bytes"
+      },
+      {
+        "asset_id": null,
+        "error": "write() argument must be str, not bytes"
+      },
+      {
+        "asset_id": null,
+        "error": "write() argument must be str, not bytes"
+      },
+      {
+        "asset_id": null,
+        "error": "write() argument must be str, not bytes"
+      },
+      {
+        "asset_id": null,
+        "error": "write() argument must be str, not bytes"
+      },
+      {
+        "asset_id": null,
+        "error": "write() argument must be str, not bytes"
+      },
+      {
+        "asset_id": null,
+        "error": "write() argument must be str, not bytes"
+      },
+      {
+        "asset_id": null,
+        "error": "write() argument must be str, not bytes"
+      },
+      {
+        "asset_id": null,
+        "error": "write() argument must be str, not bytes"
+      },
+      {
+        "asset_id": null,
+        "error": "write() argument must be str, not bytes"
+      }
+    ]
+  },
+  "vault_path": "./obsidian_vault"
+}

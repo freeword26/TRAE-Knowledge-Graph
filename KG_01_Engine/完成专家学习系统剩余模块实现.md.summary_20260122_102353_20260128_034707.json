@@ -1,0 +1,28 @@
+{
+  "file": ".trae\\documents\\完成专家学习系统剩余模块实现.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "**文件**: `src/skill_tree_layer/skill_tree_manager.py`",
+    "**功能**:",
+    "技能树构建与管理",
+    "基于知识图谱的技能关系分析",
+    "学习路径生成与推荐",
+    "技能水平评估",
+    "个性化学习计划制定",
+    "**文件**: `src/agent_layer/agent_manager.py`",
+    "**功能**:",
+    "自动化知识获取与更新",
+    "知识库维护与优化",
+    "个性化学习建议生成",
+    "知识图谱质量监控",
+    "异常检测与处理",
+    "**文件**:",
+    "`requirements.txt`: 依赖管理",
+    "`setup.py`: 安装配置",
+    "`docker-compose.yml`: 容器化部署",
+    "`tests/`: 测试用例",
+    "`docs/`: 文档"
+  ],
+  "extracted_at": "2026-01-14T10:57:10.366785"
+}

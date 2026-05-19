@@ -1,0 +1,85 @@
+// 永久保留 [KEEP]
+{
+    "audit_id": "audit_20260113044440",
+    "timestamp": "2026-01-13T04:44:40.771705",
+    "theory_title": "测试理论 - conflicting",
+    "overall_score": 0.6399999999999999,
+    "status": "REJECTED",
+    "analyses": {
+        "logical_consistency": {
+            "consistency_score": 0.5,
+            "cycles": [],
+            "contradictions": [
+                {
+                    "argument1": 0,
+                    "argument2": 1,
+                    "conflict_type": "提高/降低",
+                    "point1": "增加价格会提高企业利润",
+                    "point2": "降低价格会增加市场份额"
+                },
+                {
+                    "argument1": 0,
+                    "argument2": 2,
+                    "conflict_type": "增加/减少",
+                    "point1": "增加价格会提高企业利润",
+                    "point2": "提高价格会减少销售量，从而降低利润"
+                },
+                {
+                    "argument1": 0,
+                    "argument2": 2,
+                    "conflict_type": "提高/降低",
+                    "point1": "增加价格会提高企业利润",
+                    "point2": "提高价格会减少销售量，从而降低利润"
+                },
+                {
+                    "argument1": 1,
+                    "argument2": 2,
+                    "conflict_type": "增加/减少",
+                    "point1": "降低价格会增加市场份额",
+                    "point2": "提高价格会减少销售量，从而降低利润"
+                },
+                {
+                    "argument1": 1,
+                    "argument2": 2,
+                    "conflict_type": "提高/降低",
+                    "point1": "降低价格会增加市场份额",
+                    "point2": "提高价格会减少销售量，从而降低利润"
+                }
+            ],
+            "logical_graph_size": 3,
+            "status": "INCONSISTENT"
+        },
+        "originality": {
+            "originality_score": 1.0,
+            "similarity_score": 0.0,
+            "status": "ORIGINAL"
+        },
+        "quality": {
+            "quality_score": 0.475,
+            "dimensions": {
+                "logical_completeness": 0.7,
+                "explanatory_power": 0.0,
+                "falsifiability": 0.0,
+                "practical_value": 1.0,
+                "cross_domain_value": 1.0
+            },
+            "status": "LOW_QUALITY"
+        },
+        "conflicts": {
+            "conflicts": [],
+            "conflict_count": 0,
+            "severity": "NONE",
+            "status": "CONFLICT_FREE"
+        }
+    },
+    "recommendations": [
+        "解决逻辑矛盾，确保论点之间无冲突",
+        "增强解释力，提供更详细的推理过程和依据",
+        "提高可证伪性，明确理论的验证方法和边界条件"
+    ],
+    "theory_summary": {
+        "argument_count": 3,
+        "anchor_count": 3,
+        "domain": "business"
+    }
+}

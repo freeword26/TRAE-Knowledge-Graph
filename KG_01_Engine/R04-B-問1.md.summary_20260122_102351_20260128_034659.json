@@ -1,0 +1,28 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\Other\\例题\\九州過去問\\R04-B-問1.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "tags:",
+    "数学",
+    "例题",
+    "過去問",
+    "\"[[R04ist]]\"",
+    "Cyletix",
+    "#Legacy_Draft: 問1 ",
+    "Y_i|",
+    "Y_i|",
+    "#Legacy_Draft: o1",
+    "输入字母表：$X = \\{0,1\\}^k$",
+    "输出字母表：$Y = \\{0,1\\}^k$",
+    "信道的传输概率定义为  ",
+    "Y_i \\rvert.",
+    "#Legacy_Draft: 思路解析",
+    "H(Y \\mid X).",
+    "**(a) 计算 $H(Y)$：**  ",
+    "**(b) 计算 $H(Y \\mid X)$：**  ",
+    "**(c) 因此 $I(X;Y)$：**  ",
+    "H(Y \\mid X) \\;=\\; k - \\log_2(k)."
+  ],
+  "extracted_at": "2026-01-14T10:57:17.205989"
+}

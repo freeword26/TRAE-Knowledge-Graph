@@ -1,0 +1,25 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\Other\\例题\\九州過去問\\R05-C-問1.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "tags:",
+    "数学",
+    "例题",
+    "過去問",
+    "\"[[R05ist]]\"",
+    "Cyletix",
+    "#Legacy_Draft: 問1",
+    "#Legacy_Draft: o1",
+    "#Legacy_Draft: DeepSeekV3",
+    "**Base case ($n=1$):** If $n=1$, either $k=1, l=0$ or $k=0, l=1$. In both cases, the sum of rewards is $0$, which equals $kl$.",
+    "**Inductive hypothesis:** Assume that for any sequence of $m$ draws with $k' + l' = m$, the sum of rewards is $k' \\cdot l'$.",
+    "**Inductive step ($n = m + 1$):**",
+    "If the first ball drawn is white, $p_1 = l$, and the remaining balls are $k-1$ white and $l$ red. By the induction hypothesis, the sum of the next $m$ rewards is $(k-1) \\cdot l$. Thus, the total sum is $l + (k-1) \\cdot l = k \\cdot l$.",
+    "If the first ball drawn is red, $p_1 = k$, and the remaining balls are $k$ white and $l-1$ red. By the induction hypothesis, the sum of the next $m$ rewards is $k \\cdot (l-1)$. Thus, the total sum is $k + k \\cdot (l-1) = k \\cdot l$.",
+    "**Part (1):** The DFA is correct.",
+    "**Part (2):** The DFA is correct.",
+    "**Part (3):** The proof is valid but required a more detailed explanation for the induction step, which has been provided above."
+  ],
+  "extracted_at": "2026-01-14T10:57:17.415923"
+}

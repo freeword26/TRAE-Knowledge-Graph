@@ -1,0 +1,17 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\Other\\复分析\\复数表示为极坐标形式.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "tags:",
+    "数学",
+    "\"[[--复分析--]]\"",
+    "要将任意复数 $z = x + iy$ 转换为极坐标形式 $z = r(\\cos \\theta + i\\sin \\theta)$ 或 $z = re^{i\\theta}$, 需要进行以下步骤: ",
+    "当 $x > 0$ 且 $y \\geq 0$ 时, $\\theta = \\tan^{-1}\\left(\\frac{y}{x}\\right)$",
+    "当 $x < 0$ 时, $\\theta = \\tan^{-1}\\left(\\frac{y}{x}\\right) + \\pi$",
+    "当 $x > 0$ 且 $y < 0$ 时, $\\theta = \\tan^{-1}\\left(\\frac{y}{x}\\right)$ (结果为负角度) ",
+    "当 $x = 0$ 且 $y > 0$ 时, $\\theta = \\frac{\\pi}{2}$",
+    "当 $x = 0$ 且 $y < 0$ 时, $\\theta = -\\frac{\\pi}{2}$"
+  ],
+  "extracted_at": "2026-01-14T10:57:20.571466"
+}

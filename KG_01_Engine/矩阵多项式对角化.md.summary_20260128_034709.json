@@ -1,0 +1,17 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\Other\\例题\\矩阵多项式对角化.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "tags:",
+    "例题",
+    "\"[[相似矩阵]]\"",
+    "Cyletix",
+    "化简矩阵多项式 $A^5 - 6A^4 - 3A^3 + 17A^2 - A + 19E$，其中 $A$ 是一个可以对角化的矩阵，$E$ 是单位矩阵。",
+    "6A^4 - 3A^3 + 17A^2 - A + 19E$ 应用于 $A$ 的对角化形式：",
+    "6\\lambda_i^4 - 3\\lambda_i^3 + 17\\lambda_i^2 - \\lambda_i + 19",
+    "6\\lambda_i^4 - 3\\lambda_i^3 + 17\\lambda_i^2 - \\lambda_i + 19$。",
+    "6A^4 - 3A^3 + 17A^2 - A + 19E$。"
+  ],
+  "extracted_at": "2026-01-14T05:24:27.287157"
+}

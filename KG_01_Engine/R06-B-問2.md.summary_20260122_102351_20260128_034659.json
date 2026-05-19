@@ -1,0 +1,28 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\Other\\例题\\九州過去問\\R06-B-問2.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "tags:",
+    "数学",
+    "例题",
+    "過去問",
+    "\"[[R06ist]]\"",
+    "Cyletix",
+    "#Legacy_Draft: 【問2】  ",
+    "b",
+    "#Legacy_Draft: DeepSeekV3",
+    "\\alpha) p_2(x)$ で表される。ここで、$\\alpha \\in [0, 1]$ である。一様分布 $u$ とのKLダイバージェンス $D(u \\| q)$ を最小化する $\\alpha$ を求める。",
+    "\\alpha) \\cdot 0 = \\alpha, \\\\",
+    "\\alpha) \\cdot b = (1 - \\alpha)b, \\\\",
+    "\\alpha) \\cdot (1 - b) = (1 - \\alpha)(1 - b).",
+    "\\frac{1}{3} \\sum_{x \\in X} \\log q(x).",
+    "\\alpha)b \\cdot (1 - \\alpha)(1 - b) \\right) = \\log \\left( \\alpha (1 - \\alpha)^2 b(1 - b) \\right).",
+    "b)$ を無視すると、最大化対象は $\\alpha (1 - \\alpha)^2$ となる。",
+    "\\alpha)^2$ の微分は：",
+    "\\alpha)^2 - 2\\alpha(1 - \\alpha) = (1 - \\alpha)(1 - 3\\alpha).",
+    "b).",
+    "b)."
+  ],
+  "extracted_at": "2026-01-14T10:57:17.595928"
+}

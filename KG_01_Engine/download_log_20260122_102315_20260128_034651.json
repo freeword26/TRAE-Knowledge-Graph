@@ -1,0 +1,570 @@
+// 永久保留 [KEEP]
+{
+  "timestamp": "2025-12-31 23:28:28",
+  "total_emojis": 80,
+  "success_count": 0,
+  "failed_count": 80,
+  "success_rate": "0.0%",
+  "results": [
+    {
+      "emoji": "😆",
+      "filename": null,
+      "source": "twemoji",
+      "error": "HTTPSConnectionPool(host='cdn.jsdelivr.net', port=443): Max retries exceeded with url: /npm/twemoji@14.0.2/assets/72x72/1f606.png (Caused by ConnectTimeoutError(<HTTPSConnection(host='cdn.jsdelivr.net', port=443) at 0x1d15eff9580>, 'Connection to cdn.jsdelivr.net timed out. (connect timeout=10)'))",
+      "status": "error"
+    },
+    {
+      "emoji": "😃",
+      "filename": null,
+      "source": "twemoji",
+      "error": "HTTPSConnectionPool(host='cdn.jsdelivr.net', port=443): Max retries exceeded with url: /npm/twemoji@14.0.2/assets/72x72/1f603.png (Caused by ConnectTimeoutError(<HTTPSConnection(host='cdn.jsdelivr.net', port=443) at 0x1d15eff9400>, 'Connection to cdn.jsdelivr.net timed out. (connect timeout=10)'))",
+      "status": "error"
+    },
+    {
+      "emoji": "😀",
+      "filename": null,
+      "source": "twemoji",
+      "error": "HTTPSConnectionPool(host='cdn.jsdelivr.net', port=443): Max retries exceeded with url: /npm/twemoji@14.0.2/assets/72x72/1f600.png (Caused by ConnectTimeoutError(<HTTPSConnection(host='cdn.jsdelivr.net', port=443) at 0x1d15eff8ec0>, 'Connection to cdn.jsdelivr.net timed out. (connect timeout=10)'))",
+      "status": "error"
+    },
+    {
+      "emoji": "😁",
+      "filename": null,
+      "source": "twemoji",
+      "error": "HTTPSConnectionPool(host='cdn.jsdelivr.net', port=443): Max retries exceeded with url: /npm/twemoji@14.0.2/assets/72x72/1f601.png (Caused by ConnectTimeoutError(<HTTPSConnection(host='cdn.jsdelivr.net', port=443) at 0x1d15eff9280>, 'Connection to cdn.jsdelivr.net timed out. (connect timeout=10)'))",
+      "status": "error"
+    },
+    {
+      "emoji": "😄",
+      "filename": null,
+      "source": "twemoji",
+      "error": "HTTPSConnectionPool(host='cdn.jsdelivr.net', port=443): Max retries exceeded with url: /npm/twemoji@14.0.2/assets/72x72/1f604.png (Caused by ConnectTimeoutError(<HTTPSConnection(host='cdn.jsdelivr.net', port=443) at 0x1d15eff9010>, 'Connection to cdn.jsdelivr.net timed out. (connect timeout=10)'))",
+      "status": "error"
+    },
+    {
+      "emoji": "🤣",
+      "filename": null,
+      "source": "twemoji",
+      "error": "HTTPSConnectionPool(host='cdn.jsdelivr.net', port=443): Max retries exceeded with url: /npm/twemoji@14.0.2/assets/72x72/1f923.png (Caused by ConnectTimeoutError(<HTTPSConnection(host='cdn.jsdelivr.net', port=443) at 0x1d15c77b620>, 'Connection to cdn.jsdelivr.net timed out. (connect timeout=10)'))",
+      "status": "error"
+    },
+    {
+      "emoji": "😂",
+      "filename": null,
+      "source": "twemoji",
+      "error": "HTTPSConnectionPool(host='cdn.jsdelivr.net', port=443): Max retries exceeded with url: /npm/twemoji@14.0.2/assets/72x72/1f602.png (Caused by ConnectTimeoutError(<HTTPSConnection(host='cdn.jsdelivr.net', port=443) at 0x1d15effa120>, 'Connection to cdn.jsdelivr.net timed out. (connect timeout=10)'))",
+      "status": "error"
+    },
+    {
+      "emoji": "😊",
+      "filename": null,
+      "source": "twemoji",
+      "error": "HTTPSConnectionPool(host='cdn.jsdelivr.net', port=443): Max retries exceeded with url: /npm/twemoji@14.0.2/assets/72x72/1f60a.png (Caused by ConnectTimeoutError(<HTTPSConnection(host='cdn.jsdelivr.net', port=443) at 0x1d15efdc380>, 'Connection to cdn.jsdelivr.net timed out. (connect timeout=10)'))",
+      "status": "error"
+    },
+    {
+      "emoji": "😅",
+      "filename": null,
+      "source": "twemoji",
+      "error": "HTTPSConnectionPool(host='cdn.jsdelivr.net', port=443): Max retries exceeded with url: /npm/twemoji@14.0.2/assets/72x72/1f605.png (Caused by ConnectTimeoutError(<HTTPSConnection(host='cdn.jsdelivr.net', port=443) at 0x1d15efdc4a0>, 'Connection to cdn.jsdelivr.net timed out. (connect timeout=10)'))",
+      "status": "error"
+    },
+    {
+      "emoji": "🥲",
+      "filename": null,
+      "source": "twemoji",
+      "error": "HTTPSConnectionPool(host='cdn.jsdelivr.net', port=443): Max retries exceeded with url: /npm/twemoji@14.0.2/assets/72x72/1f972.png (Caused by ConnectTimeoutError(<HTTPSConnection(host='cdn.jsdelivr.net', port=443) at 0x1d15eff9df0>, 'Connection to cdn.jsdelivr.net timed out. (connect timeout=10)'))",
+      "status": "error"
+    },
+    {
+      "emoji": "😌",
+      "filename": null,
+      "source": "twemoji",
+      "error": "HTTPSConnectionPool(host='cdn.jsdelivr.net', port=443): Max retries exceeded with url: /npm/twemoji@14.0.2/assets/72x72/1f60c.png (Caused by ConnectTimeoutError(<HTTPSConnection(host='cdn.jsdelivr.net', port=443) at 0x1d15effab40>, 'Connection to cdn.jsdelivr.net timed out. (connect timeout=10)'))",
+      "status": "error"
+    },
+    {
+      "emoji": "😇",
+      "filename": null,
+      "source": "twemoji",
+      "error": "HTTPSConnectionPool(host='cdn.jsdelivr.net', port=443): Max retries exceeded with url: /npm/twemoji@14.0.2/assets/72x72/1f607.png (Caused by ConnectTimeoutError(<HTTPSConnection(host='cdn.jsdelivr.net', port=443) at 0x1d15effa510>, 'Connection to cdn.jsdelivr.net timed out. (connect timeout=10)'))",
+      "status": "error"
+    },
+    {
+      "emoji": "🙃",
+      "filename": null,
+      "source": "twemoji",
+      "error": "HTTPSConnectionPool(host='cdn.jsdelivr.net', port=443): Max retries exceeded with url: /npm/twemoji@14.0.2/assets/72x72/1f643.png (Caused by ConnectTimeoutError(<HTTPSConnection(host='cdn.jsdelivr.net', port=443) at 0x1d15effa930>, 'Connection to cdn.jsdelivr.net timed out. (connect timeout=10)'))",
+      "status": "error"
+    },
+    {
+      "emoji": "🙂",
+      "filename": null,
+      "source": "twemoji",
+      "error": "HTTPSConnectionPool(host='cdn.jsdelivr.net', port=443): Max retries exceeded with url: /npm/twemoji@14.0.2/assets/72x72/1f642.png (Caused by ConnectTimeoutError(<HTTPSConnection(host='cdn.jsdelivr.net', port=443) at 0x1d15eff99a0>, 'Connection to cdn.jsdelivr.net timed out. (connect timeout=10)'))",
+      "status": "error"
+    },
+    {
+      "emoji": "😉",
+      "filename": null,
+      "source": "twemoji",
+      "error": "HTTPSConnectionPool(host='cdn.jsdelivr.net', port=443): Max retries exceeded with url: /npm/twemoji@14.0.2/assets/72x72/1f609.png (Caused by ConnectTimeoutError(<HTTPSConnection(host='cdn.jsdelivr.net', port=443) at 0x1d15effa6f0>, 'Connection to cdn.jsdelivr.net timed out. (connect timeout=10)'))",
+      "status": "error"
+    },
+    {
+      "emoji": "😗",
+      "filename": null,
+      "source": "twemoji",
+      "error": "HTTPSConnectionPool(host='cdn.jsdelivr.net', port=443): Max retries exceeded with url: /npm/twemoji@14.0.2/assets/72x72/1f617.png (Caused by ConnectTimeoutError(<HTTPSConnection(host='cdn.jsdelivr.net', port=443) at 0x1d15effb8c0>, 'Connection to cdn.jsdelivr.net timed out. (connect timeout=10)'))",
+      "status": "error"
+    },
+    {
+      "emoji": "😙",
+      "filename": null,
+      "source": "twemoji",
+      "error": "HTTPSConnectionPool(host='cdn.jsdelivr.net', port=443): Max retries exceeded with url: /npm/twemoji@14.0.2/assets/72x72/1f619.png (Caused by ConnectTimeoutError(<HTTPSConnection(host='cdn.jsdelivr.net', port=443) at 0x1d15effbf20>, 'Connection to cdn.jsdelivr.net timed out. (connect timeout=10)'))",
+      "status": "error"
+    },
+    {
+      "emoji": "😍",
+      "filename": null,
+      "source": "twemoji",
+      "error": "HTTPSConnectionPool(host='cdn.jsdelivr.net', port=443): Max retries exceeded with url: /npm/twemoji@14.0.2/assets/72x72/1f60d.png (Caused by ConnectTimeoutError(<HTTPSConnection(host='cdn.jsdelivr.net', port=443) at 0x1d15effaf00>, 'Connection to cdn.jsdelivr.net timed out. (connect timeout=10)'))",
+      "status": "error"
+    },
+    {
+      "emoji": "😘",
+      "filename": null,
+      "source": "twemoji",
+      "error": "HTTPSConnectionPool(host='cdn.jsdelivr.net', port=443): Max retries exceeded with url: /npm/twemoji@14.0.2/assets/72x72/1f618.png (Caused by ConnectTimeoutError(<HTTPSConnection(host='cdn.jsdelivr.net', port=443) at 0x1d15effbd10>, 'Connection to cdn.jsdelivr.net timed out. (connect timeout=10)'))",
+      "status": "error"
+    },
+    {
+      "emoji": "🤩",
+      "filename": null,
+      "source": "twemoji",
+      "error": "HTTPSConnectionPool(host='cdn.jsdelivr.net', port=443): Max retries exceeded with url: /npm/twemoji@14.0.2/assets/72x72/1f929.png (Caused by ConnectTimeoutError(<HTTPSConnection(host='cdn.jsdelivr.net', port=443) at 0x1d15effbb00>, 'Connection to cdn.jsdelivr.net timed out. (connect timeout=10)'))",
+      "status": "error"
+    },
+    {
+      "emoji": "😜",
+      "filename": null,
+      "source": "twemoji",
+      "error": "HTTPSConnectionPool(host='cdn.jsdelivr.net', port=443): Max retries exceeded with url: /npm/twemoji@14.0.2/assets/72x72/1f61c.png (Caused by ConnectTimeoutError(<HTTPSConnection(host='cdn.jsdelivr.net', port=443) at 0x1d15effab70>, 'Connection to cdn.jsdelivr.net timed out. (connect timeout=10)'))",
+      "status": "error"
+    },
+    {
+      "emoji": "😋",
+      "filename": null,
+      "source": "twemoji",
+      "error": "HTTPSConnectionPool(host='cdn.jsdelivr.net', port=443): Max retries exceeded with url: /npm/twemoji@14.0.2/assets/72x72/1f60b.png (Caused by ConnectTimeoutError(<HTTPSConnection(host='cdn.jsdelivr.net', port=443) at 0x1d15effa660>, 'Connection to cdn.jsdelivr.net timed out. (connect timeout=10)'))",
+      "status": "error"
+    },
+    {
+      "emoji": "😚",
+      "filename": null,
+      "source": "twemoji",
+      "error": "HTTPSConnectionPool(host='cdn.jsdelivr.net', port=443): Max retries exceeded with url: /npm/twemoji@14.0.2/assets/72x72/1f61a.png (Caused by ConnectTimeoutError(<HTTPSConnection(host='cdn.jsdelivr.net', port=443) at 0x1d15efdc830>, 'Connection to cdn.jsdelivr.net timed out. (connect timeout=10)'))",
+      "status": "error"
+    },
+    {
+      "emoji": "😝",
+      "filename": null,
+      "source": "twemoji",
+      "error": "HTTPSConnectionPool(host='cdn.jsdelivr.net', port=443): Max retries exceeded with url: /npm/twemoji@14.0.2/assets/72x72/1f61d.png (Caused by ConnectTimeoutError(<HTTPSConnection(host='cdn.jsdelivr.net', port=443) at 0x1d15eff9280>, 'Connection to cdn.jsdelivr.net timed out. (connect timeout=10)'))",
+      "status": "error"
+    },
+    {
+      "emoji": "😛",
+      "filename": null,
+      "source": "twemoji",
+      "error": "HTTPSConnectionPool(host='cdn.jsdelivr.net', port=443): Max retries exceeded with url: /npm/twemoji@14.0.2/assets/72x72/1f61b.png (Caused by ConnectTimeoutError(<HTTPSConnection(host='cdn.jsdelivr.net', port=443) at 0x1d15effa3f0>, 'Connection to cdn.jsdelivr.net timed out. (connect timeout=10)'))",
+      "status": "error"
+    },
+    {
+      "emoji": "🤔",
+      "filename": null,
+      "source": "twemoji",
+      "error": "HTTPSConnectionPool(host='cdn.jsdelivr.net', port=443): Max retries exceeded with url: /npm/twemoji@14.0.2/assets/72x72/1f914.png (Caused by ConnectTimeoutError(<HTTPSConnection(host='cdn.jsdelivr.net', port=443) at 0x1d15eff9460>, 'Connection to cdn.jsdelivr.net timed out. (connect timeout=10)'))",
+      "status": "error"
+    },
+    {
+      "emoji": "🤭",
+      "filename": null,
+      "source": "twemoji",
+      "error": "HTTPSConnectionPool(host='cdn.jsdelivr.net', port=443): Max retries exceeded with url: /npm/twemoji@14.0.2/assets/72x72/1f92d.png (Caused by ConnectTimeoutError(<HTTPSConnection(host='cdn.jsdelivr.net', port=443) at 0x1d15eff9c40>, 'Connection to cdn.jsdelivr.net timed out. (connect timeout=10)'))",
+      "status": "error"
+    },
+    {
+      "emoji": "🤑",
+      "filename": null,
+      "source": "twemoji",
+      "error": "HTTPSConnectionPool(host='cdn.jsdelivr.net', port=443): Max retries exceeded with url: /npm/twemoji@14.0.2/assets/72x72/1f911.png (Caused by ConnectTimeoutError(<HTTPSConnection(host='cdn.jsdelivr.net', port=443) at 0x1d15eff9550>, 'Connection to cdn.jsdelivr.net timed out. (connect timeout=10)'))",
+      "status": "error"
+    },
+    {
+      "emoji": "🤗",
+      "filename": null,
+      "source": "twemoji",
+      "error": "HTTPSConnectionPool(host='cdn.jsdelivr.net', port=443): Max retries exceeded with url: /npm/twemoji@14.0.2/assets/72x72/1f917.png (Caused by ConnectTimeoutError(<HTTPSConnection(host='cdn.jsdelivr.net', port=443) at 0x1d15f0341a0>, 'Connection to cdn.jsdelivr.net timed out. (connect timeout=10)'))",
+      "status": "error"
+    },
+    {
+      "emoji": "🤫",
+      "filename": null,
+      "source": "twemoji",
+      "error": "HTTPSConnectionPool(host='cdn.jsdelivr.net', port=443): Max retries exceeded with url: /npm/twemoji@14.0.2/assets/72x72/1f92b.png (Caused by ConnectTimeoutError(<HTTPSConnection(host='cdn.jsdelivr.net', port=443) at 0x1d15f0343b0>, 'Connection to cdn.jsdelivr.net timed out. (connect timeout=10)'))",
+      "status": "error"
+    },
+    {
+      "emoji": "😑",
+      "filename": null,
+      "source": "twemoji",
+      "error": "HTTPSConnectionPool(host='cdn.jsdelivr.net', port=443): Max retries exceeded with url: /npm/twemoji@14.0.2/assets/72x72/1f611.png (Caused by ConnectTimeoutError(<HTTPSConnection(host='cdn.jsdelivr.net', port=443) at 0x1d15eff9e80>, 'Connection to cdn.jsdelivr.net timed out. (connect timeout=10)'))",
+      "status": "error"
+    },
+    {
+      "emoji": "🤐",
+      "filename": null,
+      "source": "twemoji",
+      "error": "HTTPSConnectionPool(host='cdn.jsdelivr.net', port=443): Max retries exceeded with url: /npm/twemoji@14.0.2/assets/72x72/1f910.png (Caused by ConnectTimeoutError(<HTTPSConnection(host='cdn.jsdelivr.net', port=443) at 0x1d15effa4b0>, 'Connection to cdn.jsdelivr.net timed out. (connect timeout=10)'))",
+      "status": "error"
+    },
+    {
+      "emoji": "😶",
+      "filename": null,
+      "source": "twemoji",
+      "error": "HTTPSConnectionPool(host='cdn.jsdelivr.net', port=443): Max retries exceeded with url: /npm/twemoji@14.0.2/assets/72x72/1f636.png (Caused by ConnectTimeoutError(<HTTPSConnection(host='cdn.jsdelivr.net', port=443) at 0x1d15effa720>, 'Connection to cdn.jsdelivr.net timed out. (connect timeout=10)'))",
+      "status": "error"
+    },
+    {
+      "emoji": "🤨",
+      "filename": null,
+      "source": "twemoji",
+      "error": "HTTPSConnectionPool(host='cdn.jsdelivr.net', port=443): Max retries exceeded with url: /npm/twemoji@14.0.2/assets/72x72/1f928.png (Caused by ConnectTimeoutError(<HTTPSConnection(host='cdn.jsdelivr.net', port=443) at 0x1d15eff8e90>, 'Connection to cdn.jsdelivr.net timed out. (connect timeout=10)'))",
+      "status": "error"
+    },
+    {
+      "emoji": "😐",
+      "filename": null,
+      "source": "twemoji",
+      "error": "HTTPSConnectionPool(host='cdn.jsdelivr.net', port=443): Max retries exceeded with url: /npm/twemoji@14.0.2/assets/72x72/1f610.png (Caused by ConnectTimeoutError(<HTTPSConnection(host='cdn.jsdelivr.net', port=443) at 0x1d15eff9c10>, 'Connection to cdn.jsdelivr.net timed out. (connect timeout=10)'))",
+      "status": "error"
+    },
+    {
+      "emoji": "😕",
+      "filename": null,
+      "source": "twemoji",
+      "error": "HTTPSConnectionPool(host='cdn.jsdelivr.net', port=443): Max retries exceeded with url: /npm/twemoji@14.0.2/assets/72x72/1f615.png (Caused by ConnectTimeoutError(<HTTPSConnection(host='cdn.jsdelivr.net', port=443) at 0x1d15efddc70>, 'Connection to cdn.jsdelivr.net timed out. (connect timeout=10)'))",
+      "status": "error"
+    },
+    {
+      "emoji": "😟",
+      "filename": null,
+      "source": "twemoji",
+      "error": "HTTPSConnectionPool(host='cdn.jsdelivr.net', port=443): Max retries exceeded with url: /npm/twemoji@14.0.2/assets/72x72/1f61f.png (Caused by ConnectTimeoutError(<HTTPSConnection(host='cdn.jsdelivr.net', port=443) at 0x1d15efdddf0>, 'Connection to cdn.jsdelivr.net timed out. (connect timeout=10)'))",
+      "status": "error"
+    },
+    {
+      "emoji": "😒",
+      "filename": null,
+      "source": "twemoji",
+      "error": "HTTPSConnectionPool(host='cdn.jsdelivr.net', port=443): Max retries exceeded with url: /npm/twemoji@14.0.2/assets/72x72/1f612.png (Caused by ConnectTimeoutError(<HTTPSConnection(host='cdn.jsdelivr.net', port=443) at 0x1d15efdd6a0>, 'Connection to cdn.jsdelivr.net timed out. (connect timeout=10)'))",
+      "status": "error"
+    },
+    {
+      "emoji": "😞",
+      "filename": null,
+      "source": "twemoji",
+      "error": "HTTPSConnectionPool(host='cdn.jsdelivr.net', port=443): Max retries exceeded with url: /npm/twemoji@14.0.2/assets/72x72/1f61e.png (Caused by ConnectTimeoutError(<HTTPSConnection(host='cdn.jsdelivr.net', port=443) at 0x1d15effb110>, 'Connection to cdn.jsdelivr.net timed out. (connect timeout=10)'))",
+      "status": "error"
+    },
+    {
+      "emoji": "😏",
+      "filename": null,
+      "source": "twemoji",
+      "error": "HTTPSConnectionPool(host='cdn.jsdelivr.net', port=443): Max retries exceeded with url: /npm/twemoji@14.0.2/assets/72x72/1f60f.png (Caused by ConnectTimeoutError(<HTTPSConnection(host='cdn.jsdelivr.net', port=443) at 0x1d15effa450>, 'Connection to cdn.jsdelivr.net timed out. (connect timeout=10)'))",
+      "status": "error"
+    },
+    {
+      "emoji": "😪",
+      "filename": null,
+      "source": "twemoji",
+      "error": "HTTPSConnectionPool(host='cdn.jsdelivr.net', port=443): Max retries exceeded with url: /npm/twemoji@14.0.2/assets/72x72/1f62a.png (Caused by ConnectTimeoutError(<HTTPSConnection(host='cdn.jsdelivr.net', port=443) at 0x1d15f0350a0>, 'Connection to cdn.jsdelivr.net timed out. (connect timeout=10)'))",
+      "status": "error"
+    },
+    {
+      "emoji": "😫",
+      "filename": null,
+      "source": "twemoji",
+      "error": "HTTPSConnectionPool(host='cdn.jsdelivr.net', port=443): Max retries exceeded with url: /npm/twemoji@14.0.2/assets/72x72/1f62b.png (Caused by ConnectTimeoutError(<HTTPSConnection(host='cdn.jsdelivr.net', port=443) at 0x1d15f0354c0>, 'Connection to cdn.jsdelivr.net timed out. (connect timeout=10)'))",
+      "status": "error"
+    },
+    {
+      "emoji": "😣",
+      "filename": null,
+      "source": "twemoji",
+      "error": "HTTPSConnectionPool(host='cdn.jsdelivr.net', port=443): Max retries exceeded with url: /npm/twemoji@14.0.2/assets/72x72/1f623.png (Caused by ConnectTimeoutError(<HTTPSConnection(host='cdn.jsdelivr.net', port=443) at 0x1d15f0352b0>, 'Connection to cdn.jsdelivr.net timed out. (connect timeout=10)'))",
+      "status": "error"
+    },
+    {
+      "emoji": "😯",
+      "filename": null,
+      "source": "twemoji",
+      "error": "HTTPSConnectionPool(host='cdn.jsdelivr.net', port=443): Max retries exceeded with url: /npm/twemoji@14.0.2/assets/72x72/1f62f.png (Caused by ConnectTimeoutError(<HTTPSConnection(host='cdn.jsdelivr.net', port=443) at 0x1d15f034e90>, 'Connection to cdn.jsdelivr.net timed out. (connect timeout=10)'))",
+      "status": "error"
+    },
+    {
+      "emoji": "😮",
+      "filename": null,
+      "source": "twemoji",
+      "error": "HTTPSConnectionPool(host='cdn.jsdelivr.net', port=443): Max retries exceeded with url: /npm/twemoji@14.0.2/assets/72x72/1f62e.png (Caused by ConnectTimeoutError(<HTTPSConnection(host='cdn.jsdelivr.net', port=443) at 0x1d15efdd580>, 'Connection to cdn.jsdelivr.net timed out. (connect timeout=10)'))",
+      "status": "error"
+    },
+    {
+      "emoji": "😴",
+      "filename": null,
+      "source": "twemoji",
+      "error": "HTTPSConnectionPool(host='cdn.jsdelivr.net', port=443): Max retries exceeded with url: /npm/twemoji@14.0.2/assets/72x72/1f634.png (Caused by ConnectTimeoutError(<HTTPSConnection(host='cdn.jsdelivr.net', port=443) at 0x1d15effa450>, 'Connection to cdn.jsdelivr.net timed out. (connect timeout=10)'))",
+      "status": "error"
+    },
+    {
+      "emoji": "🥱",
+      "filename": null,
+      "source": "twemoji",
+      "error": "HTTPSConnectionPool(host='cdn.jsdelivr.net', port=443): Max retries exceeded with url: /npm/twemoji@14.0.2/assets/72x72/1f971.png (Caused by ConnectTimeoutError(<HTTPSConnection(host='cdn.jsdelivr.net', port=443) at 0x1d15effbb60>, 'Connection to cdn.jsdelivr.net timed out. (connect timeout=10)'))",
+      "status": "error"
+    },
+    {
+      "emoji": "😷",
+      "filename": null,
+      "source": "twemoji",
+      "error": "HTTPSConnectionPool(host='cdn.jsdelivr.net', port=443): Max retries exceeded with url: /npm/twemoji@14.0.2/assets/72x72/1f637.png (Caused by ConnectTimeoutError(<HTTPSConnection(host='cdn.jsdelivr.net', port=443) at 0x1d15eff9520>, 'Connection to cdn.jsdelivr.net timed out. (connect timeout=10)'))",
+      "status": "error"
+    },
+    {
+      "emoji": "😌",
+      "filename": null,
+      "source": "twemoji",
+      "error": "HTTPSConnectionPool(host='cdn.jsdelivr.net', port=443): Max retries exceeded with url: /npm/twemoji@14.0.2/assets/72x72/1f60c.png (Caused by ConnectTimeoutError(<HTTPSConnection(host='cdn.jsdelivr.net', port=443) at 0x1d15eff9be0>, 'Connection to cdn.jsdelivr.net timed out. (connect timeout=10)'))",
+      "status": "error"
+    },
+    {
+      "emoji": "🤒",
+      "filename": null,
+      "source": "twemoji",
+      "error": "HTTPSConnectionPool(host='cdn.jsdelivr.net', port=443): Max retries exceeded with url: /npm/twemoji@14.0.2/assets/72x72/1f912.png (Caused by ConnectTimeoutError(<HTTPSConnection(host='cdn.jsdelivr.net', port=443) at 0x1d15effbc80>, 'Connection to cdn.jsdelivr.net timed out. (connect timeout=10)'))",
+      "status": "error"
+    },
+    {
+      "emoji": "🥵",
+      "filename": null,
+      "source": "twemoji",
+      "error": "HTTPSConnectionPool(host='cdn.jsdelivr.net', port=443): Max retries exceeded with url: /npm/twemoji@14.0.2/assets/72x72/1f975.png (Caused by ConnectTimeoutError(<HTTPSConnection(host='cdn.jsdelivr.net', port=443) at 0x1d15effa300>, 'Connection to cdn.jsdelivr.net timed out. (connect timeout=10)'))",
+      "status": "error"
+    },
+    {
+      "emoji": "🤧",
+      "filename": null,
+      "source": "twemoji",
+      "error": "HTTPSConnectionPool(host='cdn.jsdelivr.net', port=443): Max retries exceeded with url: /npm/twemoji@14.0.2/assets/72x72/1f927.png (Caused by ConnectTimeoutError(<HTTPSConnection(host='cdn.jsdelivr.net', port=443) at 0x1d15f0344d0>, 'Connection to cdn.jsdelivr.net timed out. (connect timeout=10)'))",
+      "status": "error"
+    },
+    {
+      "emoji": "🤮",
+      "filename": null,
+      "source": "twemoji",
+      "error": "HTTPSConnectionPool(host='cdn.jsdelivr.net', port=443): Max retries exceeded with url: /npm/twemoji@14.0.2/assets/72x72/1f92e.png (Caused by ConnectTimeoutError(<HTTPSConnection(host='cdn.jsdelivr.net', port=443) at 0x1d15eff93d0>, 'Connection to cdn.jsdelivr.net timed out. (connect timeout=10)'))",
+      "status": "error"
+    },
+    {
+      "emoji": "🤢",
+      "filename": null,
+      "source": "twemoji",
+      "error": "HTTPSConnectionPool(host='cdn.jsdelivr.net', port=443): Max retries exceeded with url: /npm/twemoji@14.0.2/assets/72x72/1f922.png (Caused by ConnectTimeoutError(<HTTPSConnection(host='cdn.jsdelivr.net', port=443) at 0x1d15f035550>, 'Connection to cdn.jsdelivr.net timed out. (connect timeout=10)'))",
+      "status": "error"
+    },
+    {
+      "emoji": "🤕",
+      "filename": null,
+      "source": "twemoji",
+      "error": "HTTPSConnectionPool(host='cdn.jsdelivr.net', port=443): Max retries exceeded with url: /npm/twemoji@14.0.2/assets/72x72/1f915.png (Caused by ConnectTimeoutError(<HTTPSConnection(host='cdn.jsdelivr.net', port=443) at 0x1d15f0347a0>, 'Connection to cdn.jsdelivr.net timed out. (connect timeout=10)'))",
+      "status": "error"
+    },
+    {
+      "emoji": "🥶",
+      "filename": null,
+      "source": "twemoji",
+      "error": "HTTPSConnectionPool(host='cdn.jsdelivr.net', port=443): Max retries exceeded with url: /npm/twemoji@14.0.2/assets/72x72/1f976.png (Caused by ConnectTimeoutError(<HTTPSConnection(host='cdn.jsdelivr.net', port=443) at 0x1d15efdd7c0>, 'Connection to cdn.jsdelivr.net timed out. (connect timeout=10)'))",
+      "status": "error"
+    },
+    {
+      "emoji": "😵",
+      "filename": null,
+      "source": "twemoji",
+      "error": "HTTPSConnectionPool(host='cdn.jsdelivr.net', port=443): Max retries exceeded with url: /npm/twemoji@14.0.2/assets/72x72/1f635.png (Caused by ConnectTimeoutError(<HTTPSConnection(host='cdn.jsdelivr.net', port=443) at 0x1d15efddbb0>, 'Connection to cdn.jsdelivr.net timed out. (connect timeout=10)'))",
+      "status": "error"
+    },
+    {
+      "emoji": "🤯",
+      "filename": null,
+      "source": "twemoji",
+      "error": "HTTPSConnectionPool(host='cdn.jsdelivr.net', port=443): Max retries exceeded with url: /npm/twemoji@14.0.2/assets/72x72/1f92f.png (Caused by ConnectTimeoutError(<HTTPSConnection(host='cdn.jsdelivr.net', port=443) at 0x1d15efde630>, 'Connection to cdn.jsdelivr.net timed out. (connect timeout=10)'))",
+      "status": "error"
+    },
+    {
+      "emoji": "🥴",
+      "filename": null,
+      "source": "twemoji",
+      "error": "HTTPSConnectionPool(host='cdn.jsdelivr.net', port=443): Max retries exceeded with url: /npm/twemoji@14.0.2/assets/72x72/1f974.png (Caused by ConnectTimeoutError(<HTTPSConnection(host='cdn.jsdelivr.net', port=443) at 0x1d15efdc3e0>, 'Connection to cdn.jsdelivr.net timed out. (connect timeout=10)'))",
+      "status": "error"
+    },
+    {
+      "emoji": "🤠",
+      "filename": null,
+      "source": "twemoji",
+      "error": "HTTPSConnectionPool(host='cdn.jsdelivr.net', port=443): Max retries exceeded with url: /npm/twemoji@14.0.2/assets/72x72/1f920.png (Caused by ConnectTimeoutError(<HTTPSConnection(host='cdn.jsdelivr.net', port=443) at 0x1d15efdd4f0>, 'Connection to cdn.jsdelivr.net timed out. (connect timeout=10)'))",
+      "status": "error"
+    },
+    {
+      "emoji": "🧐",
+      "filename": null,
+      "source": "twemoji",
+      "error": "HTTPSConnectionPool(host='cdn.jsdelivr.net', port=443): Max retries exceeded with url: /npm/twemoji@14.0.2/assets/72x72/1f9d0.png (Caused by ConnectTimeoutError(<HTTPSConnection(host='cdn.jsdelivr.net', port=443) at 0x1d15eff9be0>, 'Connection to cdn.jsdelivr.net timed out. (connect timeout=10)'))",
+      "status": "error"
+    },
+    {
+      "emoji": "🥳",
+      "filename": null,
+      "source": "twemoji",
+      "error": "HTTPSConnectionPool(host='cdn.jsdelivr.net', port=443): Max retries exceeded with url: /npm/twemoji@14.0.2/assets/72x72/1f973.png (Caused by ConnectTimeoutError(<HTTPSConnection(host='cdn.jsdelivr.net', port=443) at 0x1d15effb620>, 'Connection to cdn.jsdelivr.net timed out. (connect timeout=10)'))",
+      "status": "error"
+    },
+    {
+      "emoji": "😕",
+      "filename": null,
+      "source": "twemoji",
+      "error": "HTTPSConnectionPool(host='cdn.jsdelivr.net', port=443): Max retries exceeded with url: /npm/twemoji@14.0.2/assets/72x72/1f615.png (Caused by ConnectTimeoutError(<HTTPSConnection(host='cdn.jsdelivr.net', port=443) at 0x1d15eff94c0>, 'Connection to cdn.jsdelivr.net timed out. (connect timeout=10)'))",
+      "status": "error"
+    },
+    {
+      "emoji": "🤓",
+      "filename": null,
+      "source": "twemoji",
+      "error": "HTTPSConnectionPool(host='cdn.jsdelivr.net', port=443): Max retries exceeded with url: /npm/twemoji@14.0.2/assets/72x72/1f913.png (Caused by ConnectTimeoutError(<HTTPSConnection(host='cdn.jsdelivr.net', port=443) at 0x1d15effab40>, 'Connection to cdn.jsdelivr.net timed out. (connect timeout=10)'))",
+      "status": "error"
+    },
+    {
+      "emoji": "😎",
+      "filename": null,
+      "source": "twemoji",
+      "error": "HTTPSConnectionPool(host='cdn.jsdelivr.net', port=443): Max retries exceeded with url: /npm/twemoji@14.0.2/assets/72x72/1f60e.png (Caused by ConnectTimeoutError(<HTTPSConnection(host='cdn.jsdelivr.net', port=443) at 0x1d15eff9d00>, 'Connection to cdn.jsdelivr.net timed out. (connect timeout=10)'))",
+      "status": "error"
+    },
+    {
+      "emoji": "😲",
+      "filename": null,
+      "source": "twemoji",
+      "error": "HTTPSConnectionPool(host='cdn.jsdelivr.net', port=443): Max retries exceeded with url: /npm/twemoji@14.0.2/assets/72x72/1f632.png (Caused by ConnectTimeoutError(<HTTPSConnection(host='cdn.jsdelivr.net', port=443) at 0x1d15f035220>, 'Connection to cdn.jsdelivr.net timed out. (connect timeout=10)'))",
+      "status": "error"
+    },
+    {
+      "emoji": "🙁",
+      "filename": null,
+      "source": "twemoji",
+      "error": "HTTPSConnectionPool(host='cdn.jsdelivr.net', port=443): Max retries exceeded with url: /npm/twemoji@14.0.2/assets/72x72/1f641.png (Caused by ConnectTimeoutError(<HTTPSConnection(host='cdn.jsdelivr.net', port=443) at 0x1d15f0350a0>, 'Connection to cdn.jsdelivr.net timed out. (connect timeout=10)'))",
+      "status": "error"
+    },
+    {
+      "emoji": "😟",
+      "filename": null,
+      "source": "twemoji",
+      "error": "HTTPSConnectionPool(host='cdn.jsdelivr.net', port=443): Max retries exceeded with url: /npm/twemoji@14.0.2/assets/72x72/1f61f.png (Caused by ConnectTimeoutError(<HTTPSConnection(host='cdn.jsdelivr.net', port=443) at 0x1d15f034440>, 'Connection to cdn.jsdelivr.net timed out. (connect timeout=10)'))",
+      "status": "error"
+    },
+    {
+      "emoji": "😮",
+      "filename": null,
+      "source": "twemoji",
+      "error": "HTTPSConnectionPool(host='cdn.jsdelivr.net', port=443): Max retries exceeded with url: /npm/twemoji@14.0.2/assets/72x72/1f62e.png (Caused by ConnectTimeoutError(<HTTPSConnection(host='cdn.jsdelivr.net', port=443) at 0x1d15f034ec0>, 'Connection to cdn.jsdelivr.net timed out. (connect timeout=10)'))",
+      "status": "error"
+    },
+    {
+      "emoji": "😯",
+      "filename": null,
+      "source": "twemoji",
+      "error": "HTTPSConnectionPool(host='cdn.jsdelivr.net', port=443): Max retries exceeded with url: /npm/twemoji@14.0.2/assets/72x72/1f62f.png (Caused by ConnectTimeoutError(<HTTPSConnection(host='cdn.jsdelivr.net', port=443) at 0x1d15f035760>, 'Connection to cdn.jsdelivr.net timed out. (connect timeout=10)'))",
+      "status": "error"
+    },
+    {
+      "emoji": "😧",
+      "filename": null,
+      "source": "twemoji",
+      "error": "HTTPSConnectionPool(host='cdn.jsdelivr.net', port=443): Max retries exceeded with url: /npm/twemoji@14.0.2/assets/72x72/1f627.png (Caused by ConnectTimeoutError(<HTTPSConnection(host='cdn.jsdelivr.net', port=443) at 0x1d15efdf830>, 'Connection to cdn.jsdelivr.net timed out. (connect timeout=10)'))",
+      "status": "error"
+    },
+    {
+      "emoji": "🥺",
+      "filename": null,
+      "source": "twemoji",
+      "error": "HTTPSConnectionPool(host='cdn.jsdelivr.net', port=443): Max retries exceeded with url: /npm/twemoji@14.0.2/assets/72x72/1f97a.png (Caused by ConnectTimeoutError(<HTTPSConnection(host='cdn.jsdelivr.net', port=443) at 0x1d15efdd010>, 'Connection to cdn.jsdelivr.net timed out. (connect timeout=10)'))",
+      "status": "error"
+    },
+    {
+      "emoji": "😦",
+      "filename": null,
+      "source": "twemoji",
+      "error": "HTTPSConnectionPool(host='cdn.jsdelivr.net', port=443): Max retries exceeded with url: /npm/twemoji@14.0.2/assets/72x72/1f626.png (Caused by ConnectTimeoutError(<HTTPSConnection(host='cdn.jsdelivr.net', port=443) at 0x1d15eff9dc0>, 'Connection to cdn.jsdelivr.net timed out. (connect timeout=10)'))",
+      "status": "error"
+    },
+    {
+      "emoji": "😨",
+      "filename": null,
+      "source": "twemoji",
+      "error": "HTTPSConnectionPool(host='cdn.jsdelivr.net', port=443): Max retries exceeded with url: /npm/twemoji@14.0.2/assets/72x72/1f628.png (Caused by ConnectTimeoutError(<HTTPSConnection(host='cdn.jsdelivr.net', port=443) at 0x1d15efdd070>, 'Connection to cdn.jsdelivr.net timed out. (connect timeout=10)'))",
+      "status": "error"
+    },
+    {
+      "emoji": "😳",
+      "filename": null,
+      "source": "twemoji",
+      "error": "HTTPSConnectionPool(host='cdn.jsdelivr.net', port=443): Max retries exceeded with url: /npm/twemoji@14.0.2/assets/72x72/1f633.png (Caused by ConnectTimeoutError(<HTTPSConnection(host='cdn.jsdelivr.net', port=443) at 0x1d15eff9580>, 'Connection to cdn.jsdelivr.net timed out. (connect timeout=10)'))",
+      "status": "error"
+    },
+    {
+      "emoji": "😭",
+      "filename": null,
+      "source": "twemoji",
+      "error": "HTTPSConnectionPool(host='cdn.jsdelivr.net', port=443): Max retries exceeded with url: /npm/twemoji@14.0.2/assets/72x72/1f62d.png (Caused by ConnectTimeoutError(<HTTPSConnection(host='cdn.jsdelivr.net', port=443) at 0x1d15efddc40>, 'Connection to cdn.jsdelivr.net timed out. (connect timeout=10)'))",
+      "status": "error"
+    },
+    {
+      "emoji": "😰",
+      "filename": null,
+      "source": "twemoji",
+      "error": "HTTPSConnectionPool(host='cdn.jsdelivr.net', port=443): Max retries exceeded with url: /npm/twemoji@14.0.2/assets/72x72/1f630.png (Caused by ConnectTimeoutError(<HTTPSConnection(host='cdn.jsdelivr.net', port=443) at 0x1d15efdc950>, 'Connection to cdn.jsdelivr.net timed out. (connect timeout=10)'))",
+      "status": "error"
+    },
+    {
+      "emoji": "😢",
+      "filename": null,
+      "source": "twemoji",
+      "error": "HTTPSConnectionPool(host='cdn.jsdelivr.net', port=443): Max retries exceeded with url: /npm/twemoji@14.0.2/assets/72x72/1f622.png (Caused by ConnectTimeoutError(<HTTPSConnection(host='cdn.jsdelivr.net', port=443) at 0x1d15efac0e0>, 'Connection to cdn.jsdelivr.net timed out. (connect timeout=10)'))",
+      "status": "error"
+    },
+    {
+      "emoji": "😱",
+      "filename": null,
+      "source": "twemoji",
+      "error": "HTTPSConnectionPool(host='cdn.jsdelivr.net', port=443): Max retries exceeded with url: /npm/twemoji@14.0.2/assets/72x72/1f631.png (Caused by ConnectTimeoutError(<HTTPSConnection(host='cdn.jsdelivr.net', port=443) at 0x1d15efde0c0>, 'Connection to cdn.jsdelivr.net timed out. (connect timeout=10)'))",
+      "status": "error"
+    },
+    {
+      "emoji": "😥",
+      "filename": null,
+      "source": "twemoji",
+      "error": "HTTPSConnectionPool(host='cdn.jsdelivr.net', port=443): Max retries exceeded with url: /npm/twemoji@14.0.2/assets/72x72/1f625.png (Caused by ConnectTimeoutError(<HTTPSConnection(host='cdn.jsdelivr.net', port=443) at 0x1d15efddd30>, 'Connection to cdn.jsdelivr.net timed out. (connect timeout=10)'))",
+      "status": "error"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "file": "venv\\Lib\\site-packages\\numpy\\ma\\API_CHANGES.txt",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "rest -*-",
+    "Contrary to the original implementation, masked arrays are now regular",
+    "Masked arrays are composed of a ``_data`` part and a ``_mask``. Accessing the",
+    "The function ``filled(a)`` returns an array of the same type as ``a._data``::",
+    "Previously, ``putmask`` was used like this::",
+    "``fill_value`` is no longer a method, but a property::",
+    "Missing values are assumed to be the identity element, i.e. 0 for",
+    "3 4]",
+    "4 8]",
+    "3 12]",
+    "Masked arrays now behave like regular ``ndarrays``, in that they cannot be",
+    "``mr_`` mimics the behavior of ``r_`` for masked arrays::",
+    "The ``anom`` method returns the deviations from the average (anomalies)."
+  ],
+  "extracted_at": "2026-01-14T05:24:42.906913"
+}

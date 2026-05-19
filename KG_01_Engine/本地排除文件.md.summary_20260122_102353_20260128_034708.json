@@ -1,0 +1,11 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\Other\\说明\\本地排除文件.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "tags:",
+    "规则",
+    "本指南用于在本地工作区中排除远程仓库的特定目录，而不影响远程仓库本身。"
+  ],
+  "extracted_at": "2026-01-14T10:57:22.815026"
+}

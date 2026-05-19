@@ -1,0 +1,24 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\微积分\\多元函数微分\\雅可比行列式.md",
+  "type": "document",
+  "headings": [
+    "简介",
+    "定义",
+    "应用",
+    "1. 非奇异性判断 (值 $\\ne 0$)",
+    "2. 体积缩放因子 (绝对值 $|J|$)"
+  ],
+  "key_points": [
+    "tags:",
+    "数学",
+    "\"[[---多元函数微分---]]\"",
+    "\"[[雅可比矩阵]]\"",
+    "Jacobi determinant",
+    "Jacobian Determinant",
+    "Jacobian行列式",
+    "Cyletix",
+    "## 简介",
+    "## 应用"
+  ],
+  "extracted_at": "2026-01-14T05:24:29.420010"
+}

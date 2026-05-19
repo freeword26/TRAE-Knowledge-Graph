@@ -1,0 +1,16 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\微积分\\积分\\牛顿-莱布尼茨公式.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "tags:",
+    "数学",
+    "公式",
+    "\"[[---积分---]]\"",
+    "微积分基本公式",
+    "Newton-Leibniz Formula",
+    "Cyletix",
+    "$$\\int _{a}^{b}f(x) \\, dx=F(b)-F(a) $$"
+  ],
+  "extracted_at": "2026-01-14T10:57:23.265121"
+}

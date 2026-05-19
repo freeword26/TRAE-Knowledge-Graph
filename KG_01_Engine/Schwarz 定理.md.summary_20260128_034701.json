@@ -1,0 +1,21 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\微积分\\多元函数微分\\Schwarz 定理.md",
+  "type": "document",
+  "headings": [
+    "定理陈述",
+    "示例",
+    "例外情况"
+  ],
+  "key_points": [
+    "tags:",
+    "数学",
+    "\"[[---多元函数微分---]]\"",
+    "Cyletix",
+    "GPT-4",
+    "对于大多数常见函数，混合偏导数是相等的。这由 **Schwarz 定理**（Schwarz's theorem）或称 **Clairaut 定理**（Clairaut's theorem）所保证。该定理表明，如果一个函数的混合偏导数在一个点及其附近连续，那么这两个混合偏导数是相等的。",
+    "4xy + 2y^2$，我们已经计算了以下偏导数：",
+    "4y",
+    "4y) = -4"
+  ],
+  "extracted_at": "2026-01-14T05:24:29.219822"
+}

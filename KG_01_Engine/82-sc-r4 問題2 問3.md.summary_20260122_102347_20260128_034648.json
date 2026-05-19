@@ -1,0 +1,24 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\Other\\例题\\東工過去問\\82-sc-r4 問題2 問3.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "tags:",
+    "数学",
+    "例题",
+    "\"[[82-sc-r4#問題2#問3]]\"",
+    "Cyletix",
+    "对于一个反对称矩阵 $X$，我们可以使用其特征根（固有值）来表示 $Y = e^X$ 的行列式 $\\det(Y)$。具体来说，行列式 $\\det(Y)$ 可以通过 $X$ 的特征根来表示。下面是详细的推导过程：",
+    "i\\lambda_k} = e^0 = 1$，所以每一对特征值的乘积都是1。",
+    "如果 $X$ 的特征值是 $i\\lambda_1, -i\\lambda_1, i\\lambda_2, -i\\lambda_2, \\ldots, i\\lambda_n, -i\\lambda_n$，则 $e^X$ 的特征值为 $e^{i\\lambda_1}, e^{-i\\lambda_1}, e^{i\\lambda_2}, e^{-i\\lambda_2}, \\ldots, e^{i\\lambda_n}, e^{-i\\lambda_n}$。",
+    "行列式 $\\det(Y)$ 是 $Y$ 的所有特征值的乘积。",
+    "反对称矩阵 $X$ 可以被对角化为 $X = PDP^{-1}$，其中 $D$ 是包含 $X$ 的特征值的对角矩阵。",
+    "由于 $e^X = e^{PDP^{-1}} = Pe^DP^{-1}$，这里 $e^D$ 是 $D$ 的指数矩阵。",
+    "因此，$e^D$ 的对角元是 $e^{i\\lambda_1}, e^{-i\\lambda_1}, e^{i\\lambda_2}, e^{-i\\lambda_2}, \\ldots, e^{i\\lambda_n}, e^{-i\\lambda_n}$。",
+    "行列式 $\\det(Y) = \\det(e^X)$ 等于 $e^X$ 的所有特征值的乘积。",
+    "因为每一对特征值 $e^{i\\lambda_k}$ 和 $e^{-i\\lambda_k}$ 的乘积是 $e^{i\\lambda_k} \\cdot e^{-i\\lambda_k} = e^{i\\lambda_k - i\\lambda_k} = e^0 = 1$。",
+    "所有特征值的乘积为",
+    "i\\lambda_k} = e^0 = 1 $$"
+  ],
+  "extracted_at": "2026-01-14T10:57:18.560805"
+}

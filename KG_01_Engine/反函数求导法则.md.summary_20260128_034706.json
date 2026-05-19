@@ -1,0 +1,12 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\微积分\\导数\\反函数求导法则.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "tags:",
+    "数学",
+    "\"[[---导数---]]\"",
+    "如果函数$x=f(x)$在区间$I$内单调可导, 且$f'(y)\\neq 0$, 则反函数$y=f^{-1}(x)$在$I$也可导, 且"
+  ],
+  "extracted_at": "2026-01-14T05:24:29.429609"
+}

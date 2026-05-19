@@ -1,0 +1,13 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\微积分\\极限\\点态收敛.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "tags:",
+    "数学",
+    "\"[[---极限与连续---]]\"",
+    "Cyletix",
+    "函数序列$\\{f_n(x)\\}$在集合D上点态收敛到函数$f(x)$，如果对于$D$中每个$x$，序列中的函数值$f_n(x)$随$n$增大趋向于$f(x)$。"
+  ],
+  "extracted_at": "2026-01-14T05:24:29.906051"
+}

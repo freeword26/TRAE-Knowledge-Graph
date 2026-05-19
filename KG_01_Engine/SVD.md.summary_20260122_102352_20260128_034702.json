@@ -1,0 +1,20 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\线性代数\\矩阵\\SVD.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "tags:",
+    "数学",
+    "算法",
+    "信号处理",
+    "\"[[--线性代数--]]\"",
+    "Singular value decomposition",
+    "奇异值分解",
+    "Cyletix",
+    "奇异值分解是一种矩阵分解方法，将一个矩阵分解为三个矩阵的乘积。",
+    "$U$ 是一个 $m \\times m$ 的正交矩阵，包含 $A$ 的左奇异向量。",
+    "$\\Sigma$ 是一个 $m \\times n$ 的对角矩阵，包含 $A$ 的奇异值，其非负的对角元素按照从大到小的顺序排列。",
+    "$V$ 是一个 $n \\times n$ 的正交矩阵，包含 $A$ 的右奇异向量，$V^T$ 是 $V$ 的转置矩阵。"
+  ],
+  "extracted_at": "2026-01-14T10:57:23.951894"
+}

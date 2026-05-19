@@ -1,0 +1,86 @@
+{
+  "config_file": "example_workspace\\batch_config.json",
+  "execution_time": "2026-01-16 13:17:48",
+  "results": {
+    "total_sources": 4,
+    "processed": 0,
+    "failed": 4,
+    "output_files": [],
+    "errors": [
+      {
+        "source": {
+          "type": "file",
+          "file_path": "example_workspace\\test_files\\normal.txt",
+          "processors": [
+            "extract_text"
+          ],
+          "filters": {
+            "file_types": [
+              ".txt"
+            ],
+            "min_size": 10,
+            "contains_keywords": [
+              "重要"
+            ],
+            "exclude_keywords": [
+              "草稿"
+            ],
+            "skip_macos_resources": true
+          }
+        },
+        "error": "'str' object has no attribute 'suffix'"
+      },
+      {
+        "source": {
+          "type": "file",
+          "file_path": "example_workspace\\test_files\\draft.txt",
+          "processors": [
+            "extract_text"
+          ],
+          "filters": {
+            "file_types": [
+              ".txt"
+            ],
+            "exclude_keywords": [
+              "草稿"
+            ]
+          }
+        },
+        "error": "文件过滤失败: 文件内容包含排除关键词"
+      },
+      {
+        "source": {
+          "type": "file",
+          "file_path": "example_workspace\\test_files\\document.pdf",
+          "processors": [
+            "extract_text"
+          ],
+          "filters": {
+            "file_types": [
+              ".pdf"
+            ],
+            "min_size": 5
+          }
+        },
+        "error": "'str' object has no attribute 'suffix'"
+      },
+      {
+        "source": {
+          "type": "file",
+          "file_path": "example_workspace\\test_files\\._hidden.txt",
+          "processors": [
+            "extract_text"
+          ],
+          "filters": {
+            "skip_macos_resources": true
+          }
+        },
+        "error": "文件过滤失败: 跳过 macOS 资源文件: ._hidden.txt"
+      }
+    ]
+  },
+  "statistics": {
+    "success_rate": 0.0,
+    "average_files_per_source": 0
+  }
+}

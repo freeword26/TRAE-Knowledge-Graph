@@ -1,0 +1,17 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\线性代数\\线性方程组\\线性方程组的解的结构.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "tags:",
+    "数学",
+    "\"[[---线性方程组---]]\"",
+    "\"[[线性方程组的解]]\"",
+    "Cyletix",
+    "根据rank判断, 线性方程组的解结构可以分为三种情况: ",
+    "当 $\\text{rank}(A) = \\text{rank}(A|b) = n$, 有唯一解",
+    "当 $\\text{rank}(A) = \\text{rank}(A|b) < n$, 有无穷个解",
+    "当 $\\text{rank}(A) < \\text{rank}(A|b)$, 无解"
+  ],
+  "extracted_at": "2026-01-14T05:24:31.439780"
+}

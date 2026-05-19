@@ -1,0 +1,40 @@
+// 永久保留 [KEEP]
+# OB批处理项目输出配置文?
+# 输出配置
+output:
+  path: "F:\\\软件开发\\output\\structured_data"
+  format: "jsonl"  # 输出格式：jsonl (JSON Lines)
+  compression: "none"  # 压缩方式：none, gzip, bz2
+  encoding: "utf-8"
+  batch_prefix: "batch_"  # 批次目录前缀
+
+# 数据结构配置
+structure:
+  include_metadata: true  # 是否包含元数?  include_processing_info: true  # 是否包含处理信息
+  include_entities: true  # 是否提取实体
+  include_relationships: true  # 是否提取关系
+  include_sections: true  # 是否提取章节结构
+
+# 实体识别配置
+entities:
+  enabled: true
+  types: ["人物", "组织", "地点", "事件", "概念", "文档"]
+  min_confidence: 0.8
+
+# 关系提取配置
+relationships:
+  enabled: true
+  types: ["作?, "成员", "位于", "包含", "关联", "引用", "提出", "参与"]
+  min_confidence: 0.7
+
+# 章节提取配置
+sections:
+  enabled: true
+  max_depth: 3  # 最大章节深?  include_empty_sections: false
+
+# 知识图谱接口配置
+graph_interface:
+  enabled: true
+  sync_frequency_minutes: 60  # 与知识图谱同步频率（分钟?  validation_enabled: true  # 是否启用数据验证
+  error_report_path: "F:\\\软件开发\\ob_batch_processing\\logs\\graph_interface_errors.log"
+  retry_count: 3  # 同步失败重试次数

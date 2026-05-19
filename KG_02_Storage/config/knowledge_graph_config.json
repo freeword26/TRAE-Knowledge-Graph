@@ -1,0 +1,55 @@
+// 永久保留 [KEEP]
+{
+  "neo4j": {
+    "uri": "bolt://localhost:7687",
+    "username": "neo4j",
+    "password": "password",
+    "database": "neo4j",
+    "max_connection_pool_size": 10,
+    "connection_acquisition_timeout": 30,
+    "encryption": false
+  },
+  "hugegraph": {
+    "host": "localhost",
+    "port": 8080,
+    "graph": "graph",
+    "timeout": 30,
+    "retry_count": 3
+  },
+  "knowledge_schemas": {
+    "shared": {
+      "entities": ["Person", "Organization", "Project", "Task", "Document"],
+      "relationships": ["WORKS_FOR", "MANAGES", "BELONGS_TO", "DEPENDS_ON", "CONTAINS"]
+    },
+    "it": {
+      "entities": ["CodeRepository", "Branch", "Commit", "Issue", "PullRequest"],
+      "relationships": ["HAS_BRANCH", "HAS_COMMIT", "HAS_ISSUE", "HAS_PULL_REQUEST", "FIXES"]
+    },
+    "non_it": {
+      "entities": ["BusinessProcess", "Customer", "Product", "Service", "Contract"],
+      "relationships": ["PROVIDES", "USES", "PURCHASES", "SERVICES", "MANAGES"]
+    }
+  },
+  "indexing": {
+    "enabled": true,
+    "indexes": [
+      {
+        "label": "Person",
+        "properties": ["name", "email"]
+      },
+      {
+        "label": "Organization",
+        "properties": ["name", "domain"]
+      },
+      {
+        "label": "Project",
+        "properties": ["name", "status"]
+      }
+    ]
+  },
+  "monitoring": {
+    "enabled": true,
+    "metrics_interval": 60,
+    "logs_directory": "logs"
+  }
+}

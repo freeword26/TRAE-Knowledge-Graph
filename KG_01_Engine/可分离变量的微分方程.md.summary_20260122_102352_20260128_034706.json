@@ -1,0 +1,16 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\微积分\\微分方程\\可分离变量的微分方程.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "tags:",
+    "数学",
+    "\"[[---微分方程---]]\"",
+    "Cyletix",
+    "可分离变量",
+    "微分方程的一般形式为：",
+    "#Legacy_Draft: 偏微分方程",
+    "\\frac{d^2 h(y)}{dy^2} \\cdot \\frac{1}{h(y)} = \\lambda$$"
+  ],
+  "extracted_at": "2026-01-14T10:57:23.097902"
+}

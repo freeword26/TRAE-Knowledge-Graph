@@ -1,0 +1,23 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\Other\\偏微分方程\\Sturm-Liouville 理论.md",
+  "type": "document",
+  "headings": [
+    "核心概念",
+    "边界条件",
+    "特征值与特征函数",
+    "正交性",
+    "应用"
+  ],
+  "key_points": [
+    "tags:",
+    "数学",
+    "\"[[--偏微分方程--]]\"",
+    "Cyletix",
+    "Sturm-Liouville 理论是微分方程领域中一个重要的分支，特别是在解决物理问题中具有广泛的应用，如量子力学、热传导、电磁波等。以下是关于这一理论的核心内容和概念的简述。",
+    "q(x)y + \\lambda w(x)y = 0",
+    "$y(a) = 0$ 和 $y(b) = 0$ （狄利克雷边界条件）",
+    "$p(a) y'(a) = 0$ 和 $p(b) y'(b) = 0$ （诺伊曼边界条件）",
+    "混合型边界条件也很常见。"
+  ],
+  "extracted_at": "2026-01-14T05:24:28.475715"
+}

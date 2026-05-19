@@ -1,0 +1,8 @@
+// 永久保留 [KEEP]
+{
+  "file": "venv\\Lib\\site-packages\\openai\\types\\responses\\response_function_call_output_item.py",
+  "type": "python",
+  "functions": [],
+  "classes": [],
+  "extracted_at": "2026-01-14T05:24:49.721918"
+}

@@ -1,0 +1,23 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\线性代数\\行列式\\拉普拉斯展开法.md",
+  "type": "document",
+  "headings": [
+    "步骤",
+    "相关内容"
+  ],
+  "key_points": [
+    "tags:",
+    "数学",
+    "\"[[---行列式---]]\"",
+    "\"[[行列式]]\"",
+    "Laplace expansion",
+    "展开法则",
+    "按行展开",
+    "Cyletix",
+    "Claude3",
+    "拉普拉斯展开法可以将行列式的计算化为低阶行列式的运算。",
+    "0\\begin{vmatrix}",
+    "# 相关内容"
+  ],
+  "extracted_at": "2026-01-14T05:24:31.674355"
+}

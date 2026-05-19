@@ -1,0 +1,26 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\Other\\李群李代数\\矩阵的迹.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "tags:",
+    "数学",
+    "\"[[--线性代数--]]\"",
+    "\"[[--李群李代数--]]\"",
+    "Cyletix",
+    "GPT-5",
+    "trace",
+    "迹",
+    "#Legacy_Draft: 简介",
+    "#Legacy_Draft: 定义",
+    "#Legacy_Draft: 性质",
+    "#Legacy_Draft: 几何与代数意义",
+    "在线性变换的角度, 迹是算子的\"总伸缩量\" ; 若 $\\operatorname{tr}(A)=0$, 表示整体体积不变或纯旋转性质. ",
+    "在李代数 $\\mathfrak{su}(n)$, $\\mathfrak{sl}(n)$ 中, 迹为零是定义条件之一, 对应\"保持体积\" 的群 ($SU(n), SL(n)$) . ",
+    "在量子力学中, 迹用于定义密度矩阵与期望值: $\\langle O \\rangle = \\operatorname{tr}(\\rho O)$. ",
+    "#Legacy_Draft: 向量的迹",
+    "#Legacy_Draft: 示例",
+    "#Legacy_Draft: 总结"
+  ],
+  "extracted_at": "2026-01-14T10:57:22.405449"
+}

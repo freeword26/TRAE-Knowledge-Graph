@@ -1,0 +1,28 @@
+{
+  "file": "docs\\feature_engineering_dictionaries\\knowledge_cards\\🧠-深度学习可解释性研究_知识架构.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "#Legacy_Draft: 概述",
+    "#Legacy_Draft: 核心概念与定义",
+    "#Legacy_Draft: 可解释性方法分类",
+    "#Legacy_Draft: 模型无关方法",
+    "#Legacy_Draft: 基于梯度的方法",
+    "#Legacy_Draft: 注意力机制可视化",
+    "#Legacy_Draft: 概念瓶颈模型",
+    "#Legacy_Draft: 代码实现",
+    "支持SHAP特征重要性计算",
+    "提供多种可解释性输出",
+    "支持任意CNN架构",
+    "可生成多类别注意力热力图",
+    "适用于图像分类和目标检测",
+    "cam.min()",
+    "original.min()) / (original.max() - original.min() + 1e-8)",
+    "alpha) * original + alpha * heatmap / 255.0",
+    "支持任意深度学习模型",
+    "提供图像超像素重要性",
+    "生成直观的区域贡献可视化",
+    "1).astype(np.int8)"
+  ],
+  "extracted_at": "2026-01-14T10:57:11.497498"
+}

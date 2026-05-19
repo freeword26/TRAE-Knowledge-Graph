@@ -1,0 +1,24 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\线性代数\\向量组\\线性空间.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "tags:",
+    "数学",
+    "\"[[---线性空间---]]\"",
+    "\"[[---向量组---]]\"",
+    "向量空间",
+    "Vector Space",
+    "Cyletix",
+    "#Legacy_Draft: 简介",
+    "**加法**：$V\\times V\\to V,\\ (u,v)\\mapsto u+v$",
+    "**标量乘法**：$F\\times V\\to V,\\ (a,v)\\mapsto a\\cdot v$",
+    "$(a + b) \\cdot u = a \\cdot u + b \\cdot u$。",
+    "$a \\cdot (u + v) = a \\cdot u + a \\cdot v$。",
+    "**实数向量空间**：$\\mathbb{R}^n$ 在通常的向量加法与数乘下构成实数域上的线性空间。  ",
+    "**复数向量空间**：$\\mathbb{C}^n$ 是复数域上的线性空间。  ",
+    "**多项式空间**：次数不超过 $n$ 的所有多项式集合 $P_n$ 构成线性空间。  ",
+    "**矩阵空间**：所有 $m\\times n$ 实矩阵的集合构成线性空间。"
+  ],
+  "extracted_at": "2026-01-14T10:57:23.796531"
+}

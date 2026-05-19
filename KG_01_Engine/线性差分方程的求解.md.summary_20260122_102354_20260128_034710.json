@@ -1,0 +1,28 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\Other\\差分方程\\线性差分方程的求解.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "tags:",
+    "数学",
+    "\"[[-高等数学-]]\"",
+    "GPT-4o",
+    "线性递推关系",
+    "#Legacy_Draft: 递推关系的本质",
+    "$a_n$ 是第 $n$ 项的值，",
+    "$c_1, c_2, \\dots, c_k$ 是常数系数，",
+    "$k$ 是递推关系的阶数。",
+    "c_1 r^{k-1} - c_2 r^{k-2} - \\cdots - c_k = 0",
+    "如果特征根存在重根（如 $r_1 = r_2$），通解中会包含项 $C_1 r^n + C_2 n r^n$，需要考虑多项式修正。",
+    "#Legacy_Draft: 应用",
+    "r - 1 = 0$。",
+    "$F_n = C_1 \\left(\\frac{1+\\sqrt{5}}{2}\\right)^n + C_2 \\left(\\frac{1-\\sqrt{5}}{2}\\right)^n$。",
+    "#Legacy_Draft: 示例",
+    "r^2 - r - 2 = 0$$",
+    "\\frac{\\sqrt{3}}{2}i, \\; r_3 = -\\frac{1}{2} + \\frac{\\sqrt{3}}{2}i$$",
+    "\\frac{\\sqrt{3}}{2}i\\right)^n + \\left(-\\frac{1}{2} + \\frac{\\sqrt{3}}{2}i\\right)^n$$",
+    "线性递推关系的形式类似于线性微分方程，而微分方程的解通常具有指数形式。差分方程的解法与之类似，假设解为幂次形式是解决此类问题的标准方法。",
+    "特征方程的根表示系统的基本增长或衰减模式，幂次形式能够直接反映递推关系的内在结构。"
+  ],
+  "extracted_at": "2026-01-14T10:57:21.561251"
+}

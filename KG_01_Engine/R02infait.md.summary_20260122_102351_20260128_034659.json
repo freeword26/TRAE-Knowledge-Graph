@@ -1,0 +1,28 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\Other\\例题\\九州過去問\\R02infait.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "tags:",
+    "例题",
+    "過去問",
+    "\"[[R02infait.pdf]]\"",
+    "Cyletix",
+    "#Legacy_Draft: 数学",
+    "#Legacy_Draft: 2. 微分方程式 Differential equation",
+    "1)\\frac{dy}{dx} = y^2 + 2x^3y - 3x^2.",
+    "x$ 给出。对于以下变换，绘制 $S$ 在 $w$ 平面上的影像区域 $S'$，并给出区域边界的方程：",
+    "\\sqrt{3}i)$；",
+    "\\sqrt{3}i)$；",
+    "\\sqrt{3}i)$",
+    "(3.0,0) node[right] {$u$};",
+    "(0,1.0) node[above] {$v$};",
+    "sqrt(3)});",
+    "sqrt(3)});",
+    "(B) -- (C) -- cycle;",
+    "(B) -- (C) -- cycle;",
+    "sqrt(3)}) {$S'$};",
+    "\\sqrt{3}i)$};"
+  ],
+  "extracted_at": "2026-01-14T10:57:16.980840"
+}

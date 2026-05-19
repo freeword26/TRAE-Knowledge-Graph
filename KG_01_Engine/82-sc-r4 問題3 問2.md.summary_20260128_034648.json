@@ -1,0 +1,18 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\Other\\例题\\東工過去問\\82-sc-r4 問題3 問2.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "tags:",
+    "数学",
+    "例题",
+    "\"[[82-sc-r4#問題3#問2]]\"",
+    "Cyletix",
+    "(1) 让我们假设总人口为 $N$。",
+    "罹患病的人口比例为 $p = \\frac{1}{2} = 0.5$。",
+    "罹患病的人被检测为阳性的概率为 $P(\\text{阳性}|\\text{罹患}) = 0.6$。",
+    "没有罹患病的人被错误检测为阳性的概率为 $P(\\text{阳性}|\\text{未罹患}) = 0.04$。",
+    "0.54 \\cdot 0.6^n \\cdot 0.05 \\geq 0.036 \\cdot 0.04^n \\cdot 0.95$$"
+  ],
+  "extracted_at": "2026-01-14T05:24:28.356353"
+}

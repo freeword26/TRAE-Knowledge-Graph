@@ -1,0 +1,28 @@
+{
+  "file": "obsidian_toolkit\\dataview\\trae_queries\\software_development\\02_代码质量指标.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "**${category}**: ${items.length}个文件, 平均评分: ${avgScore.toFixed(1)}分`);",
+    "a.score);",
+    "parseFloat(a[2]));",
+    "90*24*60*60*1000);",
+    "i, 1);",
+    "b.coverage)",
+    "90*24*60*60*1000);",
+    "i, 1);",
+    "本查询需要文档包含特定的前置元数据字段：",
+    "`code_quality_score`: 代码质量评分（0-100）",
+    "`quality_category`: 质量类别",
+    "`review_status`: 审查状态",
+    "`last_review_date`: 最后审查日期",
+    "`complexity_score`: 复杂度评分",
+    "`complexity_level`: 复杂度级别",
+    "`functions_count`: 函数数量",
+    "`lines_of_code`: 代码行数",
+    "`technical_debt_type`: 技术债务类型",
+    "`debt_severity`: 债务严重程度（1-10）",
+    "`debt_description`: 债务描述"
+  ],
+  "extracted_at": "2026-01-14T10:57:24.548616"
+}

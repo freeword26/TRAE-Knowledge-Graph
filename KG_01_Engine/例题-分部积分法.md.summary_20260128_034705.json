@@ -1,0 +1,16 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\Other\\例题\\例题-分部积分法.md",
+  "type": "document",
+  "headings": [
+    "求解 $\\int e^{-x}\\cdot \\sin(x)dx$ ",
+    "思路",
+    "注意点"
+  ],
+  "key_points": [
+    "tags:",
+    "数学",
+    "\"[[分部积分法]]\"",
+    "# 求解 $\\int e^{-x}\\cdot \\sin(x)dx$ "
+  ],
+  "extracted_at": "2026-01-14T05:24:26.872789"
+}

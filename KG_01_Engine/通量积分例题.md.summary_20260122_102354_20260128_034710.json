@@ -1,0 +1,21 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\Other\\例题\\東工過去問\\通量积分例题.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "tags:",
+    "数学",
+    "\"[[82-sc-r5]]\"",
+    "在直角坐标系中，考虑一个由 $\\{x, y, z\\}$ 坐标定义的三维空间。给定的区域 $D$ 是由条件 $x^2 + y^2 \\leq 1$ 和 $0 \\leq z \\leq 1$ 定义的，它可以被看作是一个直径在 $xy$-平面上、高为1的圆柱体。",
+    "底面的法线向量向下（即 $-z$ 方向），所以 $d\\mathbf{S} = (0, 0, -1) \\, dA$。",
+    "顶面的法线向量向上（即 $+z$ 方向），所以 $d\\mathbf{S} = (0, 0, 1) \\, dA$。",
+    "在底面和顶面，向量场 $\\mathbf{F} = (x, y, 0)$，所以 $\\mathbf{F} \\cdot d\\mathbf{S} = 0$，因此底面和顶面对通量的贡献为零。",
+    "侧面是一个圆柱面，其法向量与 $z$ 轴无关，且沿 $r$ 方向（从圆心向外），所以 $d\\mathbf{S}$ 在 $xy$-平面上的分量可以表示为 $d\\mathbf{S} = (x, y, 0) \\frac{1}{\\sqrt{x^2 + y^2}} \\, ds \\, dz$，其中 $ds$ 是圆的微分弧长。",
+    "由于 $\\mathbf{F} = (x, y, 0)$ 和 $d\\mathbf{S} = (x, y, 0) \\, dz$（归一化后），则 $\\mathbf{F} \\cdot d\\mathbf{S} = (x^2 + y^2) \\, dz$。",
+    "你提到的公式 $\\int_{\\partial D} \\mathbf{F} \\cdot d\\mathbf{S}$ 表示的是向量场 $\\mathbf{F}$ 通过封闭表面 $\\partial D$ 的通量。具体来说：",
+    "底面：$z = 0$，$x^2 + y^2 \\leq 1$",
+    "顶面：$z = 1$，$x^2 + y^2 \\leq 1$",
+    "侧面：$0 \\leq z \\leq 1$，$x^2 + y^2 = 1$"
+  ],
+  "extracted_at": "2026-01-14T10:57:19.164641"
+}

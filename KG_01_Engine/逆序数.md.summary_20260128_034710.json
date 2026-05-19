@@ -1,0 +1,13 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\线性代数\\行列式\\逆序数.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "tags:",
+    "数学",
+    "\"[[---行列式---]]\"",
+    "Cyletix",
+    "$$\\text{逆序数} = \\sum_{i=1}^{n-1} \\sum_{j=i+1}^{n} [\\sigma_i > \\sigma_j]$$"
+  ],
+  "extracted_at": "2026-01-14T05:24:31.691311"
+}

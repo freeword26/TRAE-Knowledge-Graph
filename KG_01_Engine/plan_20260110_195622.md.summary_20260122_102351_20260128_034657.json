@@ -1,0 +1,28 @@
+{
+  "file": ".trae\\documents\\plan_20260110_195622.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "**01_Ingestion_Agent/**",
+    "`raw/` - 原始文档存放",
+    "`processed/` - 处理后的内容",
+    "`scripts/` - 专用洗涤脚本",
+    "`.traecontext` - Agent 1 上下文配置",
+    "**02_Processing_Agent/**",
+    "`mapping_configs/` - 映射逻辑",
+    "`graph_stats/` - 图谱统计数据",
+    "`scripts/` - 图谱处理脚本",
+    "`.traecontext` - Agent 2 上下文配置",
+    "**03_Storage_Agent/**",
+    "`templates/` - 导出模板",
+    "`obsidian_sync/` - Obsidian 同步脚本",
+    "`storage/` - 存储目录",
+    "`.traecontext` - Agent 3 上下文配置",
+    "**shared_resources/**",
+    "`lexicons/` - 词库",
+    "`schemas/` - Schema 定义",
+    "`config/` - 配置文件",
+    "**创建 .cursorrules 文件**：在项目根目录"
+  ],
+  "extracted_at": "2026-01-14T10:57:09.653446"
+}

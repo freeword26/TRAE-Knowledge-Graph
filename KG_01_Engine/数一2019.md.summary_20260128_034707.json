@@ -1,0 +1,39 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\Other\\例题\\高数1真题\\数一2019.md",
+  "type": "document",
+  "headings": [
+    "一、选择题",
+    "(1)",
+    "(1)",
+    "(2)",
+    "(2)",
+    "(3)",
+    "(3)",
+    "(4)",
+    "(4)",
+    "(5)"
+  ],
+  "key_points": [
+    "tags:",
+    "数学",
+    "例题",
+    "真题",
+    "# 一、选择题",
+    "- 用对tan用泰勒展开，得$\\displaystyle   \\tan x=x+\\frac{x^3}{3}+o\\left(x^3\\right)$",
+    "$\\displaystyle  \\xrightarrow[]{\\text{代入题式}}x-\\tan x=-\\frac{x^3}{3}+o\\left(x^3\\right)$",
+    "- 确定是否连续:看左右极限是否相等，是否等于函数值",
+    "$\\displaystyle f(0)=0$·$0=0$",
+    "$\\displaystyle   f\\left(0^{-}\\right)=\\lim _{x \\rightarrow 0^{-}}\\left(-x^2\\right)=0$",
+    "$\\displaystyle f\\left(0^{+}\\right)=\\lim _{x \\rightarrow 0^{+}} x \\ln x=\\lim _{x \\rightarrow 0^{+}} \\frac{\\ln x}{1 / x}=\\lim _{x \\rightarrow 0^{+}} \\frac{\\frac{1}{x}}{-\\frac{1}{x^2}}=0$",
+    "左极限=右极限=函数值，则连续",
+    "可导必然连续，连续不一定可导",
+    "$\\displaystyle  f_{{-}}^{\\prime}(0)=\\lim _{x \\rightarrow 0^{-}} \\frac{f(x)-f(0)}{x}=\\lim _{x \\rightarrow 0^{-}} \\frac{-x^2}{x}=0$",
+    "$\\displaystyle  f_{+}^{\\prime}(0)=\\lim _{x \\rightarrow 0^{+}} \\frac{x \\ln x}{x}=\\lim _{x \\rightarrow 0^{+}} \\ln x=\\infty$",
+    "左右导数不相等，则不可导",
+    "通过画图来判断函数f(x)是否是极值点",
+    "$\\displaystyle \\begin{aligned} \\begin{cases}-\\delta < x < 0 \\text{时}, f(x) = x|x| < 0 \\\\0 < x < \\delta \\text{时}, f(x) = x\\ln x < 0\\end{cases} \\end{aligned}$",
+    "于是 $\\displaystyle \\begin{aligned} x \\in (-\\delta, \\delta) \\end{aligned}$ 时，有 $\\displaystyle \\begin{aligned} f(x) < f(0) \\end{aligned}$，这是极大值<br>![|200](/_assets_/Images/20241209080025.png)",
+    "答 应选 B."
+  ],
+  "extracted_at": "2026-01-14T05:24:28.455513"
+}

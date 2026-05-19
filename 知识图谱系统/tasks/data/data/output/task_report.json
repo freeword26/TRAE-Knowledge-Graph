@@ -1,0 +1,16 @@
+// 永久保留 [KEEP]
+{
+  "task_id": "P1-02",
+  "task_name": "术语级单元提取（IPC分类+LLM术语发现）",
+  "start_time": "2026-02-09T20:00:11.936995",
+  "end_time": "2026-02-09T20:00:11.956011",
+  "status": "completed",
+  "progress": 100,
+  "results": {
+    "total_documents": 3,
+    "total_terms_extracted": 43,
+    "execution_time_seconds": 0.018306732177734375,
+    "average_execution_time_per_document": 0.006102244059244792,
+    "output_directory": "f:\\软件开发\\00-项目规划\\02_项目规划\\tasks\\P1-02_术语级单元提取\\data\\output"
+  }
+}

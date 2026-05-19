@@ -1,0 +1,17 @@
+{
+  "file": "venv\\Lib\\site-packages\\trio\\_core\\_generated_io_windows.py",
+  "type": "python",
+  "functions": [
+    "wait_readable",
+    "wait_writable",
+    "notify_closing",
+    "register_with_iocp",
+    "wait_overlapped",
+    "write_overlapped",
+    "readinto_overlapped",
+    "current_iocp",
+    "monitor_completion_key"
+  ],
+  "classes": [],
+  "extracted_at": "2026-01-14T05:25:26.497498"
+}

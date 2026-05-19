@@ -1,0 +1,22 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\微积分\\极限\\极限运算法则.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "tags:",
+    "数学",
+    "\"[[---极限与连续---]]\"",
+    "Cyletix",
+    "DeepSeekR1",
+    "#Legacy_Draft: 简介",
+    "#Legacy_Draft: 线性运算",
+    "计算示例  ",
+    "#Legacy_Draft: 非线性运算",
+    "#Legacy_Draft: 复合运算",
+    "#Legacy_Draft: 无穷小运算",
+    "#Legacy_Draft: 注意事项",
+    "若$\\lim f(x)\\neq0$，$\\lim f/g$为无穷大",
+    "若$\\lim f(x)=0$，需用[[洛必达法则]]或[[泰勒展开]]"
+  ],
+  "extracted_at": "2026-01-14T10:57:23.218423"
+}

@@ -1,0 +1,21 @@
+// 永久保留 [KEEP]
+{
+  "file": "venv\\Lib\\site-packages\\trio\\_tools\\gen_exports.py",
+  "type": "python",
+  "functions": [
+    "is_function",
+    "is_public",
+    "get_public_methods",
+    "create_passthrough_args",
+    "f",
+    "run_black",
+    "run_ruff",
+    "run_linters",
+    "gen_public_wrappers_source",
+    "matches_disk_files",
+    "process",
+    "main"
+  ],
+  "classes": [],
+  "extracted_at": "2026-01-14T05:25:26.909010"
+}

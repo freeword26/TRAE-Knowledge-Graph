@@ -1,0 +1,28 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\Other\\说明\\tikz绘图标准.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "tags:",
+    "数学",
+    "规则",
+    "#Legacy_Draft: 简介",
+    "chemfig",
+    "tikz-cd",
+    "circuitikz",
+    "pgfplots",
+    "array",
+    "amsmath",
+    "amstext",
+    "amsfonts",
+    "amssymb",
+    "tikz-3dplot",
+    "3D线图: `\\usepackage{tikz-3dplot}`",
+    "网格图: `\\usepackage{pgfplots}`",
+    "电路: `\\usepackage{circuitikz}`",
+    "交换图: `\\usepackage{tikz-cd}`",
+    "有机化学: `\\usepackage{chemfig}`",
+    "`\\documentclass{article}`"
+  ],
+  "extracted_at": "2026-01-14T10:57:22.708686"
+}

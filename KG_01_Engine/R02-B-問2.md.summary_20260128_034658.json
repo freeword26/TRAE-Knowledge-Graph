@@ -1,0 +1,39 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\Other\\例题\\九州過去問\\R02-B-問2.md",
+  "type": "document",
+  "headings": [
+    "题目",
+    "问题",
+    "GPT-4o",
+    "解答",
+    "1. 使用二进制熵函数表达条件熵 $H(Y | X)$",
+    "2. 若 $\\beta = 1 - \\gamma$，求使相互信息量 $I(X; Y)$ 最大化的 $\\alpha$ 值，并用二进制熵函数及 $\\alpha, \\beta$ 表达 $I(X; Y)$ 的最大值",
+    "3. 固定 $\\alpha, \\beta$，使 $I(X; Y)$ 最小化",
+    "问题 3：固定 $\\alpha, \\beta$，求使 $I(X; Y)$ 最小化的 $\\gamma$",
+    "条件 1：最小化 $I(X; Y)$",
+    "结论："
+  ],
+  "key_points": [
+    "tags:",
+    "信息论",
+    "例题",
+    "過去問",
+    "Cyletix",
+    "\"[[R02infait]]\"",
+    "# 题目",
+    "$P(X = 0) = \\alpha$",
+    "$P(X = 1) = 1 - \\alpha$",
+    "$P(Y = 0 | X = 0) = \\beta$",
+    "$P(Y = 1 | X = 0) = 1 - \\beta$",
+    "$P(Y = 0 | X = 1) = \\gamma$",
+    "$P(Y = 1 | X = 1) = 1 - \\gamma$",
+    "(1-p) \\log (1-p), & \\text{如果 } 0 < p < 1 \\\\",
+    "\\gamma$，求使相互信息量 $I(X; Y)$ 最大化的 $\\alpha$ 值，并用二进制熵函数及 $\\alpha, \\beta$ 表达 $I(X; Y)$ 的最大值。",
+    "# GPT-4o",
+    "当 $X = 0$ 时，$P(Y = 0 | X = 0) = \\beta$ 和 $P(Y = 1 | X = 0) = 1 - \\beta$；",
+    "当 $X = 1$ 时，$P(Y = 0 | X = 1) = \\gamma$ 和 $P(Y = 1 | X = 1) = 1 - \\gamma$。",
+    "(1-p) \\log (1-p) \\quad \\text{(如果 } 0 < p < 1\\text{)}",
+    "\\alpha) h(\\gamma)"
+  ],
+  "extracted_at": "2026-01-14T05:24:27.498552"
+}

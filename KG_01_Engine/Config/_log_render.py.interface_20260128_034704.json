@@ -1,0 +1,10 @@
+{
+  "file": "venv\\Lib\\site-packages\\rich\\_log_render.py",
+  "type": "python",
+  "functions": [
+    "__init__",
+    "__call__"
+  ],
+  "classes": [],
+  "extracted_at": "2026-01-14T05:25:19.359103"
+}

@@ -1,0 +1,33 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\微积分\\解析几何\\外积.md",
+  "type": "document",
+  "headings": [
+    "外积",
+    "外积的行列式表示",
+    "推论",
+    "反对称矩阵表示外积"
+  ],
+  "key_points": [
+    "tags:",
+    "数学",
+    "\"[[向量运算]]\"",
+    "向量积",
+    "叉积",
+    "cross product",
+    "vector product",
+    "external product",
+    "叉乘",
+    "Cyletix",
+    "# 外积",
+    "交换律: $\\vec{a}\\times\\vec{b}=-\\vec{b}\\times\\vec{a}$",
+    "与向量加法的分配律：${} \\vec a\\times(\\vec b +\\vec c)=\\vec a\\times \\vec b+\\vec a\\times \\vec c {}$",
+    "与实数乘法的结合律：$k(\\vec a×\\vec b) = (k\\vec a)×\\vec b = \\vec a×(k\\vec b)$",
+    "### 反对称矩阵表示外积",
+    "a_3 b_2 \\\\",
+    "a_1 b_3 \\\\",
+    "a_2 b_1",
+    "\\omega_3 y \\\\",
+    "\\omega_1 z \\\\"
+  ],
+  "extracted_at": "2026-01-14T05:24:30.227170"
+}

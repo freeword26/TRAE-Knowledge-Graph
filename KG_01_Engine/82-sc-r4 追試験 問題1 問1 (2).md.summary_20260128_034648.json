@@ -1,0 +1,22 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\Other\\例题\\東工過去問\\82-sc-r4 追試験 問題1 問1 (2).md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "tags:",
+    "数学",
+    "例题",
+    "\"[[82-sc-r4#追試験#問題1#問1#(2)]]\"",
+    "Cyletix",
+    "为了计算参数方程 $x = \\theta - \\sin \\theta$ 和 $y = 1 - \\cos \\theta$ 在 $0 < \\theta < 2\\pi$ 范围内的弧长，我们需要使用弧长公式。对于参数方程 $x = f(\\theta)$ 和 $y = g(\\theta)$，弧长 $L$ 可以表示为：",
+    "\\sin \\theta$ 和 $y = 1 - \\cos \\theta$，我们先计算它们对 $\\theta$ 的导数：",
+    "\\sin \\theta) = 1 - \\cos \\theta",
+    "\\cos \\theta) = \\sin \\theta",
+    "\\cos \\theta)^2 + (\\sin \\theta)^2} \\, d\\theta",
+    "\\cos \\theta)^2 + (\\sin \\theta)^2$ 可以化简为：",
+    "\\cos \\theta)^2 + (\\sin \\theta)^2 = 1 - 2\\cos \\theta + \\cos^2 \\theta + \\sin^2 \\theta = 2 - 2\\cos \\theta",
+    "2\\cos \\theta} \\, d\\theta = \\int_0^{2\\pi} \\sqrt{2(1 - \\cos \\theta)} \\, d\\theta = \\int_0^{2\\pi} \\sqrt{4\\sin^2 \\left(\\frac{\\theta}{2}\\right)} \\, d\\theta",
+    "\\sin \\theta$， $y = 1 - \\cos \\theta$ 在 $0 < \\theta < 2\\pi$ 范围内的弧长为 8。"
+  ],
+  "extracted_at": "2026-01-14T05:24:28.360168"
+}

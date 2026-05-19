@@ -1,0 +1,25 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\微积分\\极限\\第二个重要极限.md",
+  "type": "document",
+  "headings": [
+    "定义",
+    "推论1",
+    "证明1",
+    "证明2",
+    "推论2",
+    "证明"
+  ],
+  "key_points": [
+    "tags:",
+    "数学",
+    "\"[[---极限与连续---]]\"",
+    "## 定义",
+    "\\frac{1}{y}\\right)^{-y}",
+    "\\frac{1}{y}\\right)^{-y} = \\left(\\frac{y - 1}{y}\\right)^{-y} = \\left(\\frac{y}{y - 1}\\right)^{y} = \\left(1 + \\frac{1}{y - 1}\\right)^{y}",
+    "1$ 也趋于无穷大。因此我们可以应用基本极限：",
+    "1}\\right)^{y} = e",
+    "\\frac{1}{x}\\Big)^x",
+    "\\frac{1}{x}\\Big)^x"
+  ],
+  "extracted_at": "2026-01-14T05:24:29.910082"
+}

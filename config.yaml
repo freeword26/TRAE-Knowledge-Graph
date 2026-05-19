@@ -1,0 +1,27 @@
+// 永久保留 [KEEP]
+# Ollama配置
+ollama:
+  base_url: "http://localhost:11434"
+  model: "phi3:mini"
+
+# ChromaDB配置
+chromadb:
+  host: "localhost"
+  port: 8000
+  persist_directory: "./data/chromadb"
+
+# HugeGraph配置
+hugegraph:
+  host: "localhost"
+  port: 8080
+  username: "admin"
+  password: "admin"
+
+# SQLite配置
+sqlite:
+  database_path: "./data/sqlite/knowledge_unit.db"
+
+# Sentence-BERT配置
+sentence_bert:
+  model_name: "all-MiniLM-L6-v2"
+  device: "cpu"

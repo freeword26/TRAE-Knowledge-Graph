@@ -1,0 +1,28 @@
+{
+  "file": "obsidian_toolkit\\dataview\\trae_queries\\software_development\\01_开发进度跟踪.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "a[1]);",
+    "**${priority}**: ${items.length}个项目, 平均进度: ${avgProgress.toFixed(1)}%`);",
+    "a[1]);",
+    "7*24*60*60*1000);",
+    "i*24*60*60*1000);",
+    "parseFloat(a[3]));",
+    "本查询需要文档包含特定的前置元数据字段：",
+    "`project_type`: 项目类型（software）",
+    "`status`: 项目状态（未开始、进行中、已完成、暂停等）",
+    "`progress`: 项目进度（0-100）",
+    "`priority`: 优先级（普通、高、紧急等）",
+    "`start_date`: 开始日期",
+    "`due_date`: 截止日期",
+    "`completion_date`: 完成日期",
+    "`current_milestone`: 当前里程碑",
+    "`milestone_progress`: 里程碑进度（0-100）",
+    "`milestone_deadline`: 里程碑截止日期",
+    "`task_type`: 任务类型",
+    "`task_status`: 任务状态",
+    "`assigned_to`: 负责人"
+  ],
+  "extracted_at": "2026-01-14T10:57:24.536496"
+}

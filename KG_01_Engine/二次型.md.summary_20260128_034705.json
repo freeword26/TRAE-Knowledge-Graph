@@ -1,0 +1,29 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\线性代数\\相似变换\\二次型.md",
+  "type": "document",
+  "headings": [
+    "背景",
+    "定义",
+    "计算",
+    "示例",
+    "补充",
+    "应用"
+  ],
+  "key_points": [
+    "tags:",
+    "数学",
+    "\"[[---相似变换---]]\"",
+    "Cyletix",
+    "DeepSeekR1",
+    "## 背景",
+    "$\\vec{x}$ 是$n$维列向量",
+    "$A$ 是**唯一确定**的$n \\times n$对称矩阵（$a_{ij}=a_{ji}$）",
+    "交叉项$x_i x_j$的系数对应$2a_{ij}$（当$i \\neq j$时）",
+    "## 计算",
+    "x_2^2 \\Rightarrow A = \\begin{bmatrix}",
+    "## 示例",
+    "## 补充",
+    "## 应用"
+  ],
+  "extracted_at": "2026-01-14T05:24:31.143910"
+}

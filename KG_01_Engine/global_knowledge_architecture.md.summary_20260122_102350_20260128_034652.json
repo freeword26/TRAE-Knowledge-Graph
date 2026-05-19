@@ -1,0 +1,39 @@
+{
+  "file": "docs\\feature_engineering_dictionaries\\vocabularies\\geography_history_climate\\global_knowledge_architecture.md",
+  "type": "document",
+  "headings": [
+    "实体唯一标识",
+    "名称",
+    "中文名称",
+    "实体类型",
+    "地理位置",
+    "坐标",
+    "边界框",
+    "层级关系",
+    "父级实体ID",
+    "子级实体ID列表"
+  ],
+  "key_points": [
+    "亚洲 (Asia)",
+    "欧洲 (Europe) ",
+    "北美洲 (North America)",
+    "南美洲 (South America)",
+    "非洲 (Africa)",
+    "大洋洲 (Oceania)",
+    "南极洲 (Antarctica)",
+    "按发展水平：发达国家、发展中国家、最不发达国家",
+    "按地区：东亚、东南亚、南亚、西亚、欧洲、北美等",
+    "按政治体系：民主国家、专制国家、联邦制等",
+    "前寒武纪 (Precambrian)",
+    "古生代 (Paleozoic)",
+    "中生代 (Mesozoic)",
+    "新生代 (Cenozoic)",
+    "史前时代 (Prehistory)",
+    "古代文明 (Ancient Civilizations)",
+    "中世纪 (Middle Ages)",
+    "近世 (Early Modern Period)",
+    "近代 (Modern Period)",
+    "现代 (Contemporary Period)"
+  ],
+  "extracted_at": "2026-01-14T10:57:14.607611"
+}

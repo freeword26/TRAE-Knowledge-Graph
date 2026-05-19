@@ -1,0 +1,17 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\微积分\\重积分\\三重积分.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "tags:",
+    "数学",
+    "\"[[---重积分---]]\"",
+    "Cyletix",
+    "GPT-4",
+    "三重积分用于计算在三维空间区域上的函数的积分。假设我们有一个函数$f(x, y, z)$，并且我们希望在区域$E$上对该函数进行积分。三重积分的表示形式如下：",
+    "#Legacy_Draft: 直角坐标",
+    "#Legacy_Draft: [[柱面坐标]]",
+    "#Legacy_Draft: [[球面坐标]]"
+  ],
+  "extracted_at": "2026-01-14T10:57:23.398401"
+}

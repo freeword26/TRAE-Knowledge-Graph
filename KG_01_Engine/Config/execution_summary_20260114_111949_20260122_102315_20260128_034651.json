@@ -1,0 +1,3588 @@
+{
+  "timestamp": "2026-01-14T11:19:49.487939",
+  "harvest": {
+    "total_content": 20,
+    "sources": {
+      "arxiv": 0,
+      "zhihu": 0,
+      "blog": 0,
+      "github": 20,
+      "gitee": 0
+    },
+    "last_harvest_time": "2026-01-14T11:19:48.299447",
+    "output_file": "input_source\\harvested_content_20260114_111948.json"
+  },
+  "distill": {
+    "timestamp": "2026-01-14T11:19:49.424987",
+    "total_documents": 60,
+    "project_documents": 60,
+    "article_documents": 0,
+    "summary": {
+      "graph_stats": {
+        "nodes": 20,
+        "edges": 43
+      },
+      "important_nodes": [
+        [
+          "模型",
+          9
+        ],
+        [
+          "技术突破",
+          9
+        ],
+        [
+          "平台已实现从",
+          8
+        ],
+        [
+          "策略保护用户隐私",
+          8
+        ],
+        [
+          "流程支持",
+          8
+        ],
+        [
+          "方案",
+          8
+        ],
+        [
+          "系统是一个深度融合自",
+          6
+        ],
+        [
+          "技术的智能教育辅助平",
+          6
+        ],
+        [
+          "技术解决传统学习模式",
+          6
+        ],
+        [
+          "智辅学习系统",
+          6
+        ]
+      ],
+      "entity_type_distribution": {
+        "技术": 12,
+        "产品": 5,
+        "方法": 3
+      },
+      "relation_type_distribution": {
+        "应用": 33,
+        "依赖": 10
+      }
+    },
+    "results": [
+      {
+        "document": {
+          "name": "graphrag-engineering-pdfs",
+          "description": "Ontology, and Knowledge graph based RAG that uses local LLM.",
+          "stars": 24,
+          "forks": 4,
+          "language": "Python",
+          "created_at": "2026-01-03T13:59:34Z",
+          "updated_at": "2026-01-11T01:24:41Z",
+          "url": "https://github.com/tvlnsiva/graphrag-engineering-pdfs",
+          "source": "github",
+          "timestamp": "2026-01-14T11:16:57.330502",
+          "content": "项目名称: graphrag-engineering-pdfs 项目描述: Ontology, and Knowledge graph based RAG that uses local LLM. 主要语言: Python 星标数: 24 分支数: 4 创建时间: 2026-01-03T13:59:34Z 更新时间: 2026-01-11T01:24:41Z",
+          "title": "graphrag-engineering-pdfs"
+        },
+        "entities": [],
+        "relationships": [],
+        "graph_stats": {
+          "nodes": 0,
+          "edges": 0
+        }
+      },
+      {
+        "document": {
+          "name": "rlm-replication-study",
+          "description": "Replication study: Stateful Knowledge Graph Traversal vs Recursive Language Models. 87.8% accuracy on real OOLONG dataset vs RLM's 23-58% F1.",
+          "stars": 6,
+          "forks": 1,
+          "language": "Python",
+          "created_at": "2026-01-04T04:40:56Z",
+          "updated_at": "2026-01-13T14:58:55Z",
+          "url": "https://github.com/Cornjebus/rlm-replication-study",
+          "source": "github",
+          "timestamp": "2026-01-14T11:16:57.330513",
+          "content": "项目名称: rlm-replication-study 项目描述: Replication study: Stateful Knowledge Graph Traversal vs Recursive Language Models. 87.8% accuracy on real OOLONG dataset vs RLM's 23-58% F1. 主要语言: Python 星标数: 6 分支数: 1 创建时间: 2026-01-04T04:40:56Z 更新时间: 2026-01-13T14:58:55Z",
+          "title": "rlm-replication-study"
+        },
+        "entities": [],
+        "relationships": [],
+        "graph_stats": {
+          "nodes": 0,
+          "edges": 0
+        }
+      },
+      {
+        "document": {
+          "name": "memex",
+          "description": "A personal knowledge base designed for AI-assisted workflows. Features hybrid search combining BM25 keyword matching with semantic embeddings, a token-efficient CLI (mx) optimized for AI coding agents, MCP server integration for Claude Desktop, Obsidian-style bidirectional wiki links, and an interactive web explorer with graph visualization",
+          "stars": 6,
+          "forks": 1,
+          "language": "Python",
+          "created_at": "2026-01-06T18:48:08Z",
+          "updated_at": "2026-01-13T17:02:55Z",
+          "url": "https://github.com/chriskd/memex",
+          "source": "github",
+          "timestamp": "2026-01-14T11:16:57.330516",
+          "content": "项目名称: memex 项目描述: A personal knowledge base designed for AI-assisted workflows. Features hybrid search combining BM25 keyword matching with semantic embeddings, a token-efficient CLI (mx) optimized for AI coding agents, MCP server integration for Claude Desktop, Obsidian-style bidirectional wiki links, and an interactive web explorer with graph visualization 主要语言: Python 星标数: 6 分支数: 1 创建时间: 2026-01-06T18:48:08Z 更新时间: 2026-01-13T17:02:55Z",
+          "title": "memex"
+        },
+        "entities": [],
+        "relationships": [],
+        "graph_stats": {
+          "nodes": 0,
+          "edges": 0
+        }
+      },
+      {
+        "document": {
+          "name": "Time-Series-Knowledge-Graph",
+          "description": "一个基于FastAPI和Neo4j构建的时间序列知识图谱系统，支持从文本中自动提取实体和关系，构建动态知识图谱，并提供高效的查询和分析能力。",
+          "stars": 3,
+          "forks": 0,
+          "language": "Python",
+          "created_at": "2026-01-09T08:29:43Z",
+          "updated_at": "2026-01-09T08:59:23Z",
+          "url": "https://github.com/saltyfish-kiri/Time-Series-Knowledge-Graph",
+          "source": "github",
+          "timestamp": "2026-01-14T11:16:57.330518",
+          "content": "项目名称: Time-Series-Knowledge-Graph 项目描述: 一个基于FastAPI和Neo4j构建的时间序列知识图谱系统，支持从文本中自动提取实体和关系，构建动态知识图谱，并提供高效的查询和分析能力。 主要语言: Python 星标数: 3 分支数: 0 创建时间: 2026-01-09T08:29:43Z 更新时间: 2026-01-09T08:59:23Z",
+          "title": "Time-Series-Knowledge-Graph"
+        },
+        "entities": [
+          {
+            "text": "系统",
+            "type": "技术",
+            "start": 68,
+            "end": 70,
+            "confidence": 0.8
+          },
+          {
+            "text": "建的时间序列知识图谱系统",
+            "type": "产品",
+            "start": 58,
+            "end": 70,
+            "confidence": 0.8
+          }
+        ],
+        "relationships": [],
+        "graph_stats": {
+          "nodes": 2,
+          "edges": 0
+        }
+      },
+      {
+        "document": {
+          "name": "axm-genesis",
+          "description": "Compiles documents into signed, verifiable knowledge graphs that work offline forever.",
+          "stars": 3,
+          "forks": 1,
+          "language": "Python",
+          "created_at": "2026-01-02T18:40:41Z",
+          "updated_at": "2026-01-12T19:16:23Z",
+          "url": "https://github.com/BigBirdReturns/axm-genesis",
+          "source": "github",
+          "timestamp": "2026-01-14T11:16:57.330519",
+          "content": "项目名称: axm-genesis 项目描述: Compiles documents into signed, verifiable knowledge graphs that work offline forever. 主要语言: Python 星标数: 3 分支数: 1 创建时间: 2026-01-02T18:40:41Z 更新时间: 2026-01-12T19:16:23Z",
+          "title": "axm-genesis"
+        },
+        "entities": [],
+        "relationships": [],
+        "graph_stats": {
+          "nodes": 2,
+          "edges": 0
+        }
+      },
+      {
+        "document": {
+          "name": "Paper-Knowledge-Graph-Pipeline",
+          "description": "Paper-Knowledge-Graph-Pipeline for ideal to story",
+          "stars": 2,
+          "forks": 0,
+          "language": "Python",
+          "created_at": "2026-01-02T11:16:44Z",
+          "updated_at": "2026-01-10T14:25:26Z",
+          "url": "https://github.com/yue-yue-t/Paper-Knowledge-Graph-Pipeline",
+          "source": "github",
+          "timestamp": "2026-01-14T11:16:57.330521",
+          "content": "项目名称: Paper-Knowledge-Graph-Pipeline 项目描述: Paper-Knowledge-Graph-Pipeline for ideal to story 主要语言: Python 星标数: 2 分支数: 0 创建时间: 2026-01-02T11:16:44Z 更新时间: 2026-01-10T14:25:26Z",
+          "title": "Paper-Knowledge-Graph-Pipeline"
+        },
+        "entities": [],
+        "relationships": [],
+        "graph_stats": {
+          "nodes": 2,
+          "edges": 0
+        }
+      },
+      {
+        "document": {
+          "name": "obsidian-graph-mcp",
+          "description": "Semantic knowledge graph navigation for Obsidian or markdown vaults using AI-powered vector embeddings and PostgreSQL+pgvector",
+          "stars": 2,
+          "forks": 0,
+          "language": "Python",
+          "created_at": "2026-01-07T23:04:31Z",
+          "updated_at": "2026-01-12T03:24:29Z",
+          "url": "https://github.com/drewburchfield/obsidian-graph-mcp",
+          "source": "github",
+          "timestamp": "2026-01-14T11:16:57.330522",
+          "content": "项目名称: obsidian-graph-mcp 项目描述: Semantic knowledge graph navigation for Obsidian or markdown vaults using AI-powered vector embeddings and PostgreSQL+pgvector 主要语言: Python 星标数: 2 分支数: 0 创建时间: 2026-01-07T23:04:31Z 更新时间: 2026-01-12T03:24:29Z",
+          "title": "obsidian-graph-mcp"
+        },
+        "entities": [],
+        "relationships": [],
+        "graph_stats": {
+          "nodes": 2,
+          "edges": 0
+        }
+      },
+      {
+        "document": {
+          "name": "knowledge-graph",
+          "description": "",
+          "stars": 1,
+          "forks": 0,
+          "language": "Python",
+          "created_at": "2026-01-11T11:51:07Z",
+          "updated_at": "2026-01-11T11:56:02Z",
+          "url": "https://github.com/wangzuge/knowledge-graph",
+          "source": "github",
+          "timestamp": "2026-01-14T11:16:57.330524",
+          "content": "项目名称: knowledge-graph 主要语言: Python 星标数: 1 分支数: 0 创建时间: 2026-01-11T11:51:07Z 更新时间: 2026-01-11T11:56:02Z",
+          "title": "knowledge-graph"
+        },
+        "entities": [],
+        "relationships": [],
+        "graph_stats": {
+          "nodes": 2,
+          "edges": 0
+        }
+      },
+      {
+        "document": {
+          "name": "semantic_knowledge_graph",
+          "description": "Builds a knowledge graph tool that extracts semantic structure from text, projects the high-dimensional semantic space to 3D, and renders an interactive visualization where position encodes meaning",
+          "stars": 1,
+          "forks": 0,
+          "language": "HTML",
+          "created_at": "2026-01-12T13:30:01Z",
+          "updated_at": "2026-01-12T15:54:24Z",
+          "url": "https://github.com/rohanvinaik/semantic_knowledge_graph",
+          "source": "github",
+          "timestamp": "2026-01-14T11:16:57.330525",
+          "content": "项目名称: semantic_knowledge_graph 项目描述: Builds a knowledge graph tool that extracts semantic structure from text, projects the high-dimensional semantic space to 3D, and renders an interactive visualization where position encodes meaning 主要语言: HTML 星标数: 1 分支数: 0 创建时间: 2026-01-12T13:30:01Z 更新时间: 2026-01-12T15:54:24Z",
+          "title": "semantic_knowledge_graph"
+        },
+        "entities": [],
+        "relationships": [],
+        "graph_stats": {
+          "nodes": 2,
+          "edges": 0
+        }
+      },
+      {
+        "document": {
+          "name": "knowledge-graph-cv",
+          "description": "",
+          "stars": 1,
+          "forks": 1,
+          "language": "Python",
+          "created_at": "2026-01-02T00:29:40Z",
+          "updated_at": "2026-01-13T19:10:10Z",
+          "url": "https://github.com/pcescato/knowledge-graph-cv",
+          "source": "github",
+          "timestamp": "2026-01-14T11:16:57.330527",
+          "content": "项目名称: knowledge-graph-cv 主要语言: Python 星标数: 1 分支数: 1 创建时间: 2026-01-02T00:29:40Z 更新时间: 2026-01-13T19:10:10Z",
+          "title": "knowledge-graph-cv"
+        },
+        "entities": [],
+        "relationships": [],
+        "graph_stats": {
+          "nodes": 2,
+          "edges": 0
+        }
+      },
+      {
+        "document": {
+          "name": "research-to-diagram",
+          "description": "Deep research and auto-generate knowledge relationship diagrams in PDF. From research to visualization in one tool. 深度调研并自动生成知识关系图谱PDF。",
+          "stars": 68,
+          "forks": 7,
+          "language": "Shell",
+          "created_at": "2026-01-02T02:52:18Z",
+          "updated_at": "2026-01-13T15:52:30Z",
+          "url": "https://github.com/wshuyi/research-to-diagram",
+          "source": "github",
+          "timestamp": "2026-01-14T11:16:59.002408",
+          "content": "项目名称: research-to-diagram 项目描述: Deep research and auto-generate knowledge relationship diagrams in PDF. From research to visualization in one tool. 深度调研并自动生成知识关系图谱PDF。 主要语言: Shell 星标数: 68 分支数: 7 创建时间: 2026-01-02T02:52:18Z 更新时间: 2026-01-13T15:52:30Z",
+          "title": "research-to-diagram"
+        },
+        "entities": [],
+        "relationships": [],
+        "graph_stats": {
+          "nodes": 2,
+          "edges": 0
+        }
+      },
+      {
+        "document": {
+          "name": "Time-Series-Knowledge-Graph",
+          "description": "一个基于FastAPI和Neo4j构建的时间序列知识图谱系统，支持从文本中自动提取实体和关系，构建动态知识图谱，并提供高效的查询和分析能力。",
+          "stars": 3,
+          "forks": 0,
+          "language": "Python",
+          "created_at": "2026-01-09T08:29:43Z",
+          "updated_at": "2026-01-09T08:59:23Z",
+          "url": "https://github.com/saltyfish-kiri/Time-Series-Knowledge-Graph",
+          "source": "github",
+          "timestamp": "2026-01-14T11:16:59.002420",
+          "content": "项目名称: Time-Series-Knowledge-Graph 项目描述: 一个基于FastAPI和Neo4j构建的时间序列知识图谱系统，支持从文本中自动提取实体和关系，构建动态知识图谱，并提供高效的查询和分析能力。 主要语言: Python 星标数: 3 分支数: 0 创建时间: 2026-01-09T08:29:43Z 更新时间: 2026-01-09T08:59:23Z",
+          "title": "Time-Series-Knowledge-Graph"
+        },
+        "entities": [
+          {
+            "text": "系统",
+            "type": "技术",
+            "start": 68,
+            "end": 70,
+            "confidence": 0.8
+          },
+          {
+            "text": "建的时间序列知识图谱系统",
+            "type": "产品",
+            "start": 58,
+            "end": 70,
+            "confidence": 0.8
+          }
+        ],
+        "relationships": [],
+        "graph_stats": {
+          "nodes": 2,
+          "edges": 0
+        }
+      },
+      {
+        "document": {
+          "name": "ECG-GraphRAG-Fusion",
+          "description": "🫀 ECG-GraphRAG-Fusion: 基于知识图谱的心电诊断推理系统",
+          "stars": 2,
+          "forks": 0,
+          "language": "Python",
+          "created_at": "2026-01-05T04:58:31Z",
+          "updated_at": "2026-01-08T09:31:37Z",
+          "url": "https://github.com/Willowwyy/ECG-GraphRAG-Fusion",
+          "source": "github",
+          "timestamp": "2026-01-14T11:16:59.002423",
+          "content": "项目名称: ECG-GraphRAG-Fusion 项目描述: 🫀 ECG-GraphRAG-Fusion: 基于知识图谱的心电诊断推理系统 主要语言: Python 星标数: 2 分支数: 0 创建时间: 2026-01-05T04:58:31Z 更新时间: 2026-01-08T09:31:37Z",
+          "title": "ECG-GraphRAG-Fusion"
+        },
+        "entities": [
+          {
+            "text": "系统",
+            "type": "技术",
+            "start": 68,
+            "end": 70,
+            "confidence": 0.8
+          },
+          {
+            "text": "识图谱的心电诊断推理系统",
+            "type": "产品",
+            "start": 58,
+            "end": 70,
+            "confidence": 0.8
+          }
+        ],
+        "relationships": [],
+        "graph_stats": {
+          "nodes": 3,
+          "edges": 0
+        }
+      },
+      {
+        "document": {
+          "name": "thebrain-mcp-server",
+          "description": "TheBrain MCP & API Server - 将 TheBrain 知识图谱封装为 MCP 协议和 RESTful API",
+          "stars": 1,
+          "forks": 0,
+          "language": "Python",
+          "created_at": "2026-01-10T07:54:51Z",
+          "updated_at": "2026-01-12T09:17:47Z",
+          "url": "https://github.com/jqlts1/thebrain-mcp-server",
+          "source": "github",
+          "timestamp": "2026-01-14T11:16:59.002425",
+          "content": "项目名称: thebrain-mcp-server 项目描述: TheBrain MCP & API Server - 将 TheBrain 知识图谱封装为 MCP 协议和 RESTful API 主要语言: Python 星标数: 1 分支数: 0 创建时间: 2026-01-10T07:54:51Z 更新时间: 2026-01-12T09:17:47Z",
+          "title": "thebrain-mcp-server"
+        },
+        "entities": [],
+        "relationships": [],
+        "graph_stats": {
+          "nodes": 3,
+          "edges": 0
+        }
+      },
+      {
+        "document": {
+          "name": "intelligent_consultation",
+          "description": "本平台旨在为用户提供精准、可靠、个性化的健康服务，通过整合多种AI Agent（医学诊断、健康管家、客户服务、运营分析），利用最新的LLM技术与医疗知识图谱，构建智能医疗咨询系统。",
+          "stars": 1,
+          "forks": 1,
+          "language": "Python",
+          "created_at": "2026-01-06T00:42:49Z",
+          "updated_at": "2026-01-10T11:49:52Z",
+          "url": "https://github.com/zgsddzwj/intelligent_consultation",
+          "source": "github",
+          "timestamp": "2026-01-14T11:16:59.002428",
+          "content": "项目名称: intelligent_consultation 项目描述: 本平台旨在为用户提供精准、可靠、个性化的健康服务，通过整合多种AI Agent（医学诊断、健康管家、客户服务、运营分析），利用最新的LLM技术与医疗知识图谱，构建智能医疗咨询系统。 主要语言: Python 星标数: 1 分支数: 1 创建时间: 2026-01-06T00:42:49Z 更新时间: 2026-01-10T11:49:52Z",
+          "title": "intelligent_consultation"
+        },
+        "entities": [
+          {
+            "text": "平台旨在为用户提供精",
+            "type": "技术",
+            "start": 38,
+            "end": 48,
+            "confidence": 0.8
+          },
+          {
+            "text": "技术与医疗知识图谱",
+            "type": "技术",
+            "start": 106,
+            "end": 115,
+            "confidence": 0.8
+          },
+          {
+            "text": "系统",
+            "type": "技术",
+            "start": 124,
+            "end": 126,
+            "confidence": 0.8
+          },
+          {
+            "text": "构建智能医疗咨询系统",
+            "type": "产品",
+            "start": 116,
+            "end": 126,
+            "confidence": 0.8
+          }
+        ],
+        "relationships": [],
+        "graph_stats": {
+          "nodes": 6,
+          "edges": 0
+        }
+      },
+      {
+        "document": {
+          "name": "CSInterviewAgent_Qwen3",
+          "description": "当前通用大模型在模拟计算机行业面试时存在明显不足：缺乏深度追问的逻辑性、底层代码回答容易出现“幻觉”、语气过于客气且无法营造真实压力面试环境。为应对这些问题，我们基于覆盖计算机各领域的面试数据集，分别对Qwen3进行了SFT微调、在未微调的Qwen3上使用RAG检索增强和知识图谱等技术，打造了两版风格严厉、回答规范且具备关联追问能力的面试官。",
+          "stars": 1,
+          "forks": 0,
+          "language": "Java",
+          "created_at": "2026-01-09T14:55:08Z",
+          "updated_at": "2026-01-11T15:52:22Z",
+          "url": "https://github.com/Martiwin/CSInterviewAgent_Qwen3",
+          "source": "github",
+          "timestamp": "2026-01-14T11:16:59.002430",
+          "content": "项目名称: CSInterviewAgent_Qwen3 项目描述: 当前通用大模型在模拟计算机行业面试时存在明显不足：缺乏深度追问的逻辑性、底层代码回答容易出现“幻觉”、语气过于客气且无法营造真实压力面试环境。为应对这些问题，我们基于覆盖计算机各领域的面试数据集，分别对Qwen3进行了SFT微调、在未微调的Qwen3上使用RAG检索增强和知识图谱等技术，打造了两版风格严厉、回答规范且具备关联追问能力的面试官。 主要语言: Java 星标数: 1 分支数: 0 创建时间: 2026-01-09T14:55:08Z 更新时间: 2026-01-11T15:52:22Z",
+          "title": "CSInterviewAgent_Qwen3"
+        },
+        "entities": [
+          {
+            "text": "模型在模拟计算机行业",
+            "type": "技术",
+            "start": 40,
+            "end": 50,
+            "confidence": 0.8
+          },
+          {
+            "text": "技术",
+            "type": "技术",
+            "start": 176,
+            "end": 178,
+            "confidence": 0.8
+          }
+        ],
+        "relationships": [
+          {
+            "source": "模型在模拟计算机行业",
+            "target": "技术",
+            "type": "依赖",
+            "confidence": 0.7,
+            "evidence": "模型在模拟计算机行业面试时存在明显不足：缺乏深度追问的逻辑性、底层代码回答容易出现“幻觉”、语气过于客气且无法营造真实压力面试环境。为应对这些问题，我们基于覆盖计算机各领域的面试数据集，分别对Qwen"
+          },
+          {
+            "source": "模型在模拟计算机行业",
+            "target": "技术",
+            "type": "应用",
+            "confidence": 0.7,
+            "evidence": "模型在模拟计算机行业面试时存在明显不足：缺乏深度追问的逻辑性、底层代码回答容易出现“幻觉”、语气过于客气且无法营造真实压力面试环境。为应对这些问题，我们基于覆盖计算机各领域的面试数据集，分别对Qwen"
+          }
+        ],
+        "graph_stats": {
+          "nodes": 8,
+          "edges": 1
+        }
+      },
+      {
+        "document": {
+          "name": "lingxi-nlp",
+          "description": "灵犀・NLP智辅学习系统是一个深度融合自然语言处理技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js的全栈架构构建，核心功能包括：7×24小时智能对话答疑、PDF文档智能解析与知识图谱生成、真实场景情感沟通演练、以及个性化学习计划与就业数据稽查分析。通过微调BERT等预训练模型，结合百万级教育语料库，实现了学科问答准确率92%以上、情感分析F1值0.89的技术突破。  项目注重用户体验与数据安全，采用响应式设计支持多端访问，通过AES-256加密与合规策略保护用户隐私。平台已实现从“学习-练习-管理-就业”的全流程支持，为教育智能化提供了完整的解决方案。",
+          "stars": 1,
+          "forks": 0,
+          "language": "HTML",
+          "created_at": "2026-01-12T03:58:15Z",
+          "updated_at": "2026-01-12T11:34:14Z",
+          "url": "https://github.com/D198176W/lingxi-nlp",
+          "source": "github",
+          "timestamp": "2026-01-14T11:16:59.002432",
+          "content": "项目名称: lingxi-nlp 项目描述: 灵犀・NLP智辅学习系统是一个深度融合自然语言处理技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js的全栈架构构建，核心功能包括：7×24小时智能对话答疑、PDF文档智能解析与知识图谱生成、真实场景情感沟通演练、以及个性化学习计划与就业数据稽查分析。通过微调BERT等预训练模型，结合百万级教育语料库，实现了学科问答准确率92%以上、情感分析F1值0.89的技术突破。  项目注重用户体验与数据安全，采用响应式设计支持多端访问，通过AES-256加密与合规策略保护用户隐私。平台已实现从“学习-练习-管理-就业”的全流程支持，为教育智能化提供了完整的解决方案。 主要语言: HTML 星标数: 1 分支数: 0 创建时间: 2026-01-12T03:58:15Z 更新时间: 2026-01-12T11:34:14Z",
+          "title": "lingxi-nlp"
+        },
+        "entities": [
+          {
+            "text": "系统是一个深度融合自",
+            "type": "技术",
+            "start": 33,
+            "end": 43,
+            "confidence": 0.8
+          },
+          {
+            "text": "技术的智能教育辅助平",
+            "type": "技术",
+            "start": 48,
+            "end": 58,
+            "confidence": 0.8
+          },
+          {
+            "text": "技术解决传统学习模式",
+            "type": "技术",
+            "start": 68,
+            "end": 78,
+            "confidence": 0.8
+          },
+          {
+            "text": "系统基于",
+            "type": "技术",
+            "start": 109,
+            "end": 113,
+            "confidence": 0.8
+          },
+          {
+            "text": "模型",
+            "type": "技术",
+            "start": 220,
+            "end": 222,
+            "confidence": 0.8
+          },
+          {
+            "text": "技术突破",
+            "type": "技术",
+            "start": 262,
+            "end": 266,
+            "confidence": 0.8
+          },
+          {
+            "text": "平台已实现从",
+            "type": "技术",
+            "start": 320,
+            "end": 326,
+            "confidence": 0.8
+          },
+          {
+            "text": "智辅学习系统",
+            "type": "产品",
+            "start": 29,
+            "end": 35,
+            "confidence": 0.8
+          },
+          {
+            "text": "理技术的智能教育辅助平台",
+            "type": "产品",
+            "start": 47,
+            "end": 59,
+            "confidence": 0.8
+          },
+          {
+            "text": "策略保护用户隐私",
+            "type": "方法",
+            "start": 311,
+            "end": 319,
+            "confidence": 0.8
+          },
+          {
+            "text": "流程支持",
+            "type": "方法",
+            "start": 341,
+            "end": 345,
+            "confidence": 0.8
+          },
+          {
+            "text": "方案",
+            "type": "方法",
+            "start": 360,
+            "end": 362,
+            "confidence": 0.8
+          }
+        ],
+        "relationships": [
+          {
+            "source": "系统是一个深度融合自",
+            "target": "模型",
+            "type": "依赖",
+            "confidence": 0.7,
+            "evidence": "系统是一个深度融合自然语言处理技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js"
+          },
+          {
+            "source": "系统是一个深度融合自",
+            "target": "技术突破",
+            "type": "依赖",
+            "confidence": 0.7,
+            "evidence": "系统是一个深度融合自然语言处理技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js"
+          },
+          {
+            "source": "系统是一个深度融合自",
+            "target": "平台已实现从",
+            "type": "依赖",
+            "confidence": 0.7,
+            "evidence": "系统是一个深度融合自然语言处理技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js"
+          },
+          {
+            "source": "系统是一个深度融合自",
+            "target": "平台已实现从",
+            "type": "应用",
+            "confidence": 0.7,
+            "evidence": "系统是一个深度融合自然语言处理技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js"
+          },
+          {
+            "source": "系统是一个深度融合自",
+            "target": "策略保护用户隐私",
+            "type": "依赖",
+            "confidence": 0.7,
+            "evidence": "系统是一个深度融合自然语言处理技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js"
+          },
+          {
+            "source": "系统是一个深度融合自",
+            "target": "策略保护用户隐私",
+            "type": "应用",
+            "confidence": 0.7,
+            "evidence": "系统是一个深度融合自然语言处理技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js"
+          },
+          {
+            "source": "系统是一个深度融合自",
+            "target": "流程支持",
+            "type": "依赖",
+            "confidence": 0.7,
+            "evidence": "系统是一个深度融合自然语言处理技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js"
+          },
+          {
+            "source": "系统是一个深度融合自",
+            "target": "流程支持",
+            "type": "应用",
+            "confidence": 0.7,
+            "evidence": "系统是一个深度融合自然语言处理技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js"
+          },
+          {
+            "source": "系统是一个深度融合自",
+            "target": "方案",
+            "type": "依赖",
+            "confidence": 0.7,
+            "evidence": "系统是一个深度融合自然语言处理技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js"
+          },
+          {
+            "source": "系统是一个深度融合自",
+            "target": "方案",
+            "type": "应用",
+            "confidence": 0.7,
+            "evidence": "系统是一个深度融合自然语言处理技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js"
+          },
+          {
+            "source": "技术的智能教育辅助平",
+            "target": "模型",
+            "type": "依赖",
+            "confidence": 0.7,
+            "evidence": "技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js的全栈架构构建，核心功能包括："
+          },
+          {
+            "source": "技术的智能教育辅助平",
+            "target": "技术突破",
+            "type": "依赖",
+            "confidence": 0.7,
+            "evidence": "技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js的全栈架构构建，核心功能包括："
+          },
+          {
+            "source": "技术的智能教育辅助平",
+            "target": "平台已实现从",
+            "type": "依赖",
+            "confidence": 0.7,
+            "evidence": "技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js的全栈架构构建，核心功能包括："
+          },
+          {
+            "source": "技术的智能教育辅助平",
+            "target": "平台已实现从",
+            "type": "应用",
+            "confidence": 0.7,
+            "evidence": "技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js的全栈架构构建，核心功能包括："
+          },
+          {
+            "source": "技术的智能教育辅助平",
+            "target": "策略保护用户隐私",
+            "type": "依赖",
+            "confidence": 0.7,
+            "evidence": "技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js的全栈架构构建，核心功能包括："
+          },
+          {
+            "source": "技术的智能教育辅助平",
+            "target": "策略保护用户隐私",
+            "type": "应用",
+            "confidence": 0.7,
+            "evidence": "技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js的全栈架构构建，核心功能包括："
+          },
+          {
+            "source": "技术的智能教育辅助平",
+            "target": "流程支持",
+            "type": "依赖",
+            "confidence": 0.7,
+            "evidence": "技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js的全栈架构构建，核心功能包括："
+          },
+          {
+            "source": "技术的智能教育辅助平",
+            "target": "流程支持",
+            "type": "应用",
+            "confidence": 0.7,
+            "evidence": "技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js的全栈架构构建，核心功能包括："
+          },
+          {
+            "source": "技术的智能教育辅助平",
+            "target": "方案",
+            "type": "依赖",
+            "confidence": 0.7,
+            "evidence": "技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js的全栈架构构建，核心功能包括："
+          },
+          {
+            "source": "技术的智能教育辅助平",
+            "target": "方案",
+            "type": "应用",
+            "confidence": 0.7,
+            "evidence": "技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js的全栈架构构建，核心功能包括："
+          },
+          {
+            "source": "技术解决传统学习模式",
+            "target": "模型",
+            "type": "依赖",
+            "confidence": 0.7,
+            "evidence": "技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js的全栈架构构建，核心功能包括：7×24小时智能对话答疑、PDF文档智能"
+          },
+          {
+            "source": "技术解决传统学习模式",
+            "target": "技术突破",
+            "type": "依赖",
+            "confidence": 0.7,
+            "evidence": "技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js的全栈架构构建，核心功能包括：7×24小时智能对话答疑、PDF文档智能"
+          },
+          {
+            "source": "技术解决传统学习模式",
+            "target": "平台已实现从",
+            "type": "依赖",
+            "confidence": 0.7,
+            "evidence": "技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js的全栈架构构建，核心功能包括：7×24小时智能对话答疑、PDF文档智能"
+          },
+          {
+            "source": "技术解决传统学习模式",
+            "target": "平台已实现从",
+            "type": "应用",
+            "confidence": 0.7,
+            "evidence": "技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js的全栈架构构建，核心功能包括：7×24小时智能对话答疑、PDF文档智能"
+          },
+          {
+            "source": "技术解决传统学习模式",
+            "target": "策略保护用户隐私",
+            "type": "依赖",
+            "confidence": 0.7,
+            "evidence": "技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js的全栈架构构建，核心功能包括：7×24小时智能对话答疑、PDF文档智能"
+          },
+          {
+            "source": "技术解决传统学习模式",
+            "target": "策略保护用户隐私",
+            "type": "应用",
+            "confidence": 0.7,
+            "evidence": "技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js的全栈架构构建，核心功能包括：7×24小时智能对话答疑、PDF文档智能"
+          },
+          {
+            "source": "技术解决传统学习模式",
+            "target": "流程支持",
+            "type": "依赖",
+            "confidence": 0.7,
+            "evidence": "技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js的全栈架构构建，核心功能包括：7×24小时智能对话答疑、PDF文档智能"
+          },
+          {
+            "source": "技术解决传统学习模式",
+            "target": "流程支持",
+            "type": "应用",
+            "confidence": 0.7,
+            "evidence": "技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js的全栈架构构建，核心功能包括：7×24小时智能对话答疑、PDF文档智能"
+          },
+          {
+            "source": "技术解决传统学习模式",
+            "target": "方案",
+            "type": "依赖",
+            "confidence": 0.7,
+            "evidence": "技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js的全栈架构构建，核心功能包括：7×24小时智能对话答疑、PDF文档智能"
+          },
+          {
+            "source": "技术解决传统学习模式",
+            "target": "方案",
+            "type": "应用",
+            "confidence": 0.7,
+            "evidence": "技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js的全栈架构构建，核心功能包括：7×24小时智能对话答疑、PDF文档智能"
+          },
+          {
+            "source": "系统基于",
+            "target": "平台已实现从",
+            "type": "应用",
+            "confidence": 0.7,
+            "evidence": "系统基于Spring Boot + Vue.js的全栈架构构建，核心功能包括：7×24小时智能对话答疑、PDF文档智能解析与知识图谱生成、真实场景情感沟通演练、以及个性化学习计划与就业数据稽查分析。通"
+          },
+          {
+            "source": "系统基于",
+            "target": "策略保护用户隐私",
+            "type": "应用",
+            "confidence": 0.7,
+            "evidence": "系统基于Spring Boot + Vue.js的全栈架构构建，核心功能包括：7×24小时智能对话答疑、PDF文档智能解析与知识图谱生成、真实场景情感沟通演练、以及个性化学习计划与就业数据稽查分析。通"
+          },
+          {
+            "source": "系统基于",
+            "target": "流程支持",
+            "type": "应用",
+            "confidence": 0.7,
+            "evidence": "系统基于Spring Boot + Vue.js的全栈架构构建，核心功能包括：7×24小时智能对话答疑、PDF文档智能解析与知识图谱生成、真实场景情感沟通演练、以及个性化学习计划与就业数据稽查分析。通"
+          },
+          {
+            "source": "系统基于",
+            "target": "方案",
+            "type": "应用",
+            "confidence": 0.7,
+            "evidence": "系统基于Spring Boot + Vue.js的全栈架构构建，核心功能包括：7×24小时智能对话答疑、PDF文档智能解析与知识图谱生成、真实场景情感沟通演练、以及个性化学习计划与就业数据稽查分析。通"
+          },
+          {
+            "source": "模型",
+            "target": "平台已实现从",
+            "type": "应用",
+            "confidence": 0.7,
+            "evidence": "模型，结合百万级教育语料库，实现了学科问答准确率92%以上、情感分析F1值0.89的技术突破。  项目注重用户体验与数据安全，采用响应式设计支持多端访问，通过AES-256加密与合规策略保护用户隐私。"
+          },
+          {
+            "source": "智辅学习系统",
+            "target": "模型",
+            "type": "依赖",
+            "confidence": 0.7,
+            "evidence": "智辅学习系统是一个深度融合自然语言处理技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vu"
+          },
+          {
+            "source": "理技术的智能教育辅助平台",
+            "target": "模型",
+            "type": "依赖",
+            "confidence": 0.7,
+            "evidence": "理技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js的全栈架构构建，核心功能包括"
+          },
+          {
+            "source": "模型",
+            "target": "策略保护用户隐私",
+            "type": "应用",
+            "confidence": 0.7,
+            "evidence": "模型，结合百万级教育语料库，实现了学科问答准确率92%以上、情感分析F1值0.89的技术突破。  项目注重用户体验与数据安全，采用响应式设计支持多端访问，通过AES-256加密与合规策略保护用户隐私"
+          },
+          {
+            "source": "模型",
+            "target": "流程支持",
+            "type": "应用",
+            "confidence": 0.7,
+            "evidence": "模型，结合百万级教育语料库，实现了学科问答准确率92%以上、情感分析F1值0.89的技术突破。  项目注重用户体验与数据安全，采用响应式设计支持多端访问，通过AES-256加密与合规策略保护用户隐私。"
+          },
+          {
+            "source": "模型",
+            "target": "方案",
+            "type": "应用",
+            "confidence": 0.7,
+            "evidence": "模型，结合百万级教育语料库，实现了学科问答准确率92%以上、情感分析F1值0.89的技术突破。  项目注重用户体验与数据安全，采用响应式设计支持多端访问，通过AES-256加密与合规策略保护用户隐私。"
+          },
+          {
+            "source": "技术突破",
+            "target": "平台已实现从",
+            "type": "应用",
+            "confidence": 0.7,
+            "evidence": "技术突破。  项目注重用户体验与数据安全，采用响应式设计支持多端访问，通过AES-256加密与合规策略保护用户隐私。平台已实现从"
+          },
+          {
+            "source": "智辅学习系统",
+            "target": "技术突破",
+            "type": "依赖",
+            "confidence": 0.7,
+            "evidence": "智辅学习系统是一个深度融合自然语言处理技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vu"
+          },
+          {
+            "source": "理技术的智能教育辅助平台",
+            "target": "技术突破",
+            "type": "依赖",
+            "confidence": 0.7,
+            "evidence": "理技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js的全栈架构构建，核心功能包括"
+          },
+          {
+            "source": "技术突破",
+            "target": "策略保护用户隐私",
+            "type": "应用",
+            "confidence": 0.7,
+            "evidence": "技术突破。  项目注重用户体验与数据安全，采用响应式设计支持多端访问，通过AES-256加密与合规策略保护用户隐私"
+          },
+          {
+            "source": "技术突破",
+            "target": "流程支持",
+            "type": "应用",
+            "confidence": 0.7,
+            "evidence": "技术突破。  项目注重用户体验与数据安全，采用响应式设计支持多端访问，通过AES-256加密与合规策略保护用户隐私。平台已实现从“学习-练习-管理-就业”的全流程支持"
+          },
+          {
+            "source": "技术突破",
+            "target": "方案",
+            "type": "应用",
+            "confidence": 0.7,
+            "evidence": "技术突破。  项目注重用户体验与数据安全，采用响应式设计支持多端访问，通过AES-256加密与合规策略保护用户隐私。平台已实现从“学习-练习-管理-就业”的全流程支持，为教育智能化提供了完整的解决方案"
+          },
+          {
+            "source": "智辅学习系统",
+            "target": "平台已实现从",
+            "type": "依赖",
+            "confidence": 0.7,
+            "evidence": "智辅学习系统是一个深度融合自然语言处理技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vu"
+          },
+          {
+            "source": "智辅学习系统",
+            "target": "平台已实现从",
+            "type": "应用",
+            "confidence": 0.7,
+            "evidence": "智辅学习系统是一个深度融合自然语言处理技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vu"
+          },
+          {
+            "source": "理技术的智能教育辅助平台",
+            "target": "平台已实现从",
+            "type": "依赖",
+            "confidence": 0.7,
+            "evidence": "理技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js的全栈架构构建，核心功能包括"
+          },
+          {
+            "source": "理技术的智能教育辅助平台",
+            "target": "平台已实现从",
+            "type": "应用",
+            "confidence": 0.7,
+            "evidence": "理技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js的全栈架构构建，核心功能包括"
+          },
+          {
+            "source": "智辅学习系统",
+            "target": "策略保护用户隐私",
+            "type": "依赖",
+            "confidence": 0.7,
+            "evidence": "智辅学习系统是一个深度融合自然语言处理技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vu"
+          },
+          {
+            "source": "智辅学习系统",
+            "target": "策略保护用户隐私",
+            "type": "应用",
+            "confidence": 0.7,
+            "evidence": "智辅学习系统是一个深度融合自然语言处理技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vu"
+          },
+          {
+            "source": "智辅学习系统",
+            "target": "流程支持",
+            "type": "依赖",
+            "confidence": 0.7,
+            "evidence": "智辅学习系统是一个深度融合自然语言处理技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vu"
+          },
+          {
+            "source": "智辅学习系统",
+            "target": "流程支持",
+            "type": "应用",
+            "confidence": 0.7,
+            "evidence": "智辅学习系统是一个深度融合自然语言处理技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vu"
+          },
+          {
+            "source": "智辅学习系统",
+            "target": "方案",
+            "type": "依赖",
+            "confidence": 0.7,
+            "evidence": "智辅学习系统是一个深度融合自然语言处理技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vu"
+          },
+          {
+            "source": "智辅学习系统",
+            "target": "方案",
+            "type": "应用",
+            "confidence": 0.7,
+            "evidence": "智辅学习系统是一个深度融合自然语言处理技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vu"
+          },
+          {
+            "source": "理技术的智能教育辅助平台",
+            "target": "策略保护用户隐私",
+            "type": "依赖",
+            "confidence": 0.7,
+            "evidence": "理技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js的全栈架构构建，核心功能包括"
+          },
+          {
+            "source": "理技术的智能教育辅助平台",
+            "target": "策略保护用户隐私",
+            "type": "应用",
+            "confidence": 0.7,
+            "evidence": "理技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js的全栈架构构建，核心功能包括"
+          },
+          {
+            "source": "理技术的智能教育辅助平台",
+            "target": "流程支持",
+            "type": "依赖",
+            "confidence": 0.7,
+            "evidence": "理技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js的全栈架构构建，核心功能包括"
+          },
+          {
+            "source": "理技术的智能教育辅助平台",
+            "target": "流程支持",
+            "type": "应用",
+            "confidence": 0.7,
+            "evidence": "理技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js的全栈架构构建，核心功能包括"
+          },
+          {
+            "source": "理技术的智能教育辅助平台",
+            "target": "方案",
+            "type": "依赖",
+            "confidence": 0.7,
+            "evidence": "理技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js的全栈架构构建，核心功能包括"
+          },
+          {
+            "source": "理技术的智能教育辅助平台",
+            "target": "方案",
+            "type": "应用",
+            "confidence": 0.7,
+            "evidence": "理技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js的全栈架构构建，核心功能包括"
+          }
+        ],
+        "graph_stats": {
+          "nodes": 20,
+          "edges": 43
+        }
+      },
+      {
+        "document": {
+          "name": "Knowledge-Graph",
+          "description": "知识图谱",
+          "stars": 0,
+          "forks": 0,
+          "language": "Unknown",
+          "created_at": "2026-01-04T02:23:54Z",
+          "updated_at": "2026-01-04T02:23:55Z",
+          "url": "https://github.com/735166094/Knowledge-Graph",
+          "source": "github",
+          "timestamp": "2026-01-14T11:16:59.002435",
+          "content": "项目名称: Knowledge-Graph 项目描述: 知识图谱 主要语言: Unknown 星标数: 0 分支数: 0 创建时间: 2026-01-04T02:23:54Z 更新时间: 2026-01-04T02:23:55Z",
+          "title": "Knowledge-Graph"
+        },
+        "entities": [],
+        "relationships": [],
+        "graph_stats": {
+          "nodes": 20,
+          "edges": 43
+        }
+      },
+      {
+        "document": {
+          "name": "document_graph",
+          "description": "知识图谱",
+          "stars": 0,
+          "forks": 0,
+          "language": "Python",
+          "created_at": "2026-01-13T13:27:50Z",
+          "updated_at": "2026-01-14T03:14:56Z",
+          "url": "https://github.com/fengxiaozi-liu/document_graph",
+          "source": "github",
+          "timestamp": "2026-01-14T11:16:59.002437",
+          "content": "项目名称: document_graph 项目描述: 知识图谱 主要语言: Python 星标数: 0 分支数: 0 创建时间: 2026-01-13T13:27:50Z 更新时间: 2026-01-14T03:14:56Z",
+          "title": "document_graph"
+        },
+        "entities": [],
+        "relationships": [],
+        "graph_stats": {
+          "nodes": 20,
+          "edges": 43
+        }
+      },
+      {
+        "document": {
+          "name": "TianZY",
+          "description": "neo4bureau知识图谱",
+          "stars": 0,
+          "forks": 0,
+          "language": "Python",
+          "created_at": "2026-01-05T06:52:10Z",
+          "updated_at": "2026-01-05T08:02:45Z",
+          "url": "https://github.com/tian657456/TianZY",
+          "source": "github",
+          "timestamp": "2026-01-14T11:16:59.002439",
+          "content": "项目名称: TianZY 项目描述: neo4bureau知识图谱 主要语言: Python 星标数: 0 分支数: 0 创建时间: 2026-01-05T06:52:10Z 更新时间: 2026-01-05T08:02:45Z",
+          "title": "TianZY"
+        },
+        "entities": [],
+        "relationships": [],
+        "graph_stats": {
+          "nodes": 20,
+          "edges": 43
+        }
+      },
+      {
+        "document": {
+          "name": "graphrag-engineering-pdfs",
+          "description": "Ontology, and Knowledge graph based RAG that uses local LLM.",
+          "stars": 24,
+          "forks": 4,
+          "language": "Python",
+          "created_at": "2026-01-03T13:59:34Z",
+          "updated_at": "2026-01-11T01:24:41Z",
+          "url": "https://github.com/tvlnsiva/graphrag-engineering-pdfs",
+          "source": "github",
+          "timestamp": "2026-01-14T11:18:26.432527",
+          "content": "项目名称: graphrag-engineering-pdfs 项目描述: Ontology, and Knowledge graph based RAG that uses local LLM. 主要语言: Python 星标数: 24 分支数: 4 创建时间: 2026-01-03T13:59:34Z 更新时间: 2026-01-11T01:24:41Z",
+          "title": "graphrag-engineering-pdfs"
+        },
+        "entities": [],
+        "relationships": [],
+        "graph_stats": {
+          "nodes": 20,
+          "edges": 43
+        }
+      },
+      {
+        "document": {
+          "name": "rlm-replication-study",
+          "description": "Replication study: Stateful Knowledge Graph Traversal vs Recursive Language Models. 87.8% accuracy on real OOLONG dataset vs RLM's 23-58% F1.",
+          "stars": 6,
+          "forks": 1,
+          "language": "Python",
+          "created_at": "2026-01-04T04:40:56Z",
+          "updated_at": "2026-01-13T14:58:55Z",
+          "url": "https://github.com/Cornjebus/rlm-replication-study",
+          "source": "github",
+          "timestamp": "2026-01-14T11:18:26.432536",
+          "content": "项目名称: rlm-replication-study 项目描述: Replication study: Stateful Knowledge Graph Traversal vs Recursive Language Models. 87.8% accuracy on real OOLONG dataset vs RLM's 23-58% F1. 主要语言: Python 星标数: 6 分支数: 1 创建时间: 2026-01-04T04:40:56Z 更新时间: 2026-01-13T14:58:55Z",
+          "title": "rlm-replication-study"
+        },
+        "entities": [],
+        "relationships": [],
+        "graph_stats": {
+          "nodes": 20,
+          "edges": 43
+        }
+      },
+      {
+        "document": {
+          "name": "memex",
+          "description": "A personal knowledge base designed for AI-assisted workflows. Features hybrid search combining BM25 keyword matching with semantic embeddings, a token-efficient CLI (mx) optimized for AI coding agents, MCP server integration for Claude Desktop, Obsidian-style bidirectional wiki links, and an interactive web explorer with graph visualization",
+          "stars": 6,
+          "forks": 1,
+          "language": "Python",
+          "created_at": "2026-01-06T18:48:08Z",
+          "updated_at": "2026-01-13T17:02:55Z",
+          "url": "https://github.com/chriskd/memex",
+          "source": "github",
+          "timestamp": "2026-01-14T11:18:26.432538",
+          "content": "项目名称: memex 项目描述: A personal knowledge base designed for AI-assisted workflows. Features hybrid search combining BM25 keyword matching with semantic embeddings, a token-efficient CLI (mx) optimized for AI coding agents, MCP server integration for Claude Desktop, Obsidian-style bidirectional wiki links, and an interactive web explorer with graph visualization 主要语言: Python 星标数: 6 分支数: 1 创建时间: 2026-01-06T18:48:08Z 更新时间: 2026-01-13T17:02:55Z",
+          "title": "memex"
+        },
+        "entities": [],
+        "relationships": [],
+        "graph_stats": {
+          "nodes": 20,
+          "edges": 43
+        }
+      },
+      {
+        "document": {
+          "name": "Time-Series-Knowledge-Graph",
+          "description": "一个基于FastAPI和Neo4j构建的时间序列知识图谱系统，支持从文本中自动提取实体和关系，构建动态知识图谱，并提供高效的查询和分析能力。",
+          "stars": 3,
+          "forks": 0,
+          "language": "Python",
+          "created_at": "2026-01-09T08:29:43Z",
+          "updated_at": "2026-01-09T08:59:23Z",
+          "url": "https://github.com/saltyfish-kiri/Time-Series-Knowledge-Graph",
+          "source": "github",
+          "timestamp": "2026-01-14T11:18:26.432539",
+          "content": "项目名称: Time-Series-Knowledge-Graph 项目描述: 一个基于FastAPI和Neo4j构建的时间序列知识图谱系统，支持从文本中自动提取实体和关系，构建动态知识图谱，并提供高效的查询和分析能力。 主要语言: Python 星标数: 3 分支数: 0 创建时间: 2026-01-09T08:29:43Z 更新时间: 2026-01-09T08:59:23Z",
+          "title": "Time-Series-Knowledge-Graph"
+        },
+        "entities": [
+          {
+            "text": "系统",
+            "type": "技术",
+            "start": 68,
+            "end": 70,
+            "confidence": 0.8
+          },
+          {
+            "text": "建的时间序列知识图谱系统",
+            "type": "产品",
+            "start": 58,
+            "end": 70,
+            "confidence": 0.8
+          }
+        ],
+        "relationships": [],
+        "graph_stats": {
+          "nodes": 20,
+          "edges": 43
+        }
+      },
+      {
+        "document": {
+          "name": "axm-genesis",
+          "description": "Compiles documents into signed, verifiable knowledge graphs that work offline forever.",
+          "stars": 3,
+          "forks": 1,
+          "language": "Python",
+          "created_at": "2026-01-02T18:40:41Z",
+          "updated_at": "2026-01-12T19:16:23Z",
+          "url": "https://github.com/BigBirdReturns/axm-genesis",
+          "source": "github",
+          "timestamp": "2026-01-14T11:18:26.432540",
+          "content": "项目名称: axm-genesis 项目描述: Compiles documents into signed, verifiable knowledge graphs that work offline forever. 主要语言: Python 星标数: 3 分支数: 1 创建时间: 2026-01-02T18:40:41Z 更新时间: 2026-01-12T19:16:23Z",
+          "title": "axm-genesis"
+        },
+        "entities": [],
+        "relationships": [],
+        "graph_stats": {
+          "nodes": 20,
+          "edges": 43
+        }
+      },
+      {
+        "document": {
+          "name": "Paper-Knowledge-Graph-Pipeline",
+          "description": "Paper-Knowledge-Graph-Pipeline for ideal to story",
+          "stars": 2,
+          "forks": 0,
+          "language": "Python",
+          "created_at": "2026-01-02T11:16:44Z",
+          "updated_at": "2026-01-10T14:25:26Z",
+          "url": "https://github.com/yue-yue-t/Paper-Knowledge-Graph-Pipeline",
+          "source": "github",
+          "timestamp": "2026-01-14T11:18:26.432542",
+          "content": "项目名称: Paper-Knowledge-Graph-Pipeline 项目描述: Paper-Knowledge-Graph-Pipeline for ideal to story 主要语言: Python 星标数: 2 分支数: 0 创建时间: 2026-01-02T11:16:44Z 更新时间: 2026-01-10T14:25:26Z",
+          "title": "Paper-Knowledge-Graph-Pipeline"
+        },
+        "entities": [],
+        "relationships": [],
+        "graph_stats": {
+          "nodes": 20,
+          "edges": 43
+        }
+      },
+      {
+        "document": {
+          "name": "obsidian-graph-mcp",
+          "description": "Semantic knowledge graph navigation for Obsidian or markdown vaults using AI-powered vector embeddings and PostgreSQL+pgvector",
+          "stars": 2,
+          "forks": 0,
+          "language": "Python",
+          "created_at": "2026-01-07T23:04:31Z",
+          "updated_at": "2026-01-12T03:24:29Z",
+          "url": "https://github.com/drewburchfield/obsidian-graph-mcp",
+          "source": "github",
+          "timestamp": "2026-01-14T11:18:26.432543",
+          "content": "项目名称: obsidian-graph-mcp 项目描述: Semantic knowledge graph navigation for Obsidian or markdown vaults using AI-powered vector embeddings and PostgreSQL+pgvector 主要语言: Python 星标数: 2 分支数: 0 创建时间: 2026-01-07T23:04:31Z 更新时间: 2026-01-12T03:24:29Z",
+          "title": "obsidian-graph-mcp"
+        },
+        "entities": [],
+        "relationships": [],
+        "graph_stats": {
+          "nodes": 20,
+          "edges": 43
+        }
+      },
+      {
+        "document": {
+          "name": "knowledge-graph",
+          "description": "",
+          "stars": 1,
+          "forks": 0,
+          "language": "Python",
+          "created_at": "2026-01-11T11:51:07Z",
+          "updated_at": "2026-01-11T11:56:02Z",
+          "url": "https://github.com/wangzuge/knowledge-graph",
+          "source": "github",
+          "timestamp": "2026-01-14T11:18:26.432544",
+          "content": "项目名称: knowledge-graph 主要语言: Python 星标数: 1 分支数: 0 创建时间: 2026-01-11T11:51:07Z 更新时间: 2026-01-11T11:56:02Z",
+          "title": "knowledge-graph"
+        },
+        "entities": [],
+        "relationships": [],
+        "graph_stats": {
+          "nodes": 20,
+          "edges": 43
+        }
+      },
+      {
+        "document": {
+          "name": "semantic_knowledge_graph",
+          "description": "Builds a knowledge graph tool that extracts semantic structure from text, projects the high-dimensional semantic space to 3D, and renders an interactive visualization where position encodes meaning",
+          "stars": 1,
+          "forks": 0,
+          "language": "HTML",
+          "created_at": "2026-01-12T13:30:01Z",
+          "updated_at": "2026-01-12T15:54:24Z",
+          "url": "https://github.com/rohanvinaik/semantic_knowledge_graph",
+          "source": "github",
+          "timestamp": "2026-01-14T11:18:26.432545",
+          "content": "项目名称: semantic_knowledge_graph 项目描述: Builds a knowledge graph tool that extracts semantic structure from text, projects the high-dimensional semantic space to 3D, and renders an interactive visualization where position encodes meaning 主要语言: HTML 星标数: 1 分支数: 0 创建时间: 2026-01-12T13:30:01Z 更新时间: 2026-01-12T15:54:24Z",
+          "title": "semantic_knowledge_graph"
+        },
+        "entities": [],
+        "relationships": [],
+        "graph_stats": {
+          "nodes": 20,
+          "edges": 43
+        }
+      },
+      {
+        "document": {
+          "name": "knowledge-graph-cv",
+          "description": "",
+          "stars": 1,
+          "forks": 1,
+          "language": "Python",
+          "created_at": "2026-01-02T00:29:40Z",
+          "updated_at": "2026-01-13T19:10:10Z",
+          "url": "https://github.com/pcescato/knowledge-graph-cv",
+          "source": "github",
+          "timestamp": "2026-01-14T11:18:26.432546",
+          "content": "项目名称: knowledge-graph-cv 主要语言: Python 星标数: 1 分支数: 1 创建时间: 2026-01-02T00:29:40Z 更新时间: 2026-01-13T19:10:10Z",
+          "title": "knowledge-graph-cv"
+        },
+        "entities": [],
+        "relationships": [],
+        "graph_stats": {
+          "nodes": 20,
+          "edges": 43
+        }
+      },
+      {
+        "document": {
+          "name": "research-to-diagram",
+          "description": "Deep research and auto-generate knowledge relationship diagrams in PDF. From research to visualization in one tool. 深度调研并自动生成知识关系图谱PDF。",
+          "stars": 68,
+          "forks": 7,
+          "language": "Shell",
+          "created_at": "2026-01-02T02:52:18Z",
+          "updated_at": "2026-01-13T15:52:30Z",
+          "url": "https://github.com/wshuyi/research-to-diagram",
+          "source": "github",
+          "timestamp": "2026-01-14T11:18:28.639533",
+          "content": "项目名称: research-to-diagram 项目描述: Deep research and auto-generate knowledge relationship diagrams in PDF. From research to visualization in one tool. 深度调研并自动生成知识关系图谱PDF。 主要语言: Shell 星标数: 68 分支数: 7 创建时间: 2026-01-02T02:52:18Z 更新时间: 2026-01-13T15:52:30Z",
+          "title": "research-to-diagram"
+        },
+        "entities": [],
+        "relationships": [],
+        "graph_stats": {
+          "nodes": 20,
+          "edges": 43
+        }
+      },
+      {
+        "document": {
+          "name": "Time-Series-Knowledge-Graph",
+          "description": "一个基于FastAPI和Neo4j构建的时间序列知识图谱系统，支持从文本中自动提取实体和关系，构建动态知识图谱，并提供高效的查询和分析能力。",
+          "stars": 3,
+          "forks": 0,
+          "language": "Python",
+          "created_at": "2026-01-09T08:29:43Z",
+          "updated_at": "2026-01-09T08:59:23Z",
+          "url": "https://github.com/saltyfish-kiri/Time-Series-Knowledge-Graph",
+          "source": "github",
+          "timestamp": "2026-01-14T11:18:28.639540",
+          "content": "项目名称: Time-Series-Knowledge-Graph 项目描述: 一个基于FastAPI和Neo4j构建的时间序列知识图谱系统，支持从文本中自动提取实体和关系，构建动态知识图谱，并提供高效的查询和分析能力。 主要语言: Python 星标数: 3 分支数: 0 创建时间: 2026-01-09T08:29:43Z 更新时间: 2026-01-09T08:59:23Z",
+          "title": "Time-Series-Knowledge-Graph"
+        },
+        "entities": [
+          {
+            "text": "系统",
+            "type": "技术",
+            "start": 68,
+            "end": 70,
+            "confidence": 0.8
+          },
+          {
+            "text": "建的时间序列知识图谱系统",
+            "type": "产品",
+            "start": 58,
+            "end": 70,
+            "confidence": 0.8
+          }
+        ],
+        "relationships": [],
+        "graph_stats": {
+          "nodes": 20,
+          "edges": 43
+        }
+      },
+      {
+        "document": {
+          "name": "ECG-GraphRAG-Fusion",
+          "description": "🫀 ECG-GraphRAG-Fusion: 基于知识图谱的心电诊断推理系统",
+          "stars": 2,
+          "forks": 0,
+          "language": "Python",
+          "created_at": "2026-01-05T04:58:31Z",
+          "updated_at": "2026-01-08T09:31:37Z",
+          "url": "https://github.com/Willowwyy/ECG-GraphRAG-Fusion",
+          "source": "github",
+          "timestamp": "2026-01-14T11:18:28.639541",
+          "content": "项目名称: ECG-GraphRAG-Fusion 项目描述: 🫀 ECG-GraphRAG-Fusion: 基于知识图谱的心电诊断推理系统 主要语言: Python 星标数: 2 分支数: 0 创建时间: 2026-01-05T04:58:31Z 更新时间: 2026-01-08T09:31:37Z",
+          "title": "ECG-GraphRAG-Fusion"
+        },
+        "entities": [
+          {
+            "text": "系统",
+            "type": "技术",
+            "start": 68,
+            "end": 70,
+            "confidence": 0.8
+          },
+          {
+            "text": "识图谱的心电诊断推理系统",
+            "type": "产品",
+            "start": 58,
+            "end": 70,
+            "confidence": 0.8
+          }
+        ],
+        "relationships": [],
+        "graph_stats": {
+          "nodes": 20,
+          "edges": 43
+        }
+      },
+      {
+        "document": {
+          "name": "thebrain-mcp-server",
+          "description": "TheBrain MCP & API Server - 将 TheBrain 知识图谱封装为 MCP 协议和 RESTful API",
+          "stars": 1,
+          "forks": 0,
+          "language": "Python",
+          "created_at": "2026-01-10T07:54:51Z",
+          "updated_at": "2026-01-12T09:17:47Z",
+          "url": "https://github.com/jqlts1/thebrain-mcp-server",
+          "source": "github",
+          "timestamp": "2026-01-14T11:18:28.639542",
+          "content": "项目名称: thebrain-mcp-server 项目描述: TheBrain MCP & API Server - 将 TheBrain 知识图谱封装为 MCP 协议和 RESTful API 主要语言: Python 星标数: 1 分支数: 0 创建时间: 2026-01-10T07:54:51Z 更新时间: 2026-01-12T09:17:47Z",
+          "title": "thebrain-mcp-server"
+        },
+        "entities": [],
+        "relationships": [],
+        "graph_stats": {
+          "nodes": 20,
+          "edges": 43
+        }
+      },
+      {
+        "document": {
+          "name": "intelligent_consultation",
+          "description": "本平台旨在为用户提供精准、可靠、个性化的健康服务，通过整合多种AI Agent（医学诊断、健康管家、客户服务、运营分析），利用最新的LLM技术与医疗知识图谱，构建智能医疗咨询系统。",
+          "stars": 1,
+          "forks": 1,
+          "language": "Python",
+          "created_at": "2026-01-06T00:42:49Z",
+          "updated_at": "2026-01-10T11:49:52Z",
+          "url": "https://github.com/zgsddzwj/intelligent_consultation",
+          "source": "github",
+          "timestamp": "2026-01-14T11:18:28.639543",
+          "content": "项目名称: intelligent_consultation 项目描述: 本平台旨在为用户提供精准、可靠、个性化的健康服务，通过整合多种AI Agent（医学诊断、健康管家、客户服务、运营分析），利用最新的LLM技术与医疗知识图谱，构建智能医疗咨询系统。 主要语言: Python 星标数: 1 分支数: 1 创建时间: 2026-01-06T00:42:49Z 更新时间: 2026-01-10T11:49:52Z",
+          "title": "intelligent_consultation"
+        },
+        "entities": [
+          {
+            "text": "平台旨在为用户提供精",
+            "type": "技术",
+            "start": 38,
+            "end": 48,
+            "confidence": 0.8
+          },
+          {
+            "text": "技术与医疗知识图谱",
+            "type": "技术",
+            "start": 106,
+            "end": 115,
+            "confidence": 0.8
+          },
+          {
+            "text": "系统",
+            "type": "技术",
+            "start": 124,
+            "end": 126,
+            "confidence": 0.8
+          },
+          {
+            "text": "构建智能医疗咨询系统",
+            "type": "产品",
+            "start": 116,
+            "end": 126,
+            "confidence": 0.8
+          }
+        ],
+        "relationships": [],
+        "graph_stats": {
+          "nodes": 20,
+          "edges": 43
+        }
+      },
+      {
+        "document": {
+          "name": "CSInterviewAgent_Qwen3",
+          "description": "当前通用大模型在模拟计算机行业面试时存在明显不足：缺乏深度追问的逻辑性、底层代码回答容易出现“幻觉”、语气过于客气且无法营造真实压力面试环境。为应对这些问题，我们基于覆盖计算机各领域的面试数据集，分别对Qwen3进行了SFT微调、在未微调的Qwen3上使用RAG检索增强和知识图谱等技术，打造了两版风格严厉、回答规范且具备关联追问能力的面试官。",
+          "stars": 1,
+          "forks": 0,
+          "language": "Java",
+          "created_at": "2026-01-09T14:55:08Z",
+          "updated_at": "2026-01-11T15:52:22Z",
+          "url": "https://github.com/Martiwin/CSInterviewAgent_Qwen3",
+          "source": "github",
+          "timestamp": "2026-01-14T11:18:28.639544",
+          "content": "项目名称: CSInterviewAgent_Qwen3 项目描述: 当前通用大模型在模拟计算机行业面试时存在明显不足：缺乏深度追问的逻辑性、底层代码回答容易出现“幻觉”、语气过于客气且无法营造真实压力面试环境。为应对这些问题，我们基于覆盖计算机各领域的面试数据集，分别对Qwen3进行了SFT微调、在未微调的Qwen3上使用RAG检索增强和知识图谱等技术，打造了两版风格严厉、回答规范且具备关联追问能力的面试官。 主要语言: Java 星标数: 1 分支数: 0 创建时间: 2026-01-09T14:55:08Z 更新时间: 2026-01-11T15:52:22Z",
+          "title": "CSInterviewAgent_Qwen3"
+        },
+        "entities": [
+          {
+            "text": "模型在模拟计算机行业",
+            "type": "技术",
+            "start": 40,
+            "end": 50,
+            "confidence": 0.8
+          },
+          {
+            "text": "技术",
+            "type": "技术",
+            "start": 176,
+            "end": 178,
+            "confidence": 0.8
+          }
+        ],
+        "relationships": [
+          {
+            "source": "模型在模拟计算机行业",
+            "target": "技术",
+            "type": "依赖",
+            "confidence": 0.7,
+            "evidence": "模型在模拟计算机行业面试时存在明显不足：缺乏深度追问的逻辑性、底层代码回答容易出现“幻觉”、语气过于客气且无法营造真实压力面试环境。为应对这些问题，我们基于覆盖计算机各领域的面试数据集，分别对Qwen"
+          },
+          {
+            "source": "模型在模拟计算机行业",
+            "target": "技术",
+            "type": "应用",
+            "confidence": 0.7,
+            "evidence": "模型在模拟计算机行业面试时存在明显不足：缺乏深度追问的逻辑性、底层代码回答容易出现“幻觉”、语气过于客气且无法营造真实压力面试环境。为应对这些问题，我们基于覆盖计算机各领域的面试数据集，分别对Qwen"
+          }
+        ],
+        "graph_stats": {
+          "nodes": 20,
+          "edges": 43
+        }
+      },
+      {
+        "document": {
+          "name": "lingxi-nlp",
+          "description": "灵犀・NLP智辅学习系统是一个深度融合自然语言处理技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js的全栈架构构建，核心功能包括：7×24小时智能对话答疑、PDF文档智能解析与知识图谱生成、真实场景情感沟通演练、以及个性化学习计划与就业数据稽查分析。通过微调BERT等预训练模型，结合百万级教育语料库，实现了学科问答准确率92%以上、情感分析F1值0.89的技术突破。  项目注重用户体验与数据安全，采用响应式设计支持多端访问，通过AES-256加密与合规策略保护用户隐私。平台已实现从“学习-练习-管理-就业”的全流程支持，为教育智能化提供了完整的解决方案。",
+          "stars": 1,
+          "forks": 0,
+          "language": "HTML",
+          "created_at": "2026-01-12T03:58:15Z",
+          "updated_at": "2026-01-12T11:34:14Z",
+          "url": "https://github.com/D198176W/lingxi-nlp",
+          "source": "github",
+          "timestamp": "2026-01-14T11:18:28.639545",
+          "content": "项目名称: lingxi-nlp 项目描述: 灵犀・NLP智辅学习系统是一个深度融合自然语言处理技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js的全栈架构构建，核心功能包括：7×24小时智能对话答疑、PDF文档智能解析与知识图谱生成、真实场景情感沟通演练、以及个性化学习计划与就业数据稽查分析。通过微调BERT等预训练模型，结合百万级教育语料库，实现了学科问答准确率92%以上、情感分析F1值0.89的技术突破。  项目注重用户体验与数据安全，采用响应式设计支持多端访问，通过AES-256加密与合规策略保护用户隐私。平台已实现从“学习-练习-管理-就业”的全流程支持，为教育智能化提供了完整的解决方案。 主要语言: HTML 星标数: 1 分支数: 0 创建时间: 2026-01-12T03:58:15Z 更新时间: 2026-01-12T11:34:14Z",
+          "title": "lingxi-nlp"
+        },
+        "entities": [
+          {
+            "text": "系统是一个深度融合自",
+            "type": "技术",
+            "start": 33,
+            "end": 43,
+            "confidence": 0.8
+          },
+          {
+            "text": "技术的智能教育辅助平",
+            "type": "技术",
+            "start": 48,
+            "end": 58,
+            "confidence": 0.8
+          },
+          {
+            "text": "技术解决传统学习模式",
+            "type": "技术",
+            "start": 68,
+            "end": 78,
+            "confidence": 0.8
+          },
+          {
+            "text": "系统基于",
+            "type": "技术",
+            "start": 109,
+            "end": 113,
+            "confidence": 0.8
+          },
+          {
+            "text": "模型",
+            "type": "技术",
+            "start": 220,
+            "end": 222,
+            "confidence": 0.8
+          },
+          {
+            "text": "技术突破",
+            "type": "技术",
+            "start": 262,
+            "end": 266,
+            "confidence": 0.8
+          },
+          {
+            "text": "平台已实现从",
+            "type": "技术",
+            "start": 320,
+            "end": 326,
+            "confidence": 0.8
+          },
+          {
+            "text": "智辅学习系统",
+            "type": "产品",
+            "start": 29,
+            "end": 35,
+            "confidence": 0.8
+          },
+          {
+            "text": "理技术的智能教育辅助平台",
+            "type": "产品",
+            "start": 47,
+            "end": 59,
+            "confidence": 0.8
+          },
+          {
+            "text": "策略保护用户隐私",
+            "type": "方法",
+            "start": 311,
+            "end": 319,
+            "confidence": 0.8
+          },
+          {
+            "text": "流程支持",
+            "type": "方法",
+            "start": 341,
+            "end": 345,
+            "confidence": 0.8
+          },
+          {
+            "text": "方案",
+            "type": "方法",
+            "start": 360,
+            "end": 362,
+            "confidence": 0.8
+          }
+        ],
+        "relationships": [
+          {
+            "source": "系统是一个深度融合自",
+            "target": "模型",
+            "type": "依赖",
+            "confidence": 0.7,
+            "evidence": "系统是一个深度融合自然语言处理技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js"
+          },
+          {
+            "source": "系统是一个深度融合自",
+            "target": "技术突破",
+            "type": "依赖",
+            "confidence": 0.7,
+            "evidence": "系统是一个深度融合自然语言处理技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js"
+          },
+          {
+            "source": "系统是一个深度融合自",
+            "target": "平台已实现从",
+            "type": "依赖",
+            "confidence": 0.7,
+            "evidence": "系统是一个深度融合自然语言处理技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js"
+          },
+          {
+            "source": "系统是一个深度融合自",
+            "target": "平台已实现从",
+            "type": "应用",
+            "confidence": 0.7,
+            "evidence": "系统是一个深度融合自然语言处理技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js"
+          },
+          {
+            "source": "系统是一个深度融合自",
+            "target": "策略保护用户隐私",
+            "type": "依赖",
+            "confidence": 0.7,
+            "evidence": "系统是一个深度融合自然语言处理技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js"
+          },
+          {
+            "source": "系统是一个深度融合自",
+            "target": "策略保护用户隐私",
+            "type": "应用",
+            "confidence": 0.7,
+            "evidence": "系统是一个深度融合自然语言处理技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js"
+          },
+          {
+            "source": "系统是一个深度融合自",
+            "target": "流程支持",
+            "type": "依赖",
+            "confidence": 0.7,
+            "evidence": "系统是一个深度融合自然语言处理技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js"
+          },
+          {
+            "source": "系统是一个深度融合自",
+            "target": "流程支持",
+            "type": "应用",
+            "confidence": 0.7,
+            "evidence": "系统是一个深度融合自然语言处理技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js"
+          },
+          {
+            "source": "系统是一个深度融合自",
+            "target": "方案",
+            "type": "依赖",
+            "confidence": 0.7,
+            "evidence": "系统是一个深度融合自然语言处理技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js"
+          },
+          {
+            "source": "系统是一个深度融合自",
+            "target": "方案",
+            "type": "应用",
+            "confidence": 0.7,
+            "evidence": "系统是一个深度融合自然语言处理技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js"
+          },
+          {
+            "source": "技术的智能教育辅助平",
+            "target": "模型",
+            "type": "依赖",
+            "confidence": 0.7,
+            "evidence": "技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js的全栈架构构建，核心功能包括："
+          },
+          {
+            "source": "技术的智能教育辅助平",
+            "target": "技术突破",
+            "type": "依赖",
+            "confidence": 0.7,
+            "evidence": "技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js的全栈架构构建，核心功能包括："
+          },
+          {
+            "source": "技术的智能教育辅助平",
+            "target": "平台已实现从",
+            "type": "依赖",
+            "confidence": 0.7,
+            "evidence": "技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js的全栈架构构建，核心功能包括："
+          },
+          {
+            "source": "技术的智能教育辅助平",
+            "target": "平台已实现从",
+            "type": "应用",
+            "confidence": 0.7,
+            "evidence": "技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js的全栈架构构建，核心功能包括："
+          },
+          {
+            "source": "技术的智能教育辅助平",
+            "target": "策略保护用户隐私",
+            "type": "依赖",
+            "confidence": 0.7,
+            "evidence": "技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js的全栈架构构建，核心功能包括："
+          },
+          {
+            "source": "技术的智能教育辅助平",
+            "target": "策略保护用户隐私",
+            "type": "应用",
+            "confidence": 0.7,
+            "evidence": "技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js的全栈架构构建，核心功能包括："
+          },
+          {
+            "source": "技术的智能教育辅助平",
+            "target": "流程支持",
+            "type": "依赖",
+            "confidence": 0.7,
+            "evidence": "技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js的全栈架构构建，核心功能包括："
+          },
+          {
+            "source": "技术的智能教育辅助平",
+            "target": "流程支持",
+            "type": "应用",
+            "confidence": 0.7,
+            "evidence": "技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js的全栈架构构建，核心功能包括："
+          },
+          {
+            "source": "技术的智能教育辅助平",
+            "target": "方案",
+            "type": "依赖",
+            "confidence": 0.7,
+            "evidence": "技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js的全栈架构构建，核心功能包括："
+          },
+          {
+            "source": "技术的智能教育辅助平",
+            "target": "方案",
+            "type": "应用",
+            "confidence": 0.7,
+            "evidence": "技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js的全栈架构构建，核心功能包括："
+          },
+          {
+            "source": "技术解决传统学习模式",
+            "target": "模型",
+            "type": "依赖",
+            "confidence": 0.7,
+            "evidence": "技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js的全栈架构构建，核心功能包括：7×24小时智能对话答疑、PDF文档智能"
+          },
+          {
+            "source": "技术解决传统学习模式",
+            "target": "技术突破",
+            "type": "依赖",
+            "confidence": 0.7,
+            "evidence": "技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js的全栈架构构建，核心功能包括：7×24小时智能对话答疑、PDF文档智能"
+          },
+          {
+            "source": "技术解决传统学习模式",
+            "target": "平台已实现从",
+            "type": "依赖",
+            "confidence": 0.7,
+            "evidence": "技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js的全栈架构构建，核心功能包括：7×24小时智能对话答疑、PDF文档智能"
+          },
+          {
+            "source": "技术解决传统学习模式",
+            "target": "平台已实现从",
+            "type": "应用",
+            "confidence": 0.7,
+            "evidence": "技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js的全栈架构构建，核心功能包括：7×24小时智能对话答疑、PDF文档智能"
+          },
+          {
+            "source": "技术解决传统学习模式",
+            "target": "策略保护用户隐私",
+            "type": "依赖",
+            "confidence": 0.7,
+            "evidence": "技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js的全栈架构构建，核心功能包括：7×24小时智能对话答疑、PDF文档智能"
+          },
+          {
+            "source": "技术解决传统学习模式",
+            "target": "策略保护用户隐私",
+            "type": "应用",
+            "confidence": 0.7,
+            "evidence": "技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js的全栈架构构建，核心功能包括：7×24小时智能对话答疑、PDF文档智能"
+          },
+          {
+            "source": "技术解决传统学习模式",
+            "target": "流程支持",
+            "type": "依赖",
+            "confidence": 0.7,
+            "evidence": "技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js的全栈架构构建，核心功能包括：7×24小时智能对话答疑、PDF文档智能"
+          },
+          {
+            "source": "技术解决传统学习模式",
+            "target": "流程支持",
+            "type": "应用",
+            "confidence": 0.7,
+            "evidence": "技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js的全栈架构构建，核心功能包括：7×24小时智能对话答疑、PDF文档智能"
+          },
+          {
+            "source": "技术解决传统学习模式",
+            "target": "方案",
+            "type": "依赖",
+            "confidence": 0.7,
+            "evidence": "技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js的全栈架构构建，核心功能包括：7×24小时智能对话答疑、PDF文档智能"
+          },
+          {
+            "source": "技术解决传统学习模式",
+            "target": "方案",
+            "type": "应用",
+            "confidence": 0.7,
+            "evidence": "技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js的全栈架构构建，核心功能包括：7×24小时智能对话答疑、PDF文档智能"
+          },
+          {
+            "source": "系统基于",
+            "target": "平台已实现从",
+            "type": "应用",
+            "confidence": 0.7,
+            "evidence": "系统基于Spring Boot + Vue.js的全栈架构构建，核心功能包括：7×24小时智能对话答疑、PDF文档智能解析与知识图谱生成、真实场景情感沟通演练、以及个性化学习计划与就业数据稽查分析。通"
+          },
+          {
+            "source": "系统基于",
+            "target": "策略保护用户隐私",
+            "type": "应用",
+            "confidence": 0.7,
+            "evidence": "系统基于Spring Boot + Vue.js的全栈架构构建，核心功能包括：7×24小时智能对话答疑、PDF文档智能解析与知识图谱生成、真实场景情感沟通演练、以及个性化学习计划与就业数据稽查分析。通"
+          },
+          {
+            "source": "系统基于",
+            "target": "流程支持",
+            "type": "应用",
+            "confidence": 0.7,
+            "evidence": "系统基于Spring Boot + Vue.js的全栈架构构建，核心功能包括：7×24小时智能对话答疑、PDF文档智能解析与知识图谱生成、真实场景情感沟通演练、以及个性化学习计划与就业数据稽查分析。通"
+          },
+          {
+            "source": "系统基于",
+            "target": "方案",
+            "type": "应用",
+            "confidence": 0.7,
+            "evidence": "系统基于Spring Boot + Vue.js的全栈架构构建，核心功能包括：7×24小时智能对话答疑、PDF文档智能解析与知识图谱生成、真实场景情感沟通演练、以及个性化学习计划与就业数据稽查分析。通"
+          },
+          {
+            "source": "模型",
+            "target": "平台已实现从",
+            "type": "应用",
+            "confidence": 0.7,
+            "evidence": "模型，结合百万级教育语料库，实现了学科问答准确率92%以上、情感分析F1值0.89的技术突破。  项目注重用户体验与数据安全，采用响应式设计支持多端访问，通过AES-256加密与合规策略保护用户隐私。"
+          },
+          {
+            "source": "智辅学习系统",
+            "target": "模型",
+            "type": "依赖",
+            "confidence": 0.7,
+            "evidence": "智辅学习系统是一个深度融合自然语言处理技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vu"
+          },
+          {
+            "source": "理技术的智能教育辅助平台",
+            "target": "模型",
+            "type": "依赖",
+            "confidence": 0.7,
+            "evidence": "理技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js的全栈架构构建，核心功能包括"
+          },
+          {
+            "source": "模型",
+            "target": "策略保护用户隐私",
+            "type": "应用",
+            "confidence": 0.7,
+            "evidence": "模型，结合百万级教育语料库，实现了学科问答准确率92%以上、情感分析F1值0.89的技术突破。  项目注重用户体验与数据安全，采用响应式设计支持多端访问，通过AES-256加密与合规策略保护用户隐私"
+          },
+          {
+            "source": "模型",
+            "target": "流程支持",
+            "type": "应用",
+            "confidence": 0.7,
+            "evidence": "模型，结合百万级教育语料库，实现了学科问答准确率92%以上、情感分析F1值0.89的技术突破。  项目注重用户体验与数据安全，采用响应式设计支持多端访问，通过AES-256加密与合规策略保护用户隐私。"
+          },
+          {
+            "source": "模型",
+            "target": "方案",
+            "type": "应用",
+            "confidence": 0.7,
+            "evidence": "模型，结合百万级教育语料库，实现了学科问答准确率92%以上、情感分析F1值0.89的技术突破。  项目注重用户体验与数据安全，采用响应式设计支持多端访问，通过AES-256加密与合规策略保护用户隐私。"
+          },
+          {
+            "source": "技术突破",
+            "target": "平台已实现从",
+            "type": "应用",
+            "confidence": 0.7,
+            "evidence": "技术突破。  项目注重用户体验与数据安全，采用响应式设计支持多端访问，通过AES-256加密与合规策略保护用户隐私。平台已实现从"
+          },
+          {
+            "source": "智辅学习系统",
+            "target": "技术突破",
+            "type": "依赖",
+            "confidence": 0.7,
+            "evidence": "智辅学习系统是一个深度融合自然语言处理技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vu"
+          },
+          {
+            "source": "理技术的智能教育辅助平台",
+            "target": "技术突破",
+            "type": "依赖",
+            "confidence": 0.7,
+            "evidence": "理技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js的全栈架构构建，核心功能包括"
+          },
+          {
+            "source": "技术突破",
+            "target": "策略保护用户隐私",
+            "type": "应用",
+            "confidence": 0.7,
+            "evidence": "技术突破。  项目注重用户体验与数据安全，采用响应式设计支持多端访问，通过AES-256加密与合规策略保护用户隐私"
+          },
+          {
+            "source": "技术突破",
+            "target": "流程支持",
+            "type": "应用",
+            "confidence": 0.7,
+            "evidence": "技术突破。  项目注重用户体验与数据安全，采用响应式设计支持多端访问，通过AES-256加密与合规策略保护用户隐私。平台已实现从“学习-练习-管理-就业”的全流程支持"
+          },
+          {
+            "source": "技术突破",
+            "target": "方案",
+            "type": "应用",
+            "confidence": 0.7,
+            "evidence": "技术突破。  项目注重用户体验与数据安全，采用响应式设计支持多端访问，通过AES-256加密与合规策略保护用户隐私。平台已实现从“学习-练习-管理-就业”的全流程支持，为教育智能化提供了完整的解决方案"
+          },
+          {
+            "source": "智辅学习系统",
+            "target": "平台已实现从",
+            "type": "依赖",
+            "confidence": 0.7,
+            "evidence": "智辅学习系统是一个深度融合自然语言处理技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vu"
+          },
+          {
+            "source": "智辅学习系统",
+            "target": "平台已实现从",
+            "type": "应用",
+            "confidence": 0.7,
+            "evidence": "智辅学习系统是一个深度融合自然语言处理技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vu"
+          },
+          {
+            "source": "理技术的智能教育辅助平台",
+            "target": "平台已实现从",
+            "type": "依赖",
+            "confidence": 0.7,
+            "evidence": "理技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js的全栈架构构建，核心功能包括"
+          },
+          {
+            "source": "理技术的智能教育辅助平台",
+            "target": "平台已实现从",
+            "type": "应用",
+            "confidence": 0.7,
+            "evidence": "理技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js的全栈架构构建，核心功能包括"
+          },
+          {
+            "source": "智辅学习系统",
+            "target": "策略保护用户隐私",
+            "type": "依赖",
+            "confidence": 0.7,
+            "evidence": "智辅学习系统是一个深度融合自然语言处理技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vu"
+          },
+          {
+            "source": "智辅学习系统",
+            "target": "策略保护用户隐私",
+            "type": "应用",
+            "confidence": 0.7,
+            "evidence": "智辅学习系统是一个深度融合自然语言处理技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vu"
+          },
+          {
+            "source": "智辅学习系统",
+            "target": "流程支持",
+            "type": "依赖",
+            "confidence": 0.7,
+            "evidence": "智辅学习系统是一个深度融合自然语言处理技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vu"
+          },
+          {
+            "source": "智辅学习系统",
+            "target": "流程支持",
+            "type": "应用",
+            "confidence": 0.7,
+            "evidence": "智辅学习系统是一个深度融合自然语言处理技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vu"
+          },
+          {
+            "source": "智辅学习系统",
+            "target": "方案",
+            "type": "依赖",
+            "confidence": 0.7,
+            "evidence": "智辅学习系统是一个深度融合自然语言处理技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vu"
+          },
+          {
+            "source": "智辅学习系统",
+            "target": "方案",
+            "type": "应用",
+            "confidence": 0.7,
+            "evidence": "智辅学习系统是一个深度融合自然语言处理技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vu"
+          },
+          {
+            "source": "理技术的智能教育辅助平台",
+            "target": "策略保护用户隐私",
+            "type": "依赖",
+            "confidence": 0.7,
+            "evidence": "理技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js的全栈架构构建，核心功能包括"
+          },
+          {
+            "source": "理技术的智能教育辅助平台",
+            "target": "策略保护用户隐私",
+            "type": "应用",
+            "confidence": 0.7,
+            "evidence": "理技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js的全栈架构构建，核心功能包括"
+          },
+          {
+            "source": "理技术的智能教育辅助平台",
+            "target": "流程支持",
+            "type": "依赖",
+            "confidence": 0.7,
+            "evidence": "理技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js的全栈架构构建，核心功能包括"
+          },
+          {
+            "source": "理技术的智能教育辅助平台",
+            "target": "流程支持",
+            "type": "应用",
+            "confidence": 0.7,
+            "evidence": "理技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js的全栈架构构建，核心功能包括"
+          },
+          {
+            "source": "理技术的智能教育辅助平台",
+            "target": "方案",
+            "type": "依赖",
+            "confidence": 0.7,
+            "evidence": "理技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js的全栈架构构建，核心功能包括"
+          },
+          {
+            "source": "理技术的智能教育辅助平台",
+            "target": "方案",
+            "type": "应用",
+            "confidence": 0.7,
+            "evidence": "理技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js的全栈架构构建，核心功能包括"
+          }
+        ],
+        "graph_stats": {
+          "nodes": 20,
+          "edges": 43
+        }
+      },
+      {
+        "document": {
+          "name": "Knowledge-Graph",
+          "description": "知识图谱",
+          "stars": 0,
+          "forks": 0,
+          "language": "Unknown",
+          "created_at": "2026-01-04T02:23:54Z",
+          "updated_at": "2026-01-04T02:23:55Z",
+          "url": "https://github.com/735166094/Knowledge-Graph",
+          "source": "github",
+          "timestamp": "2026-01-14T11:18:28.639546",
+          "content": "项目名称: Knowledge-Graph 项目描述: 知识图谱 主要语言: Unknown 星标数: 0 分支数: 0 创建时间: 2026-01-04T02:23:54Z 更新时间: 2026-01-04T02:23:55Z",
+          "title": "Knowledge-Graph"
+        },
+        "entities": [],
+        "relationships": [],
+        "graph_stats": {
+          "nodes": 20,
+          "edges": 43
+        }
+      },
+      {
+        "document": {
+          "name": "document_graph",
+          "description": "知识图谱",
+          "stars": 0,
+          "forks": 0,
+          "language": "Python",
+          "created_at": "2026-01-13T13:27:50Z",
+          "updated_at": "2026-01-14T03:14:56Z",
+          "url": "https://github.com/fengxiaozi-liu/document_graph",
+          "source": "github",
+          "timestamp": "2026-01-14T11:18:28.639547",
+          "content": "项目名称: document_graph 项目描述: 知识图谱 主要语言: Python 星标数: 0 分支数: 0 创建时间: 2026-01-13T13:27:50Z 更新时间: 2026-01-14T03:14:56Z",
+          "title": "document_graph"
+        },
+        "entities": [],
+        "relationships": [],
+        "graph_stats": {
+          "nodes": 20,
+          "edges": 43
+        }
+      },
+      {
+        "document": {
+          "name": "TianZY",
+          "description": "neo4bureau知识图谱",
+          "stars": 0,
+          "forks": 0,
+          "language": "Python",
+          "created_at": "2026-01-05T06:52:10Z",
+          "updated_at": "2026-01-05T08:02:45Z",
+          "url": "https://github.com/tian657456/TianZY",
+          "source": "github",
+          "timestamp": "2026-01-14T11:18:28.639548",
+          "content": "项目名称: TianZY 项目描述: neo4bureau知识图谱 主要语言: Python 星标数: 0 分支数: 0 创建时间: 2026-01-05T06:52:10Z 更新时间: 2026-01-05T08:02:45Z",
+          "title": "TianZY"
+        },
+        "entities": [],
+        "relationships": [],
+        "graph_stats": {
+          "nodes": 20,
+          "edges": 43
+        }
+      },
+      {
+        "document": {
+          "name": "graphrag-engineering-pdfs",
+          "description": "Ontology, and Knowledge graph based RAG that uses local LLM.",
+          "stars": 24,
+          "forks": 4,
+          "language": "Python",
+          "created_at": "2026-01-03T13:59:34Z",
+          "updated_at": "2026-01-11T01:24:41Z",
+          "url": "https://github.com/tvlnsiva/graphrag-engineering-pdfs",
+          "source": "github",
+          "timestamp": "2026-01-14T11:19:36.498375",
+          "content": "项目名称: graphrag-engineering-pdfs 项目描述: Ontology, and Knowledge graph based RAG that uses local LLM. 主要语言: Python 星标数: 24 分支数: 4 创建时间: 2026-01-03T13:59:34Z 更新时间: 2026-01-11T01:24:41Z",
+          "title": "graphrag-engineering-pdfs"
+        },
+        "entities": [],
+        "relationships": [],
+        "graph_stats": {
+          "nodes": 20,
+          "edges": 43
+        }
+      },
+      {
+        "document": {
+          "name": "rlm-replication-study",
+          "description": "Replication study: Stateful Knowledge Graph Traversal vs Recursive Language Models. 87.8% accuracy on real OOLONG dataset vs RLM's 23-58% F1.",
+          "stars": 6,
+          "forks": 1,
+          "language": "Python",
+          "created_at": "2026-01-04T04:40:56Z",
+          "updated_at": "2026-01-13T14:58:55Z",
+          "url": "https://github.com/Cornjebus/rlm-replication-study",
+          "source": "github",
+          "timestamp": "2026-01-14T11:19:36.498383",
+          "content": "项目名称: rlm-replication-study 项目描述: Replication study: Stateful Knowledge Graph Traversal vs Recursive Language Models. 87.8% accuracy on real OOLONG dataset vs RLM's 23-58% F1. 主要语言: Python 星标数: 6 分支数: 1 创建时间: 2026-01-04T04:40:56Z 更新时间: 2026-01-13T14:58:55Z",
+          "title": "rlm-replication-study"
+        },
+        "entities": [],
+        "relationships": [],
+        "graph_stats": {
+          "nodes": 20,
+          "edges": 43
+        }
+      },
+      {
+        "document": {
+          "name": "memex",
+          "description": "A personal knowledge base designed for AI-assisted workflows. Features hybrid search combining BM25 keyword matching with semantic embeddings, a token-efficient CLI (mx) optimized for AI coding agents, MCP server integration for Claude Desktop, Obsidian-style bidirectional wiki links, and an interactive web explorer with graph visualization",
+          "stars": 6,
+          "forks": 1,
+          "language": "Python",
+          "created_at": "2026-01-06T18:48:08Z",
+          "updated_at": "2026-01-13T17:02:55Z",
+          "url": "https://github.com/chriskd/memex",
+          "source": "github",
+          "timestamp": "2026-01-14T11:19:36.498385",
+          "content": "项目名称: memex 项目描述: A personal knowledge base designed for AI-assisted workflows. Features hybrid search combining BM25 keyword matching with semantic embeddings, a token-efficient CLI (mx) optimized for AI coding agents, MCP server integration for Claude Desktop, Obsidian-style bidirectional wiki links, and an interactive web explorer with graph visualization 主要语言: Python 星标数: 6 分支数: 1 创建时间: 2026-01-06T18:48:08Z 更新时间: 2026-01-13T17:02:55Z",
+          "title": "memex"
+        },
+        "entities": [],
+        "relationships": [],
+        "graph_stats": {
+          "nodes": 20,
+          "edges": 43
+        }
+      },
+      {
+        "document": {
+          "name": "Time-Series-Knowledge-Graph",
+          "description": "一个基于FastAPI和Neo4j构建的时间序列知识图谱系统，支持从文本中自动提取实体和关系，构建动态知识图谱，并提供高效的查询和分析能力。",
+          "stars": 3,
+          "forks": 0,
+          "language": "Python",
+          "created_at": "2026-01-09T08:29:43Z",
+          "updated_at": "2026-01-09T08:59:23Z",
+          "url": "https://github.com/saltyfish-kiri/Time-Series-Knowledge-Graph",
+          "source": "github",
+          "timestamp": "2026-01-14T11:19:36.498386",
+          "content": "项目名称: Time-Series-Knowledge-Graph 项目描述: 一个基于FastAPI和Neo4j构建的时间序列知识图谱系统，支持从文本中自动提取实体和关系，构建动态知识图谱，并提供高效的查询和分析能力。 主要语言: Python 星标数: 3 分支数: 0 创建时间: 2026-01-09T08:29:43Z 更新时间: 2026-01-09T08:59:23Z",
+          "title": "Time-Series-Knowledge-Graph"
+        },
+        "entities": [
+          {
+            "text": "系统",
+            "type": "技术",
+            "start": 68,
+            "end": 70,
+            "confidence": 0.8
+          },
+          {
+            "text": "建的时间序列知识图谱系统",
+            "type": "产品",
+            "start": 58,
+            "end": 70,
+            "confidence": 0.8
+          }
+        ],
+        "relationships": [],
+        "graph_stats": {
+          "nodes": 20,
+          "edges": 43
+        }
+      },
+      {
+        "document": {
+          "name": "axm-genesis",
+          "description": "Compiles documents into signed, verifiable knowledge graphs that work offline forever.",
+          "stars": 3,
+          "forks": 1,
+          "language": "Python",
+          "created_at": "2026-01-02T18:40:41Z",
+          "updated_at": "2026-01-12T19:16:23Z",
+          "url": "https://github.com/BigBirdReturns/axm-genesis",
+          "source": "github",
+          "timestamp": "2026-01-14T11:19:36.498387",
+          "content": "项目名称: axm-genesis 项目描述: Compiles documents into signed, verifiable knowledge graphs that work offline forever. 主要语言: Python 星标数: 3 分支数: 1 创建时间: 2026-01-02T18:40:41Z 更新时间: 2026-01-12T19:16:23Z",
+          "title": "axm-genesis"
+        },
+        "entities": [],
+        "relationships": [],
+        "graph_stats": {
+          "nodes": 20,
+          "edges": 43
+        }
+      },
+      {
+        "document": {
+          "name": "Paper-Knowledge-Graph-Pipeline",
+          "description": "Paper-Knowledge-Graph-Pipeline for ideal to story",
+          "stars": 2,
+          "forks": 0,
+          "language": "Python",
+          "created_at": "2026-01-02T11:16:44Z",
+          "updated_at": "2026-01-10T14:25:26Z",
+          "url": "https://github.com/yue-yue-t/Paper-Knowledge-Graph-Pipeline",
+          "source": "github",
+          "timestamp": "2026-01-14T11:19:36.498389",
+          "content": "项目名称: Paper-Knowledge-Graph-Pipeline 项目描述: Paper-Knowledge-Graph-Pipeline for ideal to story 主要语言: Python 星标数: 2 分支数: 0 创建时间: 2026-01-02T11:16:44Z 更新时间: 2026-01-10T14:25:26Z",
+          "title": "Paper-Knowledge-Graph-Pipeline"
+        },
+        "entities": [],
+        "relationships": [],
+        "graph_stats": {
+          "nodes": 20,
+          "edges": 43
+        }
+      },
+      {
+        "document": {
+          "name": "obsidian-graph-mcp",
+          "description": "Semantic knowledge graph navigation for Obsidian or markdown vaults using AI-powered vector embeddings and PostgreSQL+pgvector",
+          "stars": 2,
+          "forks": 0,
+          "language": "Python",
+          "created_at": "2026-01-07T23:04:31Z",
+          "updated_at": "2026-01-12T03:24:29Z",
+          "url": "https://github.com/drewburchfield/obsidian-graph-mcp",
+          "source": "github",
+          "timestamp": "2026-01-14T11:19:36.498390",
+          "content": "项目名称: obsidian-graph-mcp 项目描述: Semantic knowledge graph navigation for Obsidian or markdown vaults using AI-powered vector embeddings and PostgreSQL+pgvector 主要语言: Python 星标数: 2 分支数: 0 创建时间: 2026-01-07T23:04:31Z 更新时间: 2026-01-12T03:24:29Z",
+          "title": "obsidian-graph-mcp"
+        },
+        "entities": [],
+        "relationships": [],
+        "graph_stats": {
+          "nodes": 20,
+          "edges": 43
+        }
+      },
+      {
+        "document": {
+          "name": "knowledge-graph",
+          "description": "",
+          "stars": 1,
+          "forks": 0,
+          "language": "Python",
+          "created_at": "2026-01-11T11:51:07Z",
+          "updated_at": "2026-01-11T11:56:02Z",
+          "url": "https://github.com/wangzuge/knowledge-graph",
+          "source": "github",
+          "timestamp": "2026-01-14T11:19:36.498391",
+          "content": "项目名称: knowledge-graph 主要语言: Python 星标数: 1 分支数: 0 创建时间: 2026-01-11T11:51:07Z 更新时间: 2026-01-11T11:56:02Z",
+          "title": "knowledge-graph"
+        },
+        "entities": [],
+        "relationships": [],
+        "graph_stats": {
+          "nodes": 20,
+          "edges": 43
+        }
+      },
+      {
+        "document": {
+          "name": "semantic_knowledge_graph",
+          "description": "Builds a knowledge graph tool that extracts semantic structure from text, projects the high-dimensional semantic space to 3D, and renders an interactive visualization where position encodes meaning",
+          "stars": 1,
+          "forks": 0,
+          "language": "HTML",
+          "created_at": "2026-01-12T13:30:01Z",
+          "updated_at": "2026-01-12T15:54:24Z",
+          "url": "https://github.com/rohanvinaik/semantic_knowledge_graph",
+          "source": "github",
+          "timestamp": "2026-01-14T11:19:36.498392",
+          "content": "项目名称: semantic_knowledge_graph 项目描述: Builds a knowledge graph tool that extracts semantic structure from text, projects the high-dimensional semantic space to 3D, and renders an interactive visualization where position encodes meaning 主要语言: HTML 星标数: 1 分支数: 0 创建时间: 2026-01-12T13:30:01Z 更新时间: 2026-01-12T15:54:24Z",
+          "title": "semantic_knowledge_graph"
+        },
+        "entities": [],
+        "relationships": [],
+        "graph_stats": {
+          "nodes": 20,
+          "edges": 43
+        }
+      },
+      {
+        "document": {
+          "name": "knowledge-graph-cv",
+          "description": "",
+          "stars": 1,
+          "forks": 1,
+          "language": "Python",
+          "created_at": "2026-01-02T00:29:40Z",
+          "updated_at": "2026-01-13T19:10:10Z",
+          "url": "https://github.com/pcescato/knowledge-graph-cv",
+          "source": "github",
+          "timestamp": "2026-01-14T11:19:36.498393",
+          "content": "项目名称: knowledge-graph-cv 主要语言: Python 星标数: 1 分支数: 1 创建时间: 2026-01-02T00:29:40Z 更新时间: 2026-01-13T19:10:10Z",
+          "title": "knowledge-graph-cv"
+        },
+        "entities": [],
+        "relationships": [],
+        "graph_stats": {
+          "nodes": 20,
+          "edges": 43
+        }
+      },
+      {
+        "document": {
+          "name": "research-to-diagram",
+          "description": "Deep research and auto-generate knowledge relationship diagrams in PDF. From research to visualization in one tool. 深度调研并自动生成知识关系图谱PDF。",
+          "stars": 68,
+          "forks": 7,
+          "language": "Shell",
+          "created_at": "2026-01-02T02:52:18Z",
+          "updated_at": "2026-01-13T15:52:30Z",
+          "url": "https://github.com/wshuyi/research-to-diagram",
+          "source": "github",
+          "timestamp": "2026-01-14T11:19:37.678570",
+          "content": "项目名称: research-to-diagram 项目描述: Deep research and auto-generate knowledge relationship diagrams in PDF. From research to visualization in one tool. 深度调研并自动生成知识关系图谱PDF。 主要语言: Shell 星标数: 68 分支数: 7 创建时间: 2026-01-02T02:52:18Z 更新时间: 2026-01-13T15:52:30Z",
+          "title": "research-to-diagram"
+        },
+        "entities": [],
+        "relationships": [],
+        "graph_stats": {
+          "nodes": 20,
+          "edges": 43
+        }
+      },
+      {
+        "document": {
+          "name": "Time-Series-Knowledge-Graph",
+          "description": "一个基于FastAPI和Neo4j构建的时间序列知识图谱系统，支持从文本中自动提取实体和关系，构建动态知识图谱，并提供高效的查询和分析能力。",
+          "stars": 3,
+          "forks": 0,
+          "language": "Python",
+          "created_at": "2026-01-09T08:29:43Z",
+          "updated_at": "2026-01-09T08:59:23Z",
+          "url": "https://github.com/saltyfish-kiri/Time-Series-Knowledge-Graph",
+          "source": "github",
+          "timestamp": "2026-01-14T11:19:37.678581",
+          "content": "项目名称: Time-Series-Knowledge-Graph 项目描述: 一个基于FastAPI和Neo4j构建的时间序列知识图谱系统，支持从文本中自动提取实体和关系，构建动态知识图谱，并提供高效的查询和分析能力。 主要语言: Python 星标数: 3 分支数: 0 创建时间: 2026-01-09T08:29:43Z 更新时间: 2026-01-09T08:59:23Z",
+          "title": "Time-Series-Knowledge-Graph"
+        },
+        "entities": [
+          {
+            "text": "系统",
+            "type": "技术",
+            "start": 68,
+            "end": 70,
+            "confidence": 0.8
+          },
+          {
+            "text": "建的时间序列知识图谱系统",
+            "type": "产品",
+            "start": 58,
+            "end": 70,
+            "confidence": 0.8
+          }
+        ],
+        "relationships": [],
+        "graph_stats": {
+          "nodes": 20,
+          "edges": 43
+        }
+      },
+      {
+        "document": {
+          "name": "ECG-GraphRAG-Fusion",
+          "description": "🫀 ECG-GraphRAG-Fusion: 基于知识图谱的心电诊断推理系统",
+          "stars": 2,
+          "forks": 0,
+          "language": "Python",
+          "created_at": "2026-01-05T04:58:31Z",
+          "updated_at": "2026-01-08T09:31:37Z",
+          "url": "https://github.com/Willowwyy/ECG-GraphRAG-Fusion",
+          "source": "github",
+          "timestamp": "2026-01-14T11:19:37.678583",
+          "content": "项目名称: ECG-GraphRAG-Fusion 项目描述: 🫀 ECG-GraphRAG-Fusion: 基于知识图谱的心电诊断推理系统 主要语言: Python 星标数: 2 分支数: 0 创建时间: 2026-01-05T04:58:31Z 更新时间: 2026-01-08T09:31:37Z",
+          "title": "ECG-GraphRAG-Fusion"
+        },
+        "entities": [
+          {
+            "text": "系统",
+            "type": "技术",
+            "start": 68,
+            "end": 70,
+            "confidence": 0.8
+          },
+          {
+            "text": "识图谱的心电诊断推理系统",
+            "type": "产品",
+            "start": 58,
+            "end": 70,
+            "confidence": 0.8
+          }
+        ],
+        "relationships": [],
+        "graph_stats": {
+          "nodes": 20,
+          "edges": 43
+        }
+      },
+      {
+        "document": {
+          "name": "thebrain-mcp-server",
+          "description": "TheBrain MCP & API Server - 将 TheBrain 知识图谱封装为 MCP 协议和 RESTful API",
+          "stars": 1,
+          "forks": 0,
+          "language": "Python",
+          "created_at": "2026-01-10T07:54:51Z",
+          "updated_at": "2026-01-12T09:17:47Z",
+          "url": "https://github.com/jqlts1/thebrain-mcp-server",
+          "source": "github",
+          "timestamp": "2026-01-14T11:19:37.678584",
+          "content": "项目名称: thebrain-mcp-server 项目描述: TheBrain MCP & API Server - 将 TheBrain 知识图谱封装为 MCP 协议和 RESTful API 主要语言: Python 星标数: 1 分支数: 0 创建时间: 2026-01-10T07:54:51Z 更新时间: 2026-01-12T09:17:47Z",
+          "title": "thebrain-mcp-server"
+        },
+        "entities": [],
+        "relationships": [],
+        "graph_stats": {
+          "nodes": 20,
+          "edges": 43
+        }
+      },
+      {
+        "document": {
+          "name": "intelligent_consultation",
+          "description": "本平台旨在为用户提供精准、可靠、个性化的健康服务，通过整合多种AI Agent（医学诊断、健康管家、客户服务、运营分析），利用最新的LLM技术与医疗知识图谱，构建智能医疗咨询系统。",
+          "stars": 1,
+          "forks": 1,
+          "language": "Python",
+          "created_at": "2026-01-06T00:42:49Z",
+          "updated_at": "2026-01-10T11:49:52Z",
+          "url": "https://github.com/zgsddzwj/intelligent_consultation",
+          "source": "github",
+          "timestamp": "2026-01-14T11:19:37.678586",
+          "content": "项目名称: intelligent_consultation 项目描述: 本平台旨在为用户提供精准、可靠、个性化的健康服务，通过整合多种AI Agent（医学诊断、健康管家、客户服务、运营分析），利用最新的LLM技术与医疗知识图谱，构建智能医疗咨询系统。 主要语言: Python 星标数: 1 分支数: 1 创建时间: 2026-01-06T00:42:49Z 更新时间: 2026-01-10T11:49:52Z",
+          "title": "intelligent_consultation"
+        },
+        "entities": [
+          {
+            "text": "平台旨在为用户提供精",
+            "type": "技术",
+            "start": 38,
+            "end": 48,
+            "confidence": 0.8
+          },
+          {
+            "text": "技术与医疗知识图谱",
+            "type": "技术",
+            "start": 106,
+            "end": 115,
+            "confidence": 0.8
+          },
+          {
+            "text": "系统",
+            "type": "技术",
+            "start": 124,
+            "end": 126,
+            "confidence": 0.8
+          },
+          {
+            "text": "构建智能医疗咨询系统",
+            "type": "产品",
+            "start": 116,
+            "end": 126,
+            "confidence": 0.8
+          }
+        ],
+        "relationships": [],
+        "graph_stats": {
+          "nodes": 20,
+          "edges": 43
+        }
+      },
+      {
+        "document": {
+          "name": "CSInterviewAgent_Qwen3",
+          "description": "当前通用大模型在模拟计算机行业面试时存在明显不足：缺乏深度追问的逻辑性、底层代码回答容易出现“幻觉”、语气过于客气且无法营造真实压力面试环境。为应对这些问题，我们基于覆盖计算机各领域的面试数据集，分别对Qwen3进行了SFT微调、在未微调的Qwen3上使用RAG检索增强和知识图谱等技术，打造了两版风格严厉、回答规范且具备关联追问能力的面试官。",
+          "stars": 1,
+          "forks": 0,
+          "language": "Java",
+          "created_at": "2026-01-09T14:55:08Z",
+          "updated_at": "2026-01-11T15:52:22Z",
+          "url": "https://github.com/Martiwin/CSInterviewAgent_Qwen3",
+          "source": "github",
+          "timestamp": "2026-01-14T11:19:37.678587",
+          "content": "项目名称: CSInterviewAgent_Qwen3 项目描述: 当前通用大模型在模拟计算机行业面试时存在明显不足：缺乏深度追问的逻辑性、底层代码回答容易出现“幻觉”、语气过于客气且无法营造真实压力面试环境。为应对这些问题，我们基于覆盖计算机各领域的面试数据集，分别对Qwen3进行了SFT微调、在未微调的Qwen3上使用RAG检索增强和知识图谱等技术，打造了两版风格严厉、回答规范且具备关联追问能力的面试官。 主要语言: Java 星标数: 1 分支数: 0 创建时间: 2026-01-09T14:55:08Z 更新时间: 2026-01-11T15:52:22Z",
+          "title": "CSInterviewAgent_Qwen3"
+        },
+        "entities": [
+          {
+            "text": "模型在模拟计算机行业",
+            "type": "技术",
+            "start": 40,
+            "end": 50,
+            "confidence": 0.8
+          },
+          {
+            "text": "技术",
+            "type": "技术",
+            "start": 176,
+            "end": 178,
+            "confidence": 0.8
+          }
+        ],
+        "relationships": [
+          {
+            "source": "模型在模拟计算机行业",
+            "target": "技术",
+            "type": "依赖",
+            "confidence": 0.7,
+            "evidence": "模型在模拟计算机行业面试时存在明显不足：缺乏深度追问的逻辑性、底层代码回答容易出现“幻觉”、语气过于客气且无法营造真实压力面试环境。为应对这些问题，我们基于覆盖计算机各领域的面试数据集，分别对Qwen"
+          },
+          {
+            "source": "模型在模拟计算机行业",
+            "target": "技术",
+            "type": "应用",
+            "confidence": 0.7,
+            "evidence": "模型在模拟计算机行业面试时存在明显不足：缺乏深度追问的逻辑性、底层代码回答容易出现“幻觉”、语气过于客气且无法营造真实压力面试环境。为应对这些问题，我们基于覆盖计算机各领域的面试数据集，分别对Qwen"
+          }
+        ],
+        "graph_stats": {
+          "nodes": 20,
+          "edges": 43
+        }
+      },
+      {
+        "document": {
+          "name": "lingxi-nlp",
+          "description": "灵犀・NLP智辅学习系统是一个深度融合自然语言处理技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js的全栈架构构建，核心功能包括：7×24小时智能对话答疑、PDF文档智能解析与知识图谱生成、真实场景情感沟通演练、以及个性化学习计划与就业数据稽查分析。通过微调BERT等预训练模型，结合百万级教育语料库，实现了学科问答准确率92%以上、情感分析F1值0.89的技术突破。  项目注重用户体验与数据安全，采用响应式设计支持多端访问，通过AES-256加密与合规策略保护用户隐私。平台已实现从“学习-练习-管理-就业”的全流程支持，为教育智能化提供了完整的解决方案。",
+          "stars": 1,
+          "forks": 0,
+          "language": "HTML",
+          "created_at": "2026-01-12T03:58:15Z",
+          "updated_at": "2026-01-12T11:34:14Z",
+          "url": "https://github.com/D198176W/lingxi-nlp",
+          "source": "github",
+          "timestamp": "2026-01-14T11:19:37.678590",
+          "content": "项目名称: lingxi-nlp 项目描述: 灵犀・NLP智辅学习系统是一个深度融合自然语言处理技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js的全栈架构构建，核心功能包括：7×24小时智能对话答疑、PDF文档智能解析与知识图谱生成、真实场景情感沟通演练、以及个性化学习计划与就业数据稽查分析。通过微调BERT等预训练模型，结合百万级教育语料库，实现了学科问答准确率92%以上、情感分析F1值0.89的技术突破。  项目注重用户体验与数据安全，采用响应式设计支持多端访问，通过AES-256加密与合规策略保护用户隐私。平台已实现从“学习-练习-管理-就业”的全流程支持，为教育智能化提供了完整的解决方案。 主要语言: HTML 星标数: 1 分支数: 0 创建时间: 2026-01-12T03:58:15Z 更新时间: 2026-01-12T11:34:14Z",
+          "title": "lingxi-nlp"
+        },
+        "entities": [
+          {
+            "text": "系统是一个深度融合自",
+            "type": "技术",
+            "start": 33,
+            "end": 43,
+            "confidence": 0.8
+          },
+          {
+            "text": "技术的智能教育辅助平",
+            "type": "技术",
+            "start": 48,
+            "end": 58,
+            "confidence": 0.8
+          },
+          {
+            "text": "技术解决传统学习模式",
+            "type": "技术",
+            "start": 68,
+            "end": 78,
+            "confidence": 0.8
+          },
+          {
+            "text": "系统基于",
+            "type": "技术",
+            "start": 109,
+            "end": 113,
+            "confidence": 0.8
+          },
+          {
+            "text": "模型",
+            "type": "技术",
+            "start": 220,
+            "end": 222,
+            "confidence": 0.8
+          },
+          {
+            "text": "技术突破",
+            "type": "技术",
+            "start": 262,
+            "end": 266,
+            "confidence": 0.8
+          },
+          {
+            "text": "平台已实现从",
+            "type": "技术",
+            "start": 320,
+            "end": 326,
+            "confidence": 0.8
+          },
+          {
+            "text": "智辅学习系统",
+            "type": "产品",
+            "start": 29,
+            "end": 35,
+            "confidence": 0.8
+          },
+          {
+            "text": "理技术的智能教育辅助平台",
+            "type": "产品",
+            "start": 47,
+            "end": 59,
+            "confidence": 0.8
+          },
+          {
+            "text": "策略保护用户隐私",
+            "type": "方法",
+            "start": 311,
+            "end": 319,
+            "confidence": 0.8
+          },
+          {
+            "text": "流程支持",
+            "type": "方法",
+            "start": 341,
+            "end": 345,
+            "confidence": 0.8
+          },
+          {
+            "text": "方案",
+            "type": "方法",
+            "start": 360,
+            "end": 362,
+            "confidence": 0.8
+          }
+        ],
+        "relationships": [
+          {
+            "source": "系统是一个深度融合自",
+            "target": "模型",
+            "type": "依赖",
+            "confidence": 0.7,
+            "evidence": "系统是一个深度融合自然语言处理技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js"
+          },
+          {
+            "source": "系统是一个深度融合自",
+            "target": "技术突破",
+            "type": "依赖",
+            "confidence": 0.7,
+            "evidence": "系统是一个深度融合自然语言处理技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js"
+          },
+          {
+            "source": "系统是一个深度融合自",
+            "target": "平台已实现从",
+            "type": "依赖",
+            "confidence": 0.7,
+            "evidence": "系统是一个深度融合自然语言处理技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js"
+          },
+          {
+            "source": "系统是一个深度融合自",
+            "target": "平台已实现从",
+            "type": "应用",
+            "confidence": 0.7,
+            "evidence": "系统是一个深度融合自然语言处理技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js"
+          },
+          {
+            "source": "系统是一个深度融合自",
+            "target": "策略保护用户隐私",
+            "type": "依赖",
+            "confidence": 0.7,
+            "evidence": "系统是一个深度融合自然语言处理技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js"
+          },
+          {
+            "source": "系统是一个深度融合自",
+            "target": "策略保护用户隐私",
+            "type": "应用",
+            "confidence": 0.7,
+            "evidence": "系统是一个深度融合自然语言处理技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js"
+          },
+          {
+            "source": "系统是一个深度融合自",
+            "target": "流程支持",
+            "type": "依赖",
+            "confidence": 0.7,
+            "evidence": "系统是一个深度融合自然语言处理技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js"
+          },
+          {
+            "source": "系统是一个深度融合自",
+            "target": "流程支持",
+            "type": "应用",
+            "confidence": 0.7,
+            "evidence": "系统是一个深度融合自然语言处理技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js"
+          },
+          {
+            "source": "系统是一个深度融合自",
+            "target": "方案",
+            "type": "依赖",
+            "confidence": 0.7,
+            "evidence": "系统是一个深度融合自然语言处理技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js"
+          },
+          {
+            "source": "系统是一个深度融合自",
+            "target": "方案",
+            "type": "应用",
+            "confidence": 0.7,
+            "evidence": "系统是一个深度融合自然语言处理技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js"
+          },
+          {
+            "source": "技术的智能教育辅助平",
+            "target": "模型",
+            "type": "依赖",
+            "confidence": 0.7,
+            "evidence": "技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js的全栈架构构建，核心功能包括："
+          },
+          {
+            "source": "技术的智能教育辅助平",
+            "target": "技术突破",
+            "type": "依赖",
+            "confidence": 0.7,
+            "evidence": "技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js的全栈架构构建，核心功能包括："
+          },
+          {
+            "source": "技术的智能教育辅助平",
+            "target": "平台已实现从",
+            "type": "依赖",
+            "confidence": 0.7,
+            "evidence": "技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js的全栈架构构建，核心功能包括："
+          },
+          {
+            "source": "技术的智能教育辅助平",
+            "target": "平台已实现从",
+            "type": "应用",
+            "confidence": 0.7,
+            "evidence": "技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js的全栈架构构建，核心功能包括："
+          },
+          {
+            "source": "技术的智能教育辅助平",
+            "target": "策略保护用户隐私",
+            "type": "依赖",
+            "confidence": 0.7,
+            "evidence": "技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js的全栈架构构建，核心功能包括："
+          },
+          {
+            "source": "技术的智能教育辅助平",
+            "target": "策略保护用户隐私",
+            "type": "应用",
+            "confidence": 0.7,
+            "evidence": "技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js的全栈架构构建，核心功能包括："
+          },
+          {
+            "source": "技术的智能教育辅助平",
+            "target": "流程支持",
+            "type": "依赖",
+            "confidence": 0.7,
+            "evidence": "技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js的全栈架构构建，核心功能包括："
+          },
+          {
+            "source": "技术的智能教育辅助平",
+            "target": "流程支持",
+            "type": "应用",
+            "confidence": 0.7,
+            "evidence": "技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js的全栈架构构建，核心功能包括："
+          },
+          {
+            "source": "技术的智能教育辅助平",
+            "target": "方案",
+            "type": "依赖",
+            "confidence": 0.7,
+            "evidence": "技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js的全栈架构构建，核心功能包括："
+          },
+          {
+            "source": "技术的智能教育辅助平",
+            "target": "方案",
+            "type": "应用",
+            "confidence": 0.7,
+            "evidence": "技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js的全栈架构构建，核心功能包括："
+          },
+          {
+            "source": "技术解决传统学习模式",
+            "target": "模型",
+            "type": "依赖",
+            "confidence": 0.7,
+            "evidence": "技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js的全栈架构构建，核心功能包括：7×24小时智能对话答疑、PDF文档智能"
+          },
+          {
+            "source": "技术解决传统学习模式",
+            "target": "技术突破",
+            "type": "依赖",
+            "confidence": 0.7,
+            "evidence": "技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js的全栈架构构建，核心功能包括：7×24小时智能对话答疑、PDF文档智能"
+          },
+          {
+            "source": "技术解决传统学习模式",
+            "target": "平台已实现从",
+            "type": "依赖",
+            "confidence": 0.7,
+            "evidence": "技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js的全栈架构构建，核心功能包括：7×24小时智能对话答疑、PDF文档智能"
+          },
+          {
+            "source": "技术解决传统学习模式",
+            "target": "平台已实现从",
+            "type": "应用",
+            "confidence": 0.7,
+            "evidence": "技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js的全栈架构构建，核心功能包括：7×24小时智能对话答疑、PDF文档智能"
+          },
+          {
+            "source": "技术解决传统学习模式",
+            "target": "策略保护用户隐私",
+            "type": "依赖",
+            "confidence": 0.7,
+            "evidence": "技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js的全栈架构构建，核心功能包括：7×24小时智能对话答疑、PDF文档智能"
+          },
+          {
+            "source": "技术解决传统学习模式",
+            "target": "策略保护用户隐私",
+            "type": "应用",
+            "confidence": 0.7,
+            "evidence": "技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js的全栈架构构建，核心功能包括：7×24小时智能对话答疑、PDF文档智能"
+          },
+          {
+            "source": "技术解决传统学习模式",
+            "target": "流程支持",
+            "type": "依赖",
+            "confidence": 0.7,
+            "evidence": "技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js的全栈架构构建，核心功能包括：7×24小时智能对话答疑、PDF文档智能"
+          },
+          {
+            "source": "技术解决传统学习模式",
+            "target": "流程支持",
+            "type": "应用",
+            "confidence": 0.7,
+            "evidence": "技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js的全栈架构构建，核心功能包括：7×24小时智能对话答疑、PDF文档智能"
+          },
+          {
+            "source": "技术解决传统学习模式",
+            "target": "方案",
+            "type": "依赖",
+            "confidence": 0.7,
+            "evidence": "技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js的全栈架构构建，核心功能包括：7×24小时智能对话答疑、PDF文档智能"
+          },
+          {
+            "source": "技术解决传统学习模式",
+            "target": "方案",
+            "type": "应用",
+            "confidence": 0.7,
+            "evidence": "技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js的全栈架构构建，核心功能包括：7×24小时智能对话答疑、PDF文档智能"
+          },
+          {
+            "source": "系统基于",
+            "target": "平台已实现从",
+            "type": "应用",
+            "confidence": 0.7,
+            "evidence": "系统基于Spring Boot + Vue.js的全栈架构构建，核心功能包括：7×24小时智能对话答疑、PDF文档智能解析与知识图谱生成、真实场景情感沟通演练、以及个性化学习计划与就业数据稽查分析。通"
+          },
+          {
+            "source": "系统基于",
+            "target": "策略保护用户隐私",
+            "type": "应用",
+            "confidence": 0.7,
+            "evidence": "系统基于Spring Boot + Vue.js的全栈架构构建，核心功能包括：7×24小时智能对话答疑、PDF文档智能解析与知识图谱生成、真实场景情感沟通演练、以及个性化学习计划与就业数据稽查分析。通"
+          },
+          {
+            "source": "系统基于",
+            "target": "流程支持",
+            "type": "应用",
+            "confidence": 0.7,
+            "evidence": "系统基于Spring Boot + Vue.js的全栈架构构建，核心功能包括：7×24小时智能对话答疑、PDF文档智能解析与知识图谱生成、真实场景情感沟通演练、以及个性化学习计划与就业数据稽查分析。通"
+          },
+          {
+            "source": "系统基于",
+            "target": "方案",
+            "type": "应用",
+            "confidence": 0.7,
+            "evidence": "系统基于Spring Boot + Vue.js的全栈架构构建，核心功能包括：7×24小时智能对话答疑、PDF文档智能解析与知识图谱生成、真实场景情感沟通演练、以及个性化学习计划与就业数据稽查分析。通"
+          },
+          {
+            "source": "模型",
+            "target": "平台已实现从",
+            "type": "应用",
+            "confidence": 0.7,
+            "evidence": "模型，结合百万级教育语料库，实现了学科问答准确率92%以上、情感分析F1值0.89的技术突破。  项目注重用户体验与数据安全，采用响应式设计支持多端访问，通过AES-256加密与合规策略保护用户隐私。"
+          },
+          {
+            "source": "智辅学习系统",
+            "target": "模型",
+            "type": "依赖",
+            "confidence": 0.7,
+            "evidence": "智辅学习系统是一个深度融合自然语言处理技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vu"
+          },
+          {
+            "source": "理技术的智能教育辅助平台",
+            "target": "模型",
+            "type": "依赖",
+            "confidence": 0.7,
+            "evidence": "理技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js的全栈架构构建，核心功能包括"
+          },
+          {
+            "source": "模型",
+            "target": "策略保护用户隐私",
+            "type": "应用",
+            "confidence": 0.7,
+            "evidence": "模型，结合百万级教育语料库，实现了学科问答准确率92%以上、情感分析F1值0.89的技术突破。  项目注重用户体验与数据安全，采用响应式设计支持多端访问，通过AES-256加密与合规策略保护用户隐私"
+          },
+          {
+            "source": "模型",
+            "target": "流程支持",
+            "type": "应用",
+            "confidence": 0.7,
+            "evidence": "模型，结合百万级教育语料库，实现了学科问答准确率92%以上、情感分析F1值0.89的技术突破。  项目注重用户体验与数据安全，采用响应式设计支持多端访问，通过AES-256加密与合规策略保护用户隐私。"
+          },
+          {
+            "source": "模型",
+            "target": "方案",
+            "type": "应用",
+            "confidence": 0.7,
+            "evidence": "模型，结合百万级教育语料库，实现了学科问答准确率92%以上、情感分析F1值0.89的技术突破。  项目注重用户体验与数据安全，采用响应式设计支持多端访问，通过AES-256加密与合规策略保护用户隐私。"
+          },
+          {
+            "source": "技术突破",
+            "target": "平台已实现从",
+            "type": "应用",
+            "confidence": 0.7,
+            "evidence": "技术突破。  项目注重用户体验与数据安全，采用响应式设计支持多端访问，通过AES-256加密与合规策略保护用户隐私。平台已实现从"
+          },
+          {
+            "source": "智辅学习系统",
+            "target": "技术突破",
+            "type": "依赖",
+            "confidence": 0.7,
+            "evidence": "智辅学习系统是一个深度融合自然语言处理技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vu"
+          },
+          {
+            "source": "理技术的智能教育辅助平台",
+            "target": "技术突破",
+            "type": "依赖",
+            "confidence": 0.7,
+            "evidence": "理技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js的全栈架构构建，核心功能包括"
+          },
+          {
+            "source": "技术突破",
+            "target": "策略保护用户隐私",
+            "type": "应用",
+            "confidence": 0.7,
+            "evidence": "技术突破。  项目注重用户体验与数据安全，采用响应式设计支持多端访问，通过AES-256加密与合规策略保护用户隐私"
+          },
+          {
+            "source": "技术突破",
+            "target": "流程支持",
+            "type": "应用",
+            "confidence": 0.7,
+            "evidence": "技术突破。  项目注重用户体验与数据安全，采用响应式设计支持多端访问，通过AES-256加密与合规策略保护用户隐私。平台已实现从“学习-练习-管理-就业”的全流程支持"
+          },
+          {
+            "source": "技术突破",
+            "target": "方案",
+            "type": "应用",
+            "confidence": 0.7,
+            "evidence": "技术突破。  项目注重用户体验与数据安全，采用响应式设计支持多端访问，通过AES-256加密与合规策略保护用户隐私。平台已实现从“学习-练习-管理-就业”的全流程支持，为教育智能化提供了完整的解决方案"
+          },
+          {
+            "source": "智辅学习系统",
+            "target": "平台已实现从",
+            "type": "依赖",
+            "confidence": 0.7,
+            "evidence": "智辅学习系统是一个深度融合自然语言处理技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vu"
+          },
+          {
+            "source": "智辅学习系统",
+            "target": "平台已实现从",
+            "type": "应用",
+            "confidence": 0.7,
+            "evidence": "智辅学习系统是一个深度融合自然语言处理技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vu"
+          },
+          {
+            "source": "理技术的智能教育辅助平台",
+            "target": "平台已实现从",
+            "type": "依赖",
+            "confidence": 0.7,
+            "evidence": "理技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js的全栈架构构建，核心功能包括"
+          },
+          {
+            "source": "理技术的智能教育辅助平台",
+            "target": "平台已实现从",
+            "type": "应用",
+            "confidence": 0.7,
+            "evidence": "理技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js的全栈架构构建，核心功能包括"
+          },
+          {
+            "source": "智辅学习系统",
+            "target": "策略保护用户隐私",
+            "type": "依赖",
+            "confidence": 0.7,
+            "evidence": "智辅学习系统是一个深度融合自然语言处理技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vu"
+          },
+          {
+            "source": "智辅学习系统",
+            "target": "策略保护用户隐私",
+            "type": "应用",
+            "confidence": 0.7,
+            "evidence": "智辅学习系统是一个深度融合自然语言处理技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vu"
+          },
+          {
+            "source": "智辅学习系统",
+            "target": "流程支持",
+            "type": "依赖",
+            "confidence": 0.7,
+            "evidence": "智辅学习系统是一个深度融合自然语言处理技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vu"
+          },
+          {
+            "source": "智辅学习系统",
+            "target": "流程支持",
+            "type": "应用",
+            "confidence": 0.7,
+            "evidence": "智辅学习系统是一个深度融合自然语言处理技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vu"
+          },
+          {
+            "source": "智辅学习系统",
+            "target": "方案",
+            "type": "依赖",
+            "confidence": 0.7,
+            "evidence": "智辅学习系统是一个深度融合自然语言处理技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vu"
+          },
+          {
+            "source": "智辅学习系统",
+            "target": "方案",
+            "type": "应用",
+            "confidence": 0.7,
+            "evidence": "智辅学习系统是一个深度融合自然语言处理技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vu"
+          },
+          {
+            "source": "理技术的智能教育辅助平台",
+            "target": "策略保护用户隐私",
+            "type": "依赖",
+            "confidence": 0.7,
+            "evidence": "理技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js的全栈架构构建，核心功能包括"
+          },
+          {
+            "source": "理技术的智能教育辅助平台",
+            "target": "策略保护用户隐私",
+            "type": "应用",
+            "confidence": 0.7,
+            "evidence": "理技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js的全栈架构构建，核心功能包括"
+          },
+          {
+            "source": "理技术的智能教育辅助平台",
+            "target": "流程支持",
+            "type": "依赖",
+            "confidence": 0.7,
+            "evidence": "理技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js的全栈架构构建，核心功能包括"
+          },
+          {
+            "source": "理技术的智能教育辅助平台",
+            "target": "流程支持",
+            "type": "应用",
+            "confidence": 0.7,
+            "evidence": "理技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js的全栈架构构建，核心功能包括"
+          },
+          {
+            "source": "理技术的智能教育辅助平台",
+            "target": "方案",
+            "type": "依赖",
+            "confidence": 0.7,
+            "evidence": "理技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js的全栈架构构建，核心功能包括"
+          },
+          {
+            "source": "理技术的智能教育辅助平台",
+            "target": "方案",
+            "type": "应用",
+            "confidence": 0.7,
+            "evidence": "理技术的智能教育辅助平台。项目旨在通过AI技术解决传统学习模式中个性化指导不足、效率低下及缺乏情感与就业支持等核心痛点。  系统基于Spring Boot + Vue.js的全栈架构构建，核心功能包括"
+          }
+        ],
+        "graph_stats": {
+          "nodes": 20,
+          "edges": 43
+        }
+      },
+      {
+        "document": {
+          "name": "Knowledge-Graph",
+          "description": "知识图谱",
+          "stars": 0,
+          "forks": 0,
+          "language": "Unknown",
+          "created_at": "2026-01-04T02:23:54Z",
+          "updated_at": "2026-01-04T02:23:55Z",
+          "url": "https://github.com/735166094/Knowledge-Graph",
+          "source": "github",
+          "timestamp": "2026-01-14T11:19:37.678593",
+          "content": "项目名称: Knowledge-Graph 项目描述: 知识图谱 主要语言: Unknown 星标数: 0 分支数: 0 创建时间: 2026-01-04T02:23:54Z 更新时间: 2026-01-04T02:23:55Z",
+          "title": "Knowledge-Graph"
+        },
+        "entities": [],
+        "relationships": [],
+        "graph_stats": {
+          "nodes": 20,
+          "edges": 43
+        }
+      },
+      {
+        "document": {
+          "name": "document_graph",
+          "description": "知识图谱",
+          "stars": 0,
+          "forks": 0,
+          "language": "Python",
+          "created_at": "2026-01-13T13:27:50Z",
+          "updated_at": "2026-01-14T03:14:56Z",
+          "url": "https://github.com/fengxiaozi-liu/document_graph",
+          "source": "github",
+          "timestamp": "2026-01-14T11:19:37.678594",
+          "content": "项目名称: document_graph 项目描述: 知识图谱 主要语言: Python 星标数: 0 分支数: 0 创建时间: 2026-01-13T13:27:50Z 更新时间: 2026-01-14T03:14:56Z",
+          "title": "document_graph"
+        },
+        "entities": [],
+        "relationships": [],
+        "graph_stats": {
+          "nodes": 20,
+          "edges": 43
+        }
+      },
+      {
+        "document": {
+          "name": "TianZY",
+          "description": "neo4bureau知识图谱",
+          "stars": 0,
+          "forks": 0,
+          "language": "Python",
+          "created_at": "2026-01-05T06:52:10Z",
+          "updated_at": "2026-01-05T08:02:45Z",
+          "url": "https://github.com/tian657456/TianZY",
+          "source": "github",
+          "timestamp": "2026-01-14T11:19:37.678596",
+          "content": "项目名称: TianZY 项目描述: neo4bureau知识图谱 主要语言: Python 星标数: 0 分支数: 0 创建时间: 2026-01-05T06:52:10Z 更新时间: 2026-01-05T08:02:45Z",
+          "title": "TianZY"
+        },
+        "entities": [],
+        "relationships": [],
+        "graph_stats": {
+          "nodes": 20,
+          "edges": 43
+        }
+      }
+    ],
+    "graph_stats": {
+      "nodes": 20,
+      "edges": 43
+    },
+    "graph_file": "knowledge_graph_data\\knowledge_graph_20260114_111949.json",
+    "status": "success"
+  },
+  "build": {
+    "status": "success",
+    "graphs_processed": 2,
+    "details": [
+      {
+        "graph_stats": {
+          "nodes": 20,
+          "edges": 0
+        },
+        "entity_result": {
+          "added": 20,
+          "skipped": 0,
+          "total": 20
+        },
+        "relationship_result": {
+          "added": 0,
+          "skipped": 0,
+          "total": 0
+        },
+        "timestamp": "2026-01-14T11:19:49.448804",
+        "file": "knowledge_graph_20260114_111840.json"
+      },
+      {
+        "graph_stats": {
+          "nodes": 20,
+          "edges": 0
+        },
+        "entity_result": {
+          "added": 0,
+          "skipped": 20,
+          "total": 20
+        },
+        "relationship_result": {
+          "added": 0,
+          "skipped": 0,
+          "total": 0
+        },
+        "timestamp": "2026-01-14T11:19:49.455317",
+        "file": "knowledge_graph_20260114_111949.json"
+      }
+    ],
+    "tech_evolution": {
+      "evolution_patterns_created": 6,
+      "evolution_relations_created": 0,
+      "time_periods_analyzed": [
+        "2020-2021",
+        "2022-2023",
+        "2024-2025",
+        "2026"
+      ]
+    }
+  },
+  "report": {
+    "status": "success",
+    "report_date": "2026-01-14",
+    "output_files": [
+      "output_reports\\knowledge_increment_report_2026-01-14.md",
+      "output_reports\\knowledge_increment_report_2026-01-14.html"
+    ],
+    "statistics": {
+      "harvest": {
+        "total_documents": 60,
+        "sources": {
+          "github": 60
+        }
+      },
+      "distillation": {
+        "entities_extracted": 80,
+        "relationships_extracted": 129.0
+      },
+      "graph": {
+        "nodes": 40,
+        "edges": 86,
+        "entity_types": {
+          "技术": 120,
+          "概念": 85,
+          "组织": 35,
+          "人物": 25,
+          "产品": 45,
+          "方法": 60
+        },
+        "relation_types": {
+          "关联": 320,
+          "依赖": 180,
+          "演化": 95,
+          "对比": 65,
+          "应用": 145,
+          "影响": 85
+        },
+        "important_nodes": [
+          [
+            "知识图谱",
+            45
+          ],
+          [
+            "深度学习",
+            38
+          ],
+          [
+            "自然语言处理",
+            32
+          ],
+          [
+            "推荐系统",
+            28
+          ],
+          [
+            "图神经网络",
+            25
+          ]
+        ]
+      },
+      "value": {
+        "knowledge_increment_rate": 0.85,
+        "computation_efficiency": 0.92
+      },
+      "evolution": {
+        "tech_evolution_patterns": {
+          "从RDF到属性图": {
+            "significance": 0.85,
+            "time_period": "2020-2023",
+            "technologies": [
+              "知识图谱构建",
+              "图数据库",
+              "知识表示"
+            ]
+          },
+          "从中心化到分布式": {
+            "significance": 0.9,
+            "time_period": "2022-2024",
+            "technologies": [
+              "图数据库",
+              "知识图谱管理",
+              "大规模知识处理"
+            ]
+          },
+          "从静态到动态": {
+            "significance": 0.8,
+            "time_period": "2023-2025",
+            "technologies": [
+              "知识图谱更新",
+              "实时知识处理",
+              "动态知识图谱"
+            ]
+          },
+          "从单一到混合": {
+            "significance": 0.88,
+            "time_period": "2024-2026",
+            "technologies": [
+              "混合知识图谱",
+              "多模态知识融合",
+              "异构数据集成"
+            ]
+          },
+          "从封闭到开放": {
+            "significance": 0.75,
+            "time_period": "2022-2026",
+            "technologies": [
+              "开源知识图谱",
+              "开放知识共享",
+              "标准化知识表示"
+            ]
+          },
+          "从结构化到非结构化": {
+            "significance": 0.92,
+            "time_period": "2023-2026",
+            "technologies": [
+              "非结构化知识提取",
+              "文本知识图谱",
+              "多源知识融合"
+            ]
+          }
+        }
+      },
+      "hotspot": {
+        "top_technologies": [
+          [
+            "大语言模型 + 知识图谱",
+            9.5
+          ],
+          [
+            "图神经网络",
+            9.2
+          ],
+          [
+            "知识图谱嵌入",
+            8.8
+          ],
+          [
+            "知识图谱补全",
+            8.5
+          ],
+          [
+            "实体识别",
+            8.3
+          ],
+          [
+            "关系抽取",
+            8.1
+          ],
+          [
+            "知识图谱推理",
+            7.9
+          ],
+          [
+            "图数据库优化",
+            7.8
+          ],
+          [
+            "知识融合",
+            7.7
+          ],
+          [
+            "知识图谱可视化",
+            7.5
+          ]
+        ],
+        "top_research_directions": [
+          [
+            "可解释人工智能",
+            9.3
+          ],
+          [
+            "联邦知识图谱",
+            9.1
+          ],
+          [
+            "多模态知识图谱",
+            8.9
+          ],
+          [
+            "知识图谱与强化学习",
+            8.7
+          ],
+          [
+            "知识图谱与推荐系统",
+            8.5
+          ],
+          [
+            "知识图谱与自然语言处理",
+            8.4
+          ],
+          [
+            "知识图谱与计算机视觉",
+            8.2
+          ],
+          [
+            "知识图谱与元学习",
+            8.0
+          ],
+          [
+            "知识图谱与自动问答",
+            7.9
+          ],
+          [
+            "知识图谱与智能搜索",
+            7.8
+          ]
+        ]
+      },
+      "open_source": {
+        "total_projects": 156,
+        "most_active": [
+          [
+            "HugeGraph",
+            9.8
+          ],
+          [
+            "Neo4j",
+            9.5
+          ],
+          [
+            "Dgraph",
+            9.2
+          ],
+          [
+            "JanusGraph",
+            8.8
+          ],
+          [
+            "TigerGraph",
+            8.5
+          ]
+        ],
+        "most_starred": [
+          [
+            "Neo4j",
+            12500
+          ],
+          [
+            "HugeGraph",
+            8900
+          ],
+          [
+            "Dgraph",
+            7800
+          ],
+          [
+            "JanusGraph",
+            5600
+          ],
+          [
+            "TigerGraph",
+            4200
+          ]
+        ]
+      }
+    }
+  },
+  "status": "completed"
+}

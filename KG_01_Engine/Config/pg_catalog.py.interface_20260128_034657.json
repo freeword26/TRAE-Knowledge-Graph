@@ -1,0 +1,15 @@
+{
+  "file": "venv\\Lib\\site-packages\\sqlalchemy\\dialects\\postgresql\\pg_catalog.py",
+  "type": "python",
+  "functions": [
+    "result_processor",
+    "process"
+  ],
+  "classes": [
+    "NAME",
+    "PG_NODE_TREE",
+    "INT2VECTOR",
+    "OIDVECTOR"
+  ],
+  "extracted_at": "2026-01-14T05:25:24.545140"
+}

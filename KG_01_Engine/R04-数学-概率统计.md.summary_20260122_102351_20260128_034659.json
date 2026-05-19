@@ -1,0 +1,19 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\Other\\例题\\九州過去問\\R04-数学-概率统计.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "datetime: 2025-01-10 21:09:58",
+    "\"[[R04ist]]\"",
+    "数学",
+    "例题",
+    "過去問",
+    "Cyletix",
+    "#Legacy_Draft: 確率・統計",
+    "#Legacy_Draft: DeepSeekV3",
+    "i) \\cdot 1/2$。",
+    "i) \\cdot 1/2 = \\frac{1}{2} \\sum_{k=1}^{n-1} k = \\frac{1}{2} \\cdot \\frac{n(n-1)}{2} = \\frac{n(n-1)}{4}",
+    "i, 1/2)$，所以"
+  ],
+  "extracted_at": "2026-01-14T10:57:17.324807"
+}

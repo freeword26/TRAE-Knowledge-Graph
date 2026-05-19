@@ -1,0 +1,28 @@
+{
+  "file": "storage\\obsidian\\dashboards\\Intelligent_Query.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "**领域**: neuro",
+    "**海拔**: 40",
+    "**来源**: ./storage/curation/raw/neuro_aesthetic_note.txt",
+    "**锚点**: 神经科学, 视觉美学, 神经递质, 对称性",
+    "**领域**: neuro",
+    "**海拔**: 40",
+    "**来源**: ./storage/curation/raw/neuro_aesthetic_note.txt",
+    "**锚点**: 神经科学, 视觉美学, 神经递质, 对称性",
+    "**领域**: neuro",
+    "**海拔**: 35",
+    "**来源**: test_article.md",
+    "**锚点**: 学习机制, 记忆形成, 神经可塑性",
+    "**领域**: aesthetic",
+    "**海拔**: 20",
+    "**来源**: ./storage/curation/raw/aesthetic_note.txt",
+    "**锚点**: 视觉美学, 对称性",
+    "**领域**: aesthetic",
+    "**海拔**: 20",
+    "**来源**: ./storage/curation/raw/aesthetic_note.txt",
+    "**锚点**: 视觉美学, 对称性"
+  ],
+  "extracted_at": "2026-01-14T10:57:26.732462"
+}

@@ -1,0 +1,39 @@
+{
+  "file": "Open-Notebook-Archive\\expert_learning_system_archive\\docs\\api\\API_Documentation.md",
+  "type": "document",
+  "headings": [
+    "API文档",
+    "1. 健康检查接口",
+    "GET /health",
+    "2. 用户接口",
+    "POST /api/users",
+    "GET /api/users/{user_id}",
+    "GET /api/users",
+    "3. 资源接口",
+    "POST /api/resources",
+    "GET /api/resources/{resource_id}"
+  ],
+  "key_points": [
+    "**描述**：健康检查接口",
+    "**返回**：",
+    "**描述**：创建用户",
+    "**请求体**：",
+    "**返回**：用户信息",
+    "**描述**：获取用户信息",
+    "**返回**：用户详细信息",
+    "**描述**：获取所有用户",
+    "**返回**：用户列表",
+    "**描述**：创建学习资源",
+    "**请求体**：",
+    "**返回**：资源信息",
+    "**描述**：获取学习资源",
+    "**返回**：资源详细信息",
+    "**描述**：获取学习资源列表",
+    "**参数**：",
+    "difficulty_level：难度级别",
+    "resource_type：资源类型",
+    "**返回**：资源列表",
+    "**描述**：创建学习记录"
+  ],
+  "extracted_at": "2026-01-14T05:24:34.587672"
+}

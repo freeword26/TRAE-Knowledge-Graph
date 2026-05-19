@@ -1,0 +1,26 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\Other\\例题\\東工過去問\\82-sc-r3 問題4.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "tags:",
+    "数学",
+    "例题",
+    "\"[[82-sc-r3#問題4]]\"",
+    "Cyletix",
+    "$$\\frac{\\partial^2 u}{\\partial t^2} = \\frac{\\partial^2 u}{\\partial x^2} + \\sin(\\pi t) \\sin(\\pi x)$$",
+    "s u(x, 0) - \\frac{\\partial u}{\\partial t}(x, 0)$$",
+    "s^2 U(x, s) = -\\sin(\\pi x) \\cdot \\frac{\\pi}{s^2 + \\pi^2}$$",
+    "s^2 U(x, s) = 0$$",
+    "s^2 U(x, s) = 0$$",
+    "s^2 y = 0 $$",
+    "s^2 = 0 $$",
+    "e^{-x}}{2} $$",
+    "s^2 U_p(x, s) = -\\sin(\\pi x) \\cdot \\frac{\\pi}{s^2 + \\pi^2}$$",
+    "\\pi^2 C(s) \\sin(\\pi x) - s^2 C(s) \\sin(\\pi x) = -\\sin(\\pi x) \\cdot \\frac{\\pi}{s^2 + \\pi^2}$$",
+    "**收敛性**: 由于解和其时间导数在 $t = 0$ 时为零，以及解的可能有界增长，这支持了拉普拉斯变换的收敛性。",
+    "**函数的有界性和控制的增长**：解的形式（可能包含三角函数等）和边界条件保证了空间导数的有界性。",
+    "**解的形式和周期性**：解可能的周期性有助于积分与导数的交换，因为周期函数通常在积分和导数操作下保持良好的性质。"
+  ],
+  "extracted_at": "2026-01-14T10:57:18.262426"
+}

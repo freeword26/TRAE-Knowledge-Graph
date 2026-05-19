@@ -1,0 +1,39 @@
+{
+  "file": "docs\\feature_engineering_dictionaries\\vocabularies\\eastern_history\\eastern_historical_periods.md",
+  "type": "document",
+  "headings": [
+    "东方历史时期",
+    "古代时期 (Ancient Period)",
+    "夏商周三代 (Xia, Shang, Zhou Dynasties)",
+    "春秋时期 (Spring and Autumn Period)",
+    "战国时期 (Warring States Period)",
+    "秦汉时期 (Qin-Han Period)",
+    "秦朝 (Qin Dynasty)",
+    "汉朝 (Han Dynasty)",
+    "魏晋南北朝时期 (Wei-Jin and Northern-Southern Dynasties)",
+    "三国时期 (Three Kingdoms Period)"
+  ],
+  "key_points": [
+    "**时间范围**: 约公元前2070年 - 公元前256年",
+    "**时期类型**: 古代 (Ancient)",
+    "**地区**: 中国",
+    "**主要人物**: ",
+    "政治: 夏禹、商汤、周武王、周公旦",
+    "文化: 孔子、老子、孙子、孟子",
+    "**主要事件**: ",
+    "夏朝建立",
+    "商朝兴亡",
+    "西周分封制",
+    "春秋争霸",
+    "战国七雄",
+    "**主要朝代**: ",
+    "夏朝 (约前2070-前1600年)",
+    "商朝 (约前1600-前1046年)",
+    "西周 (前1046-前771年)",
+    "东周 (前770-前256年)",
+    "**特征**: ",
+    "奴隶制社会",
+    "分封制政治"
+  ],
+  "extracted_at": "2026-01-14T05:24:17.604440"
+}

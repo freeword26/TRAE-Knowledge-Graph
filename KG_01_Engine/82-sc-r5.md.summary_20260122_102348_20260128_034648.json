@@ -1,0 +1,21 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\Other\\例题\\東工過去問\\82-sc-r5.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "tags:",
+    "数学",
+    "例题",
+    "\"[[82-sc-r5.pdf]]\"",
+    "Cyletix",
+    "#Legacy_Draft: 専門試験",
+    "#Legacy_Draft: 問題2",
+    "#Legacy_Draft: 問題3",
+    "(system.west);",
+    "++(0.5, 0.5) -- (output1.west);",
+    "++(0.5, -0.5) -- (output2.west);",
+    "2au + a + b $$",
+    "\\gamma^2 \\neq 0$，确保系统方程有解。"
+  ],
+  "extracted_at": "2026-01-14T10:57:18.813821"
+}

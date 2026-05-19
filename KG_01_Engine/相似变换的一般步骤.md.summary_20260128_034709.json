@@ -1,0 +1,32 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\线性代数\\相似变换\\相似变换的一般步骤.md",
+  "type": "document",
+  "headings": [
+    "示例",
+    "可对角化",
+    "不能对角化的例子"
+  ],
+  "key_points": [
+    "tags:",
+    "数学",
+    "\"[[---相似变换---]]\"",
+    "Cyletix",
+    "1. 计算[[特征值]]",
+    "# 示例",
+    "\\lambda I) = \\det\\begin{bmatrix}",
+    "对于$\\lambda_1 = 4$: ",
+    "4I)v = \\begin{bmatrix}",
+    "对于$\\lambda_2 = 3$: ",
+    "3I)v = \\begin{bmatrix}",
+    "对于$\\lambda_1 = 4$, 代数重数和几何重数均为1. ",
+    "对于$\\lambda_2 = 3$, 代数重数和几何重数均为2. ",
+    "\\lambda I) = \\det\\begin{bmatrix}",
+    "8\\lambda + 7 = 0$$",
+    "对于$\\lambda_1 = 4$: ",
+    "4I)v = \\begin{bmatrix}",
+    "对于$\\lambda_1 = 4$, 代数重数为2, 几何重数为1. ",
+    "对于$\\lambda_1 = 4$: ",
+    "4I)^2v = 0$$"
+  ],
+  "extracted_at": "2026-01-14T05:24:31.284089"
+}

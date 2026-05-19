@@ -1,0 +1,49 @@
+// 永久保留 [KEEP]
+{
+  "core": {
+    "graph": {
+      "default_node_type": "entity",
+      "default_edge_type": "relationship",
+      "enable_cache": true,
+      "cache_size": 10000
+    },
+    "vector": {
+      "embedding_dim": 128,
+      "index_algorithm": "ball_tree",
+      "n_neighbors": 10
+    },
+    "nlp": {
+      "tokenizer": "jieba",
+      "enable_ner": true,
+      "enable_relation_extraction": true
+    },
+    "data": {
+      "default_encoding": "utf-8",
+      "batch_size": 1000,
+      "enable_compression": false
+    }
+  },
+  "storage": {
+    "data_dir": "./data",
+    "graph_dir": "./data/graphs",
+    "vector_dir": "./data/vectors",
+    "nlp_dir": "./data/nlp",
+    "timezone_dir": "./data/timezone"
+  },
+  "scripts": {
+    "dns_dir": "./scripts/dns",
+    "default_script_timeout": 300
+  },
+  "logging": {
+    "level": "INFO",
+    "log_file": "./logs/kg_engine.log",
+    "max_log_size": 10485760,
+    "backup_count": 5
+  },
+  "system": {
+    "version": "1.0.0",
+    "debug": false,
+    "enable_metrics": true,
+    "metrics_interval": 300
+  }
+}

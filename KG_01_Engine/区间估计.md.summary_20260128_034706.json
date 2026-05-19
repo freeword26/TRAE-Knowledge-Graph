@@ -1,0 +1,29 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\概率论\\参数估计\\区间估计.md",
+  "type": "document",
+  "headings": [
+    "区间估计",
+    "公式",
+    "推导",
+    "示例",
+    "区间估计的优点"
+  ],
+  "key_points": [
+    "tags:",
+    "数学",
+    "\"[[---参数估计---]]\"",
+    "区间推定",
+    "区間推定",
+    "Interval Estimation",
+    "Cyletix",
+    "GPT-4",
+    "# 区间估计",
+    "总体方差为$50^2$",
+    "随机抽取 100 个样本, 平均值为 350",
+    "\\mu}{\\sigma / \\sqrt{n}}",
+    "\\mu}{\\sigma / \\sqrt{n}} \\leq 1.96",
+    "\\mu}{50 / \\sqrt{100}} \\leq 1.96",
+    "9.8 \\leq \\mu \\leq 350 + 9.8"
+  ],
+  "extracted_at": "2026-01-14T05:24:30.597510"
+}

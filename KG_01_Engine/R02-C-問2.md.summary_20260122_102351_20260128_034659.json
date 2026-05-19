@@ -1,0 +1,32 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\Other\\例题\\九州過去問\\R02-C-問2.md",
+  "type": "document",
+  "headings": [
+    "W",
+    "W$ 定义了形式 $x \\# w$；",
+    "T`)，让编译器或阅读者知道这里是一个终端符号。"
+  ],
+  "key_points": [
+    "tags:",
+    "自动机",
+    "過去問",
+    "例题",
+    "\"[[R02infait]]\"",
+    "Cyletix",
+    "#Legacy_Draft: 日文",
+    "$L_0 = \\{w \\mid w ∈ Σ^*, w = w^R\\}$,",
+    "$L_1 = \\{wxw^R \\mid w ∈ Σ^*, x ∈ Σ\\}$,",
+    "$L_2 = \\{uxvw \\mid u, v, w ∈ Σ^*, uv = w^R, x ∈ Σ\\}$,",
+    "$L_3 = \\{uv \\mid u, v ∈ Σ^*, |u| = |v| ≥ 1, d(u^R, v) ≤ 1\\}$,",
+    "$L_4 = \\{x\\#w \\mid x, w ∈ Σ^*, x^R\\ は w の部分文字列\\}$.",
+    "#Legacy_Draft: 中文翻译",
+    "$L_0 = \\{w \\mid w ∈ Σ^*, w = w^R\\}$,",
+    "$L_1 = \\{wxw^R \\mid w ∈ Σ^*, x ∈ Σ\\}$,",
+    "$L_2 = \\{uxvw \\mid u, v, w ∈ Σ^*, uv = w^R, x ∈ Σ\\}$,",
+    "$L_3 = \\{uv \\mid u, v ∈ Σ^*, |u| = |v| ≥ 1, d(u^R, v) ≤ 1\\}$,",
+    "$L_4 = \\{x\\#w \\mid x, w ∈ Σ^*, x^R 是 w 的子字符串\\}$。",
+    "#Legacy_Draft: 解答",
+    "$S → aSa$ 和 $S → bSb$ 表示在中心字符 $x$ 左右对称地添加字符；"
+  ],
+  "extracted_at": "2026-01-14T10:57:16.944687"
+}

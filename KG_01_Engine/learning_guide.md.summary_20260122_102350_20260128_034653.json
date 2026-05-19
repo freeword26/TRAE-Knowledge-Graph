@@ -1,0 +1,28 @@
+{
+  "file": "knowledge_graph_project\\knowledge_cards\\knowledge_cards_system\\reports\\learning_guide.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "#Legacy_Draft: 特征工程学习路径",
+    "a/b testing",
+    "acceleration",
+    "anomaly detection",
+    "average sentence length",
+    "average word length",
+    "backward fill",
+    "bag of words",
+    "bigram extraction",
+    "box-cox transformation",
+    "canary deployment",
+    "#Legacy_Draft: 第2阶段: 核心技术",
+    "adversarial autoencoder",
+    "area features",
+    "audio features",
+    "autoencoder",
+    "binary encoding",
+    "binary features",
+    "boundary features",
+    "calendar features"
+  ],
+  "extracted_at": "2026-01-14T10:57:15.991502"
+}

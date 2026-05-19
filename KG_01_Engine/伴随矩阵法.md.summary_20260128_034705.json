@@ -1,0 +1,14 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\线性代数\\矩阵\\伴随矩阵法.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "tags:",
+    "数学",
+    "\"[[---矩阵---]]\"",
+    "Adjugate Matrix Method",
+    "Cyletix",
+    "对于一个 $n \\times n$ 的方阵 $A$，逆矩阵 $A^{-1}$ 可以通过以下公式计算得到："
+  ],
+  "extracted_at": "2026-01-14T05:24:31.330200"
+}

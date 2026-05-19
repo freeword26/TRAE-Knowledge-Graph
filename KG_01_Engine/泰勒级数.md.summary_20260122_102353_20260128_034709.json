@@ -1,0 +1,16 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\微积分\\级数\\泰勒级数.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "tags: [数学, 公式]",
+    "\"[[幂级数]]\"",
+    "#Legacy_Draft: 简介",
+    "[[泰勒公式]] 是一个包含**有限项**和**余项**的等式, 重点是**指定精度下的计算值**",
+    "泰勒级数是泰勒公式在 $n \\to \\infty$ 且 $R_n(x) \\to 0$ 时的极限形式, 重点在**函数表示**",
+    "[[麦克劳林公式]]",
+    "$e^x = \\sum_{n=0}^{\\infty} \\frac{x^n}{n!} = 1 + x + \\frac{x^2}{2!} + \\cdots$ ",
+    "$\\sin x = \\sum_{n=0}^{\\infty} (-1)^n \\frac{x^{2n+1}}{(2n+1)!} = x - \\frac{x^3}{3!} + \\cdots$ "
+  ],
+  "extracted_at": "2026-01-14T10:57:23.336510"
+}

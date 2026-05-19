@@ -1,0 +1,14 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\概率论\\极限定理\\强大数定理.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "tags:",
+    "数学",
+    "\"[[大数定律]]\"",
+    "伯努利大数定理",
+    "Cyletix",
+    "设 $X_1, X_2, \\ldots, X_n$ 是一列独立同分布的随机变量，其数学期望为 $\\mu$。那么有： "
+  ],
+  "extracted_at": "2026-01-14T05:24:30.770891"
+}

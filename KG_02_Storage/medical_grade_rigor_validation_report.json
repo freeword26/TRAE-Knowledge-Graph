@@ -1,0 +1,54 @@
+{
+  "validated_at": "2026-02-15T05:30:51.686130",
+  "knowledge_base_path": "f:\\软件开发\\[03_Output]\\4_知识图谱\\构建结果",
+  "output_path": "f:\\软件开发\\[03_Output]\\4_知识图谱\\严谨性验证",
+  "statistics": {
+    "total_entities": 9055,
+    "total_relationships": 7638
+  },
+  "validation_results": [
+    {
+      "type": "self_rag",
+      "status": "passed",
+      "metrics": {
+        "retrieval_quality": 1.0,
+        "answer_quality": 0.5589530646051906,
+        "consistency": 0.895784236711181
+      },
+      "issues": [],
+      "overall_score": 0.8364211903949115
+    },
+    {
+      "type": "fact_checking",
+      "status": "passed",
+      "metrics": {
+        "entity_validity": 1.0,
+        "relationship_validity": 0.0,
+        "source_trustworthiness": 1.0
+      },
+      "issues": [],
+      "overall_score": 0.7
+    },
+    {
+      "type": "full_chain_lineage",
+      "status": "passed",
+      "metrics": {
+        "entity_traceability": 1.0,
+        "relationship_traceability": 1.0,
+        "data_provenance": 0.1
+      },
+      "issues": [],
+      "overall_score": 0.73
+    }
+  ],
+  "rigor_scores": {
+    "self_rag": 0.8364211903949115,
+    "fact_checking": 0.7,
+    "full_chain_lineage": 0.73
+  },
+  "recommendations": [
+    "✅ Self-RAG架构评分良好，建议保持当前架构",
+    "🟢 确定性核查评分一般，建议完善数据验证机制",
+    "🟢 全链路溯源评分一般，建议增加溯源细节"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "file": "knowledge_graph_project\\Pkmer-Math-main\\Other\\初等数学\\和差化积.md",
+  "type": "document",
+  "headings": [],
+  "key_points": [
+    "tags:",
+    "数学",
+    "公式",
+    "\"[[三角函数]]\"",
+    "\"[[---积分---]]\"",
+    "Cyletix",
+    "$$\\sin(\\alpha)+\\sin(\\beta)=2\\sin\\frac{\\alpha+\\beta}{2}\\cos\\frac{\\alpha-\\beta}{2}$$"
+  ],
+  "extracted_at": "2026-01-14T05:24:28.511070"
+}

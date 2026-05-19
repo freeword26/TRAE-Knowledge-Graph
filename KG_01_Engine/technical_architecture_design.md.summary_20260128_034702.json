@@ -1,0 +1,39 @@
+{
+  "file": "expert_learning_system\\threat_intel_miner\\technical_architecture_design.md",
+  "type": "document",
+  "headings": [
+    "轻量爬虫+暗网情报摘要项目 - 技术架构设计",
+    "1. 系统概述",
+    "2. 系统整体架构",
+    "3. Docker容器设计",
+    "3.1 主爬虫容器 (threatintel-miner)",
+    "安装系统依赖",
+    "安装Chrome浏览器",
+    "安装ChromeDriver",
+    "安装Python依赖",
+    "安装DoH客户端 (dnscrypt-proxy)"
+  ],
+  "key_points": [
+    "技术架构设计",
+    "`python:3.11-slim` - 轻量级Python环境，适合低内存设备",
+    "Python 3.11",
+    "Selenium 4.x",
+    "Chrome Headless",
+    "ChromeDriver",
+    "Python NLP库 (spaCy或nltk)",
+    "Monero Python库 (monero-python)",
+    "DoH客户端 (dnscrypt-proxy)",
+    "https://dl-ssl.google.com/linux/linux_signing_key.pub | apt-key add - \\",
+    "-C /opt \\",
+    "|",
+    "`dperson/torproxy` - 轻量级Tor代理容器",
+    "`alpine:latest` - 轻量级Linux环境",
+    "`prom/prometheus:latest` - 轻量级监控工具",
+    "./data:/data",
+    "./logs:/logs",
+    "PROXY=socks5://tor-proxy:9050",
+    "OUTDIR=/DATA/output",
+    "CHROME_ARGS=--headless --no-sandbox --disable-dev-shm-usage --disable-gpu --window-size=1920,1080"
+  ],
+  "extracted_at": "2026-01-14T05:24:21.849049"
+}

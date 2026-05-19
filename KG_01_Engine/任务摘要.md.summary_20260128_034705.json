@@ -1,0 +1,39 @@
+{
+  "file": "归档\\OpenNotebook修复任务\\任务摘要.md",
+  "type": "document",
+  "headings": [
+    "Open Notebook系统修复与优化任务摘要",
+    "任务基本信息",
+    "修复内容",
+    "1. Unicode编码问题修复",
+    "2. 日志编码优化",
+    "3. 路径引用错误修复",
+    "4. OpenAI依赖完全移除",
+    "功能实现",
+    "智能Mock系统",
+    "API端点支持"
+  ],
+  "key_points": [
+    "**任务名称**: Open Notebook系统修复与优化",
+    "**任务时间**: 2026年1月12日",
+    "**任务目标**: 修复系统中的Unicode编码问题、移除OpenAI依赖、确保系统可离线运行",
+    "**文件**: `vault_purger.py`",
+    "**问题**: print语句处理中文路径时出现UnicodeEncodeError",
+    "**解决方案**: 替换为logging模块并配置UTF-8编码",
+    "**文件**: `nightly_master.py`",
+    "**问题**: 日志文件未指定编码导致中文显示乱码",
+    "**解决方案**: 为logging.FileHandler添加encoding='utf-8'参数",
+    "**文件**: `Start_Nightly_Process.bat`",
+    "**问题**: nightly_sort.py路径引用错误",
+    "**解决方案**: 使用绝对路径`f:\\软件开发\\nightly_sort.py`",
+    "**文件**: `backend/main.py`",
+    "**问题**: 系统依赖OpenAI API，无法离线运行",
+    "**解决方案**: 移除OpenAI导入和客户端，实现完整的mock功能",
+    "**AI摘要接口**: 基于本地算法生成文本摘要",
+    "**AI聊天接口**: 智能响应系统，根据用户输入生成相关回复",
+    "**元提示功能**: 简单逻辑生成优化的提示词",
+    "**日报生成**: 本地处理文档内容，生成汇总报告",
+    "`/health`: 健康检查"
+  ],
+  "extracted_at": "2026-01-14T05:25:28.111993"
+}

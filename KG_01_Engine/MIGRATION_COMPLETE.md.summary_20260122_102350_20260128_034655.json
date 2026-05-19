@@ -1,0 +1,38 @@
+{
+  "file": "trae-projects\\MIGRATION_COMPLETE.md",
+  "type": "document",
+  "headings": [
+    "后端代码",
+    "前端代码",
+    "数据文件",
+    "配置文件",
+    "文档",
+    "测试代码",
+    "日志文件",
+    "脚本文件",
+    "项目说明"
+  ],
+  "key_points": [
+    "创建了 `trae-projects/` 主目录",
+    "为每个项目创建了标准化的目录结构：",
+    "✅ 后端代码 (src/ → backend/src/)",
+    "✅ 配置文件 (config/)",
+    "✅ 文档 (docs/)",
+    "✅ 测试文件 (tests/)",
+    "✅ 核心配置 (.env, .env.example, docker-compose.yml, Dockerfile, main.py, requirements.txt)",
+    "✅ 后端代码 (src/ → backend/src/)",
+    "✅ 配置文件 (config/)",
+    "✅ 文档 (docs/)",
+    "✅ 测试文件 (tests/)",
+    "✅ 前端代码 (frontend/)",
+    "✅ 核心配置 (.env, .env.example, docker-compose.yml, Dockerfile, main.py, requirements.txt)",
+    "✅ 后端代码 (agents/ → backend/agents/)",
+    "✅ 插件 (plugins/ → backend/plugins/)",
+    "✅ 配置文件 (config/)",
+    "✅ 数据文件 (data/)",
+    "✅ 脚本文件 (scripts/)",
+    "✅ 核心配置 (.env, docker-compose.yml, Dockerfile, main.py, requirements.txt)",
+    "更好的项目管理和维护"
+  ],
+  "extracted_at": "2026-01-14T10:57:26.798139"
+}
