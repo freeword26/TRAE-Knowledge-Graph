@@ -19,6 +19,8 @@
         "ms-vscode.cpp-devtools",
         "ms-vscode.cpptools",
         "ms-vscode.cpptools-extension-pack",
-        "openai.chatgpt"
+        "openai.chatgpt",
+        "mhutchie.git-graph",
+        "ms-vscode.powershell"
     ]
 }
